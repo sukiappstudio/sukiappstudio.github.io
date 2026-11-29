@@ -736,6 +736,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hundredcandles.png",
    "group": "horror",
    "rank": 43
+  },
+  {
+   "id": "com.sukiappstudio.queenspades",
+   "names": {
+    "en": "Queen of Spades",
+    "ko": "스페이드 여왕",
+    "ja": "スペードの女王",
+    "pt": "Dama de Espadas",
+    "ru": "Пиковая дама",
+    "de": "Pik-Dame",
+    "hi": "हुकुम की रानी",
+    "vi": "Đầm Bích",
+    "fr": "Dame de pique"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.queenspades.png",
+   "group": "horror",
+   "rank": 44
   }
  ]
 }
