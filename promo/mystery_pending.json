@@ -133,22 +133,6 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.luckydayalmanac.png",
    "group": "mystery"
-  },
-  {
-   "id": "com.sukiappstudio.blackorb",
-   "names": {
-    "en": "Black Orb: Yes No Oracle",
-    "ko": "검은 구슬: 예 아니오 점",
-    "ja": "黒い宝珠：イエスノー占い",
-    "pt": "Orbe Negro: Oráculo Sim Não",
-    "ru": "Чёрная сфера: оракул да нет",
-    "de": "Schwarze Kugel: Ja Nein Orakel",
-    "hi": "ब्लैक ऑर्ब: हाँ या ना ओरेकल",
-    "vi": "Quả Cầu Đen: Bói Có Không",
-    "fr": "Orbe noir : oracle oui ou non"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.blackorb.png",
-   "group": "mystery"
   }
  ]
 }
