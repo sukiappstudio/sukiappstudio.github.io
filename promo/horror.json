@@ -770,6 +770,126 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.starwish.png",
    "group": "horror",
    "rank": 45
+  },
+  {
+   "id": "com.sukiappstudio.paranormalcasefiles",
+   "names": {
+    "en": "Paranormal Case Files",
+    "ko": "심령 사건 기록: 조사관의 수첩",
+    "ja": "心霊事件ファイル：調査員の手帖",
+    "pt": "Arquivos Paranormais: Diário do Investigador",
+    "ru": "Паранормальные дела: дневник исследователя",
+    "de": "Paranormale Fallakten: Ermittlerjournal",
+    "hi": "पैरानॉर्मल केस फ़ाइलें: जाँचकर्ता की डायरी",
+    "vi": "Hồ Sơ Vụ Án Tâm Linh: Sổ Tay Điều Tra",
+    "fr": "Dossiers paranormaux : journal d'enquêteur"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.paranormalcasefiles.png",
+   "group": "horror",
+   "rank": 46
+  },
+  {
+   "id": "com.sukiappstudio.possessedvoice",
+   "names": {
+    "en": "Possessed Voice: Horror Voice",
+    "ko": "빙의된 목소리: 공포 음성 변조",
+    "ja": "憑依の声：ホラー ボイスチェンジャー",
+    "pt": "Voz Possuída: Voz de Terror",
+    "ru": "Одержимый голос: хоррор-голос",
+    "de": "Besessene Stimme: Horrorstimme",
+    "hi": "आविष्ट आवाज़: हॉरर वॉइस चेंजर",
+    "vi": "Giọng Bị Ám: Đổi Giọng Kinh Dị",
+    "fr": "Voix Possédée : voix d'horreur"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.possessedvoice.png",
+   "group": "horror",
+   "rank": 47
+  },
+  {
+   "id": "com.sukiappstudio.spiritflashlight",
+   "names": {
+    "en": "Spirit Flashlight",
+    "ko": "영혼의 손전등",
+    "ja": "霊の懐中電灯",
+    "pt": "Lanterna dos Espíritos",
+    "ru": "Фонарик духов",
+    "de": "Geister-Taschenlampe",
+    "hi": "आत्मा की टॉर्च",
+    "vi": "Đèn Pin Linh Hồn",
+    "fr": "Lampe des Esprits"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spiritflashlight.png",
+   "group": "horror",
+   "rank": 48
+  },
+  {
+   "id": "com.sukiappstudio.seancemessenger",
+   "names": {
+    "en": "Séance Messenger",
+    "ko": "강령 메신저",
+    "ja": "交霊メッセンジャー",
+    "pt": "Mensageiro da Sessão",
+    "ru": "Спиритический мессенджер",
+    "de": "Séance Messenger",
+    "hi": "आत्मा संदेशवाहक",
+    "vi": "Tin Nhắn Gọi Hồn",
+    "fr": "Messager de Séance"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.seancemessenger.png",
+   "group": "horror",
+   "rank": 49
+  },
+  {
+   "id": "com.sukiappstudio.hush",
+   "names": {
+    "en": "Hush: Don't Make a Sound",
+    "ko": "쉿: 소리 내지 마",
+    "ja": "シッ…音を立てるな",
+    "pt": "Shh: Não Faça Barulho",
+    "ru": "Тсс: ни звука",
+    "de": "Pssst: Keinen Laut",
+    "hi": "हश: आवाज़ मत करना",
+    "vi": "Hush: Đừng Gây Tiếng Động",
+    "fr": "Chut : pas un bruit"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hush.png",
+   "group": "horror",
+   "rank": 50
+  },
+  {
+   "id": "com.sukiappstudio.veronicamirror",
+   "names": {
+    "en": "Verónica: Scissors Mirror",
+    "es": "Verónica: Espejo de Tijeras",
+    "ko": "베로니카: 가위와 거울",
+    "ja": "ベロニカ：鋏と鏡の儀式",
+    "pt": "Verónica: Espelho e Tesoura",
+    "ru": "Вероника: зеркало и ножницы",
+    "de": "Verónica: Scherenspiegel",
+    "hi": "वेरोनिका: कैंची और आईना",
+    "vi": "Verónica: Gương Và Kéo",
+    "fr": "Verónica : miroir aux ciseaux"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.veronicamirror.png",
+   "group": "horror",
+   "rank": 51
+  },
+  {
+   "id": "com.sukiappstudio.wishingwell",
+   "names": {
+    "en": "Wishing Well: Toss a Coin",
+    "ko": "소원의 우물: 동전 던지기",
+    "ja": "願いの井戸：コインを投げて",
+    "pt": "Poço dos Desejos: Jogue Moeda",
+    "ru": "Колодец желаний: брось монету",
+    "de": "Wunschbrunnen: Münze werfen",
+    "hi": "मन्नत का कुआँ: सिक्का उछालें",
+    "vi": "Giếng Ước: Thả Đồng Xu",
+    "fr": "Puits à vœux : jetez une pièce"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.wishingwell.png",
+   "group": "horror",
+   "rank": 52
   }
  ]
 }
