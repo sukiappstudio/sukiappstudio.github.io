@@ -34,6 +34,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.santacam.png",
    "group": "cozy"
+  },
+  {
+   "id": "com.sukiappstudio.santacall",
+   "names": {
+    "en": "Santa Call",
+    "ko": "산타 콜",
+    "ja": "サンタコール",
+    "pt": "Santa Call",
+    "ru": "Santa Call",
+    "de": "Santa Call",
+    "hi": "Santa Call",
+    "vi": "Santa Call",
+    "fr": "Santa Call"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.santacall.png",
+   "group": "cozy"
   }
  ]
 }
