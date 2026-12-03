@@ -18,6 +18,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hundredbonsai.png",
    "group": "cozy"
+  },
+  {
+   "id": "com.sukiappstudio.santacam",
+   "names": {
+    "en": "Santa Cam",
+    "ko": "산타 캠",
+    "ja": "サンタカム",
+    "pt": "Santa Cam",
+    "ru": "Santa Cam",
+    "de": "Santa Cam",
+    "hi": "Santa Cam",
+    "vi": "Santa Cam",
+    "fr": "Santa Cam"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.santacam.png",
+   "group": "cozy"
   }
  ]
 }
