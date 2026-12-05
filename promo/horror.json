@@ -37,6 +37,23 @@
    "rank": 2
   },
   {
+   "id": "com.sukiappstudio.ghostlens",
+   "names": {
+    "en": "Ghost Lens: SLS Camera",
+    "ko": "고스트 렌즈: SLS 카메라",
+    "ja": "ゴーストレンズ：SLSカメラ",
+    "pt": "Ghost Lens: Câmera SLS",
+    "ru": "Ghost Lens: SLS-камера",
+    "de": "Ghost Lens: SLS-Kamera",
+    "hi": "Ghost Lens: SLS कैमरा",
+    "vi": "Ghost Lens: Camera SLS",
+    "fr": "Ghost Lens : Caméra SLS"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghostlens.png",
+   "group": "horror",
+   "rank": 3
+  },
+  {
    "id": "com.sukiappstudio.charliecharlie",
    "names": {
     "en": "Charlie Charlie Challenge",
@@ -51,7 +68,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.charliecharlie.png",
    "group": "horror",
-   "rank": 3
+   "rank": 4
   },
   {
    "id": "com.sukiappstudio.hanakosan",
@@ -68,7 +85,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hanakosan.png",
    "group": "horror",
-   "rank": 4
+   "rank": 5
   },
   {
    "id": "com.sukiappstudio.kokkurisan",
@@ -85,7 +102,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.kokkurisan.png",
    "group": "horror",
-   "rank": 5
+   "rank": 6
   },
   {
    "id": "com.sukiappstudio.midnightgame",
@@ -102,7 +119,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.midnightgame.png",
    "group": "horror",
-   "rank": 6
+   "rank": 7
   },
   {
    "id": "com.sukiappstudio.monkeyspaw",
@@ -119,7 +136,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.monkeyspaw.png",
    "group": "horror",
-   "rank": 7
+   "rank": 8
   },
   {
    "id": "com.sukiappstudio.satorukun",
@@ -136,7 +153,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.satorukun.png",
    "group": "horror",
-   "rank": 8
+   "rank": 9
   },
   {
    "id": "com.sukiappstudio.kisaragistation",
@@ -153,7 +170,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.kisaragistation.png",
    "group": "horror",
-   "rank": 9
+   "rank": 10
   },
   {
    "id": "com.sukiappstudio.ghostradar",
@@ -170,7 +187,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghostradar.png",
    "group": "horror",
-   "rank": 10
+   "rank": 11
   },
   {
    "id": "com.sukiappstudio.crystalball",
@@ -187,7 +204,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.crystalball.png",
    "group": "horror",
-   "rank": 11
+   "rank": 12
   },
   {
    "id": "com.sukiappstudio.spiritglass",
@@ -207,7 +224,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spiritglass.png",
    "group": "horror",
-   "rank": 12
+   "rank": 13
   },
   {
    "id": "com.sukiappstudio.juegocopa",
@@ -225,7 +242,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.juegocopa.png",
    "group": "horror",
-   "rank": 13
+   "rank": 14
   },
   {
    "id": "com.sukiappstudio.ghostcaller",
@@ -242,7 +259,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghostcaller.png",
    "group": "horror",
-   "rank": 14
+   "rank": 15
   },
   {
    "id": "com.sukiappstudio.curseddoll",
@@ -259,7 +276,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.curseddoll.png",
    "group": "horror",
-   "rank": 15
+   "rank": 16
   },
   {
    "id": "com.sukiappstudio.midnighttales",
@@ -276,7 +293,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.midnighttales.png",
    "group": "horror",
-   "rank": 16
+   "rank": 17
   },
   {
    "id": "com.sukiappstudio.spiritpendulum",
@@ -293,7 +310,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spiritpendulum.png",
    "group": "horror",
-   "rank": 17
+   "rank": 18
   },
   {
    "id": "com.sukiappstudio.dowsingrods",
@@ -310,7 +327,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.dowsingrods.png",
    "group": "horror",
-   "rank": 18
+   "rank": 19
   },
   {
    "id": "com.sukiappstudio.waxoracle",
@@ -327,7 +344,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.waxoracle.png",
    "group": "horror",
-   "rank": 19
+   "rank": 20
   },
   {
    "id": "com.sukiappstudio.zenertrials",
@@ -344,7 +361,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.zenertrials.png",
    "group": "horror",
-   "rank": 20
+   "rank": 21
   },
   {
    "id": "com.sukiappstudio.cursedcountdown",
@@ -361,7 +378,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.cursedcountdown.png",
    "group": "horror",
-   "rank": 21
+   "rank": 22
   },
   {
    "id": "com.sukiappstudio.pastlifemirror",
@@ -378,7 +395,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.pastlifemirror.png",
    "group": "horror",
-   "rank": 22
+   "rank": 23
   },
   {
    "id": "com.sukiappstudio.wish1111",
@@ -395,7 +412,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.wish1111.png",
    "group": "horror",
-   "rank": 23
+   "rank": 24
   },
   {
    "id": "com.sukiappstudio.elevatorgame",
@@ -412,7 +429,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.elevatorgame.png",
    "group": "horror",
-   "rank": 24
+   "rank": 25
   },
   {
    "id": "com.sukiappstudio.bloodymary",
@@ -429,7 +446,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bloodymary.png",
    "group": "horror",
-   "rank": 25
+   "rank": 26
   },
   {
    "id": "com.sukiappstudio.threekings",
@@ -446,7 +463,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.threekings.png",
    "group": "horror",
-   "rank": 26
+   "rank": 27
   },
   {
    "id": "com.sukiappstudio.hitorikakurenbo",
@@ -463,7 +480,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hitorikakurenbo.png",
    "group": "horror",
-   "rank": 27
+   "rank": 28
   },
   {
    "id": "com.sukiappstudio.kuchisakeonna",
@@ -480,7 +497,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.kuchisakeonna.png",
    "group": "horror",
-   "rank": 28
+   "rank": 29
   },
   {
    "id": "com.sukiappstudio.krampusnacht",
@@ -497,7 +514,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.krampusnacht.png",
    "group": "horror",
-   "rank": 29
+   "rank": 30
   },
   {
    "id": "com.sukiappstudio.spiritbox",
@@ -514,7 +531,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spiritbox.png",
    "group": "horror",
-   "rank": 30
+   "rank": 31
   },
   {
    "id": "com.sukiappstudio.genielamp",
@@ -531,7 +548,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.genielamp.png",
    "group": "horror",
-   "rank": 31
+   "rank": 32
   },
   {
    "id": "com.sukiappstudio.elsilbon",
@@ -548,7 +565,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.elsilbon.png",
    "group": "horror",
-   "rank": 32
+   "rank": 33
   },
   {
    "id": "com.sukiappstudio.loirabanheiro",
@@ -565,7 +582,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.loirabanheiro.png",
    "group": "horror",
-   "rank": 33
+   "rank": 34
   },
   {
    "id": "com.sukiappstudio.nightwatch",
@@ -582,7 +599,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.nightwatch.png",
    "group": "horror",
-   "rank": 34
+   "rank": 35
   },
   {
    "id": "com.sukiappstudio.omikujishrine",
@@ -598,23 +615,6 @@
     "fr": "Omikuji : sort du sanctuaire"
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.omikujishrine.png",
-   "group": "horror",
-   "rank": 35
-  },
-  {
-   "id": "com.sukiappstudio.ghostlens",
-   "names": {
-    "en": "Ghost Lens: SLS Camera",
-    "ko": "고스트 렌즈: SLS 카메라",
-    "ja": "ゴーストレンズ：SLSカメラ",
-    "pt": "Ghost Lens: Câmera SLS",
-    "ru": "Ghost Lens: SLS-камера",
-    "de": "Ghost Lens: SLS-Kamera",
-    "hi": "Ghost Lens: SLS कैमरा",
-    "vi": "Ghost Lens: Camera SLS",
-    "fr": "Ghost Lens : Caméra SLS"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghostlens.png",
    "group": "horror",
    "rank": 36
   },
