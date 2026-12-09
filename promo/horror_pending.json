@@ -20,22 +20,6 @@
    "group": "horror"
   },
   {
-   "id": "com.sukiappstudio.hauntedroom",
-   "names": {
-    "en": "Haunted Room: Horror Soundscape",
-    "ko": "유령의 방: 공포 사운드스케이프",
-    "ja": "幽霊の部屋：ホラー・サウンドスケープ",
-    "pt": "Haunted Room: Sons de Terror",
-    "ru": "Haunted Room: звуки ужаса",
-    "de": "Haunted Room: Horror-Klangwelt",
-    "hi": "Haunted Room: डरावनी आवाज़ें",
-    "vi": "Haunted Room: Âm Thanh Kinh Dị",
-    "fr": "Haunted Room : ambiance d'horreur"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hauntedroom.png",
-   "group": "horror"
-  },
-  {
    "id": "com.sukiappstudio.nightfallalarm",
    "names": {
     "en": "Nightfall Alarm: Haunted Wake-Up",
