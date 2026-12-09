@@ -5,15 +5,15 @@
   {
    "id": "com.sukiappstudio.ouijaboard",
    "names": {
-    "en": "Ouija Board",
-    "ko": "위자 보드",
-    "ja": "ウィジャボード",
-    "pt": "Tabuleiro Ouija",
-    "ru": "Доска Уиджа",
-    "de": "Ouija-Brett",
-    "hi": "विजा बोर्ड",
-    "vi": "Bảng Ouija",
-    "fr": "Planche Ouija"
+    "en": "Spirit Board",
+    "ko": "영혼의 보드",
+    "ja": "スピリットボード",
+    "pt": "Tabuleiro dos Espíritos",
+    "ru": "Доска духов",
+    "de": "Hexenbrett",
+    "hi": "आत्मा बोर्ड",
+    "vi": "Bảng cầu cơ",
+    "fr": "Planche des esprits"
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ouijaboard.png",
    "group": "horror",
