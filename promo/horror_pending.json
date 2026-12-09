@@ -20,22 +20,6 @@
    "group": "horror"
   },
   {
-   "id": "com.sukiappstudio.darumasan",
-   "names": {
-    "en": "Daruma-san",
-    "ko": "다루마상",
-    "ja": "だるまさん",
-    "pt": "Daruma-san",
-    "ru": "Дарума-сан",
-    "de": "Daruma-san",
-    "hi": "दारुमा-सान",
-    "vi": "Daruma-san",
-    "fr": "Daruma-san"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.darumasan.png",
-   "group": "horror"
-  },
-  {
    "id": "com.sukiappstudio.hauntedroom",
    "names": {
     "en": "Haunted Room: Horror Soundscape",
@@ -49,22 +33,6 @@
     "fr": "Haunted Room : ambiance d'horreur"
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hauntedroom.png",
-   "group": "horror"
-  },
-  {
-   "id": "com.sukiappstudio.scarymaze",
-   "names": {
-    "en": "Steady Hand: The Scary Maze",
-    "ko": "공포 미로: 떨리는 손",
-    "ja": "震える手：恐怖の迷路",
-    "pt": "Mão Firme: Labirinto do Medo",
-    "ru": "Твёрдая рука: Страшный лабиринт",
-    "de": "Ruhige Hand: Das Grusellabyrinth",
-    "hi": "स्टेडी हैंड: डरावनी भूलभुलैया",
-    "vi": "Tay Vững: Mê Cung Kinh Hoàng",
-    "fr": "Main ferme : Le labyrinthe de la peur"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.scarymaze.png",
    "group": "horror"
   },
   {
