@@ -273,6 +273,118 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.tiltcharades.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.starlight",
+   "names": {
+    "en": "Starlight Observatory: Idle",
+    "ko": "별빛 천문대: 방치형",
+    "ja": "星明かりの天文台：放置ゲーム",
+    "pt": "Observatório Estelar: Idle",
+    "ru": "Звёздная обсерватория: idle",
+    "de": "Sternwarte: Idle-Spiel",
+    "hi": "तारों की वेधशाला: आइडल",
+    "vi": "Đài Thiên Văn Ánh Sao",
+    "fr": "Observatoire des étoiles"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.starlight.png",
+   "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.petwhisper",
+   "names": {
+    "en": "Pet Whisper: Funny Pet Cards",
+    "ko": "반려동물 속마음 카드: 웃긴 뽑기",
+    "ja": "ペットのおもしろカード",
+    "pt": "Pet Whisper: Cartas Divertidas",
+    "ru": "Шёпот питомца: смешные карты",
+    "de": "Pet Whisper: Lustige Karten",
+    "hi": "पेट व्हिस्पर: मज़ेदार कार्ड",
+    "vi": "Pet Whisper: Thẻ Vui Thú Cưng",
+    "fr": "Pet Whisper : Cartes drôles"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.petwhisper.png",
+   "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.angelnumbers",
+   "names": {
+    "en": "Angel Numbers",
+    "ko": "엔젤 넘버",
+    "ja": "エンジェルナンバー",
+    "pt": "Números angelicais",
+    "de": "Engelszahlen",
+    "fr": "Nombres angéliques",
+    "es": "Números angelicales",
+    "it": "Numeri angelici",
+    "nl": "Engelengetallen"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.angelnumbers.png",
+   "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.deskreef",
+   "names": {
+    "en": "Desk Reef",
+    "ko": "책상 위 수족관",
+    "ja": "デスク・リーフ",
+    "pt": "Desk Reef",
+    "de": "Desk Reef",
+    "fr": "Desk Reef",
+    "es": "Desk Reef",
+    "it": "Desk Reef",
+    "nl": "Desk Reef"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.deskreef.png",
+   "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.fluidlamp",
+   "names": {
+    "en": "Glow Fluid",
+    "ko": "빛 유체",
+    "ja": "グロウ・フルイド",
+    "pt": "Glow Fluid",
+    "de": "Glow Fluid",
+    "fr": "Glow Fluid",
+    "es": "Glow Fluid",
+    "it": "Glow Fluid",
+    "nl": "Glow Fluid"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.fluidlamp.png",
+   "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.rainwindow",
+   "names": {
+    "en": "Rain Window",
+    "ko": "비 오는 창가",
+    "ja": "雨の窓辺",
+    "pt": "Janela de chuva",
+    "de": "Regenfenster",
+    "fr": "Fenêtre de pluie",
+    "es": "Ventana de lluvia",
+    "it": "Finestra di pioggia",
+    "nl": "Regenraam"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.rainwindow.png",
+   "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.imposterparty",
+   "names": {
+    "en": "Imposter",
+    "ko": "임포스터",
+    "ja": "インポスター",
+    "pt": "Impostor",
+    "de": "Imposter",
+    "fr": "Imposteur",
+    "es": "Impostor",
+    "it": "Impostore",
+    "nl": "Imposter"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.imposterparty.png",
+   "group": "party"
   }
  ]
 }

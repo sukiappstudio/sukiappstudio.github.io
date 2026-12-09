@@ -958,6 +958,41 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghostphoto.png",
    "group": "horror",
    "rank": 56
+  },
+  {
+   "id": "com.sukiappstudio.lallorona",
+   "names": {
+    "en": "La Llorona: The Weeping Woman",
+    "ko": "라 요로나: 우는 여인",
+    "ja": "ラ・ヨローナ：泣く女",
+    "pt": "La Llorona: A Mulher que Chora",
+    "ru": "Ла Йорона: Плачущая женщина",
+    "de": "La Llorona: Die Weinende Frau",
+    "hi": "ला योरोना: रोती हुई औरत",
+    "vi": "La Llorona: Người Đàn Bà Khóc",
+    "fr": "La Llorona : la Pleureuse",
+    "es": "La Llorona: Noche en el Río"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.lallorona.png",
+   "group": "horror",
+   "rank": 57
+  },
+  {
+   "id": "com.sukiappstudio.hauntedmap",
+   "names": {
+    "en": "Haunted Map: Paranormal Spots",
+    "ko": "심령 지도: 심령 스팟",
+    "ja": "心霊マップ: 心霊スポット",
+    "pt": "Mapa Assombrado",
+    "ru": "Карта призраков",
+    "de": "Spukkarte: Spukorte",
+    "hi": "भूतिया नक्शा",
+    "vi": "Bản đồ ma ám",
+    "fr": "Carte des lieux hantés"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hauntedmap.png",
+   "group": "horror",
+   "rank": 58
   }
  ]
 }
