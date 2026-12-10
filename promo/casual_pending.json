@@ -2,5 +2,21 @@
  "version": 1,
  "group": "casual",
  "games": [
+  {
+   "id": "com.sukiappstudio.luckyscratch",
+   "names": {
+    "en": "Lucky Scratch",
+    "ko": "럭키 스크래치",
+    "ja": "ラッキースクラッチ",
+    "pt": "Lucky Scratch",
+    "ru": "Lucky Scratch",
+    "de": "Lucky Scratch",
+    "hi": "Lucky Scratch",
+    "vi": "Lucky Scratch",
+    "fr": "Lucky Scratch"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.luckyscratch.png",
+   "group": "casual"
+  }
  ]
 }
