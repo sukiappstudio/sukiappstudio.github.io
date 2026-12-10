@@ -49,6 +49,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.antfarm.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.roomsweep",
+   "names": {
+    "en": "Room Sweep",
+    "ko": "Room Sweep",
+    "ja": "Room Sweep",
+    "pt": "Room Sweep",
+    "ru": "Room Sweep",
+    "de": "Room Sweep",
+    "hi": "Room Sweep",
+    "vi": "Room Sweep",
+    "fr": "Room Sweep"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.roomsweep.png",
+   "group": "casual"
   }
  ]
 }
