@@ -34,6 +34,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.santacall.png",
    "group": "cozy"
+  },
+  {
+   "id": "com.sukiappstudio.babycry",
+   "names": {
+    "en": "Little Ears: Baby Cry Helper",
+    "ko": "아기 울음 도우미: 리틀 이어스",
+    "ja": "赤ちゃん泣き声ヘルパー：リトルイヤーズ",
+    "pt": "Little Ears: Choro do Bebê",
+    "ru": "Плач малыша: Маленькие ушки",
+    "de": "Little Ears: Babyweinen-Hilfe",
+    "hi": "बच्चा रोए तो मदद: लिटिल ईयर्स",
+    "vi": "Little Ears: Mẹo khi bé khóc",
+    "fr": "Pleurs de bébé : Little Ears"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.babycry.png",
+   "group": "cozy"
   }
  ]
 }

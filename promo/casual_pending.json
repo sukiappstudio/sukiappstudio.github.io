@@ -17,6 +17,38 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.luckyscratch.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.dogwhistle",
+   "names": {
+    "en": "Pup Whistle: Dog Whistle",
+    "ko": "강아지 호루라기: 펍 휘슬",
+    "ja": "犬笛: パップホイッスル",
+    "pt": "Apito de Cachorro: Pup Whistle",
+    "ru": "Свисток для собак: Pup Whistle",
+    "de": "Pup Whistle: Hundepfeife",
+    "hi": "डॉग व्हिसल: पप व्हिसल",
+    "vi": "Còi Chó: Pup Whistle",
+    "fr": "Sifflet à chien : Pup Whistle"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.dogwhistle.png",
+   "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.antfarm",
+   "names": {
+    "en": "Ant Glass: Living Ant Farm",
+    "ko": "개미집 키우기: 앤트 글라스",
+    "ja": "アリの巣観察: アントグラス",
+    "pt": "Fazenda de Formigas: Ant Glass",
+    "ru": "Муравьиная ферма: Ant Glass",
+    "de": "Ant Glass: Lebende Ameisenfarm",
+    "hi": "चींटी फार्म: Ant Glass",
+    "vi": "Ant Glass: Nuôi trại kiến",
+    "fr": "Ant Glass : Fourmilière"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.antfarm.png",
+   "group": "casual"
   }
  ]
 }
