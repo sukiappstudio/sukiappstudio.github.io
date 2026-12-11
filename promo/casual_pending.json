@@ -65,6 +65,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.roomsweep.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.talkingparrot",
+   "names": {
+    "en": "Talking Parrot: Polly Repeats",
+    "ko": "말하는 앵무새: 폴리 따라 말하기",
+    "ja": "おしゃべりインコ: ポリーのものまね",
+    "pt": "Papagaio Falante: Polly",
+    "ru": "Говорящий попугай Полли",
+    "de": "Sprechender Papagei: Polly",
+    "hi": "बोलने वाला तोता: पॉली",
+    "vi": "Vẹt Biết Nói: Polly Nhại Lời",
+    "fr": "Perroquet qui parle : Polly"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.talkingparrot.png",
+   "group": "casual"
   }
  ]
 }
