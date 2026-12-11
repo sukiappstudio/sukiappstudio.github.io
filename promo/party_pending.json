@@ -1,1 +1,151 @@
-{"version": 1, "group": "party", "note": "release-ready party/brain apps; move into games.json (casual group) or a party.json when live on Play", "games": [{"id": "com.sukiappstudio.couplequestions", "names": {"en": "Couple Questions", "ko": "커플 문답", "ja": "カップル質問ゲーム", "pt": "Perguntas de Casal", "ru": "Вопросы для пар", "de": "Paarfragen", "hi": "कपल सवाल", "vi": "Hỏi Đáp Đôi Mình", "fr": "Questions de Couple"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.couplequestions.png", "group": "party"}, {"id": "com.sukiappstudio.spinbottle", "names": {"en": "Spin Bottle", "ko": "병 돌리기", "ja": "ボトル回し", "pt": "Jogo da Garrafa", "de": "Flaschendrehen", "fr": "La Bouteille", "es": "La Botella", "it": "Gira la Bottiglia", "nl": "Flessendraaien"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spinbottle.png", "group": "party"}, {"id": "com.sukiappstudio.ringout", "names": {"en": "Ring Out: Fake Call", "ko": "Ring Out: 가짜 전화", "ja": "Ring Out: 偽着信", "pt": "Ring Out: Ligação Falsa", "ru": "Ring Out: Фейковый звонок", "de": "Ring Out: Fake-Anruf", "hi": "Ring Out: फ़ेक कॉल", "vi": "Ring Out: Cuộc gọi giả", "fr": "Ring Out: Faux appel"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ringout.png", "group": "party"}, {"id": "com.sukiappstudio.crackprank", "names": {"en": "Crack Prank", "ko": "Crack Prank", "ja": "Crack Prank", "pt": "Crack Prank", "ru": "Crack Prank", "de": "Crack Prank", "hi": "Crack Prank", "vi": "Crack Prank", "fr": "Crack Prank"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.crackprank.png", "group": "party"}, {"id": "com.sukiappstudio.moodscanner", "names": {"en": "Mood Print: Mood Scanner Prank", "ko": "기분 스캐너 장난: 무드 프린트", "ja": "気分スキャナーいたずら：ムードプリント", "pt": "Pegadinha: Scanner de Humor", "ru": "Розыгрыш: Сканер настроения", "de": "Stimmungsscanner-Streich", "hi": "मूड स्कैनर प्रैंक: मूड प्रिंट", "vi": "Máy Quét Tâm Trạng: Trò Đùa", "fr": "Scanner d\\'Humeur : Farce"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.moodscanner.png", "group": "party"}, {"id": "com.sukiappstudio.sneaky", "names": {"en": "Sneaky Sounds", "ko": "Sneaky Sounds", "ja": "Sneaky Sounds", "pt": "Sneaky Sounds", "de": "Sneaky Sounds", "fr": "Sneaky Sounds", "es": "Sneaky Sounds", "it": "Sneaky Sounds", "nl": "Sneaky Sounds"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sneaky.png", "group": "party"}, {"id": "com.sukiappstudio.facewarp", "names": {"en": "Face Warp: Funny Face Camera", "ko": "얼굴 왜곡 카메라: 웃긴 얼굴", "ja": "顔変形カメラ: フェイスワープ", "pt": "Face Warp: Câmera Engraçada", "ru": "Face Warp: Смешное лицо", "de": "Face Warp: Lustige Kamera", "hi": "Face Warp: फनी फेस कैमरा", "vi": "Biến Dạng Mặt: Camera Hài Hước", "fr": "Face Warp : Visage Drôle"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.facewarp.png", "group": "party"}, {"id": "com.sukiappstudio.buzzcut", "names": {"en": "Hair Clipper Prank: Buzz Cut", "ko": "바리깡 장난: Buzz Cut", "ja": "バリカン いたずら: Buzz Cut", "pt": "Máquina de Cortar Cabelo Prank", "ru": "Машинка для стрижки: Buzz Cut", "de": "Haarschneider Prank: Buzz Cut", "hi": "Hair Clipper Prank: Buzz Cut", "vi": "Tông đơ troll: Buzz Cut", "fr": "Tondeuse à cheveux : Buzz Cut"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.buzzcut.png", "group": "party"}]}
+{
+ "version": 1,
+ "group": "party",
+ "note": "release-ready party/brain apps; move into games.json (casual group) or a party.json when live on Play",
+ "games": [
+  {
+   "id": "com.sukiappstudio.couplequestions",
+   "names": {
+    "en": "Couple Questions",
+    "ko": "커플 문답",
+    "ja": "カップル質問ゲーム",
+    "pt": "Perguntas de Casal",
+    "ru": "Вопросы для пар",
+    "de": "Paarfragen",
+    "hi": "कपल सवाल",
+    "vi": "Hỏi Đáp Đôi Mình",
+    "fr": "Questions de Couple"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.couplequestions.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.spinbottle",
+   "names": {
+    "en": "Spin Bottle",
+    "ko": "병 돌리기",
+    "ja": "ボトル回し",
+    "pt": "Jogo da Garrafa",
+    "de": "Flaschendrehen",
+    "fr": "La Bouteille",
+    "es": "La Botella",
+    "it": "Gira la Bottiglia",
+    "nl": "Flessendraaien"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spinbottle.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.ringout",
+   "names": {
+    "en": "Ring Out: Fake Call",
+    "ko": "Ring Out: 가짜 전화",
+    "ja": "Ring Out: 偽着信",
+    "pt": "Ring Out: Ligação Falsa",
+    "ru": "Ring Out: Фейковый звонок",
+    "de": "Ring Out: Fake-Anruf",
+    "hi": "Ring Out: फ़ेक कॉल",
+    "vi": "Ring Out: Cuộc gọi giả",
+    "fr": "Ring Out: Faux appel"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ringout.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.crackprank",
+   "names": {
+    "en": "Crack Prank",
+    "ko": "Crack Prank",
+    "ja": "Crack Prank",
+    "pt": "Crack Prank",
+    "ru": "Crack Prank",
+    "de": "Crack Prank",
+    "hi": "Crack Prank",
+    "vi": "Crack Prank",
+    "fr": "Crack Prank"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.crackprank.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.moodscanner",
+   "names": {
+    "en": "Mood Print: Mood Scanner Prank",
+    "ko": "기분 스캐너 장난: 무드 프린트",
+    "ja": "気分スキャナーいたずら：ムードプリント",
+    "pt": "Pegadinha: Scanner de Humor",
+    "ru": "Розыгрыш: Сканер настроения",
+    "de": "Stimmungsscanner-Streich",
+    "hi": "मूड स्कैनर प्रैंक: मूड प्रिंट",
+    "vi": "Máy Quét Tâm Trạng: Trò Đùa",
+    "fr": "Scanner d\\'Humeur : Farce"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.moodscanner.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.sneaky",
+   "names": {
+    "en": "Sneaky Sounds",
+    "ko": "Sneaky Sounds",
+    "ja": "Sneaky Sounds",
+    "pt": "Sneaky Sounds",
+    "de": "Sneaky Sounds",
+    "fr": "Sneaky Sounds",
+    "es": "Sneaky Sounds",
+    "it": "Sneaky Sounds",
+    "nl": "Sneaky Sounds"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sneaky.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.facewarp",
+   "names": {
+    "en": "Face Warp: Funny Face Camera",
+    "ko": "얼굴 왜곡 카메라: 웃긴 얼굴",
+    "ja": "顔変形カメラ: フェイスワープ",
+    "pt": "Face Warp: Câmera Engraçada",
+    "ru": "Face Warp: Смешное лицо",
+    "de": "Face Warp: Lustige Kamera",
+    "hi": "Face Warp: फनी फेस कैमरा",
+    "vi": "Biến Dạng Mặt: Camera Hài Hước",
+    "fr": "Face Warp : Visage Drôle"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.facewarp.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.buzzcut",
+   "names": {
+    "en": "Hair Clipper Prank: Buzz Cut",
+    "ko": "바리깡 장난: Buzz Cut",
+    "ja": "バリカン いたずら: Buzz Cut",
+    "pt": "Máquina de Cortar Cabelo Prank",
+    "ru": "Машинка для стрижки: Buzz Cut",
+    "de": "Haarschneider Prank: Buzz Cut",
+    "hi": "Hair Clipper Prank: Buzz Cut",
+    "vi": "Tông đơ troll: Buzz Cut",
+    "fr": "Tondeuse à cheveux : Buzz Cut"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.buzzcut.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.bingocaller",
+   "names": {
+    "en": "Bingo Caller: 75 & 90 Ball",
+    "ko": "빙고 번호 추첨기: 75·90볼",
+    "ja": "ビンゴマシン: 75・90ボール",
+    "pt": "Sorteador de Bingo: 75 e 90",
+    "ru": "Бинго ведущий: 75 и 90 шаров",
+    "de": "Bingo Zahlenrufer: 75 & 90",
+    "hi": "Tambola: बिंगो नंबर कॉलर",
+    "vi": "Lô tô Bingo: Gọi số 75 & 90",
+    "fr": "Tirage Bingo : 75 et 90 boules"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bingocaller.png",
+   "group": "party"
+  }
+ ]
+}
