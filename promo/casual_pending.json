@@ -81,6 +81,36 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.talkingparrot.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.slimesimulator",
+   "names": {
+    "en": "Slime Simulator ASMR: Goo Lab",
+    "ko": "슬라임 시뮬레이터 ASMR: 구 랩",
+    "ja": "スライムシミュレーター ASMR",
+    "pt": "Slime Simulator ASMR: Goo Lab",
+    "ru": "Симулятор слайма ASMR",
+    "de": "Slime Simulator ASMR: Goo Lab",
+    "hi": "स्लाइम सिम्युलेटर ASMR",
+    "vi": "Slime Simulator ASMR: Goo Lab",
+    "fr": "Slime Simulator ASMR: Goo Lab"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.slimesimulator.png"
+  },
+  {
+   "id": "com.sukiappstudio.fidgettoys",
+   "names": {
+    "en": "Fidget Toys 3D: Antistress",
+    "ko": "피젯 토이 3D: 스트레스 해소",
+    "ja": "フィジェットトイ3D",
+    "pt": "Fidget Toys 3D: Antiestresse",
+    "ru": "Антистресс игрушки 3D",
+    "de": "Fidget Toys 3D: Antistress",
+    "hi": "फ़िजेट टॉयज़ 3D",
+    "vi": "Fidget Toys 3D: Giảm Stress",
+    "fr": "Fidget Toys 3D : Antistress"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.fidgettoys.png"
   }
  ]
 }

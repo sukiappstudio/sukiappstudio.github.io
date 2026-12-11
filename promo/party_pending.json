@@ -146,6 +146,21 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bingocaller.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.stungunprank",
+   "names": {
+    "en": "Stun Gun Prank: Electric Shock",
+    "ko": "전기충격기 장난: 지지직 프랭크",
+    "ja": "スタンガンいたずら：ビリビリ",
+    "pt": "Stun Gun Prank: Choque Falso",
+    "ru": "Шокер розыгрыш: Электрошок",
+    "de": "Elektroschocker Streich",
+    "hi": "स्टन गन प्रैंक: बिजली का झटका",
+    "vi": "Súng Điện Troll: Chích Điện",
+    "fr": "Pistolet Électrique Blague"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.stungunprank.png"
   }
  ]
 }
