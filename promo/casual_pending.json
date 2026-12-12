@@ -232,6 +232,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ramadan.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.sandlab",
+   "names": {
+    "en": "Falling Sand Game: Sand Lab",
+    "ko": "모래 게임: Sand Lab",
+    "ja": "砂シミュレーター: Sand Lab",
+    "pt": "Jogo de Areia: Sand Lab",
+    "ru": "Симулятор песка: Sand Lab",
+    "de": "Falling Sand Spiel: Sand Lab",
+    "hi": "सैंड गेम: Sand Lab",
+    "vi": "Game Cát Rơi: Sand Lab",
+    "fr": "Jeu de Sable: Sand Lab"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sandlab.png",
+   "group": "casual"
   }
  ]
 }
