@@ -240,6 +240,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hueme.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.darksight",
+   "names": {
+    "en": "Dark Sight: Night Vision",
+    "ko": "Dark Sight: 야간투시 카메라",
+    "ja": "Dark Sight: 暗視カメラ",
+    "pt": "Dark Sight: Visão Noturna",
+    "ru": "Dark Sight: Ночное видение",
+    "de": "Dark Sight: Nachtsicht",
+    "hi": "Dark Sight: नाइट विज़न",
+    "vi": "Dark Sight: Nhìn đêm",
+    "fr": "Dark Sight : Vision nocturne"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.darksight.png",
+   "group": "party"
   }
  ]
 }
