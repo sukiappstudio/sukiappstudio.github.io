@@ -143,6 +143,70 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.qiblacompass.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.clapfinder",
+   "names": {
+    "en": "Clap Finder",
+    "ko": "Clap Finder",
+    "ja": "Clap Finder",
+    "pt": "Clap Finder",
+    "ru": "Clap Finder",
+    "de": "Clap Finder",
+    "hi": "Clap Finder",
+    "vi": "Clap Finder",
+    "fr": "Clap Finder"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.clapfinder.png",
+   "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.handsoff",
+   "names": {
+    "en": "Hands Off",
+    "ko": "Hands Off",
+    "ja": "Hands Off",
+    "pt": "Hands Off",
+    "ru": "Hands Off",
+    "de": "Hands Off",
+    "hi": "Hands Off",
+    "vi": "Hands Off",
+    "fr": "Hands Off"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.handsoff.png",
+   "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.speakercleaner",
+   "names": {
+    "en": "Splash Out",
+    "ko": "Splash Out",
+    "ja": "Splash Out",
+    "pt": "Splash Out",
+    "ru": "Splash Out",
+    "de": "Splash Out",
+    "hi": "Splash Out",
+    "vi": "Splash Out",
+    "fr": "Splash Out"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.speakercleaner.png",
+   "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.chargefx",
+   "names": {
+    "en": "Charge FX",
+    "ko": "Charge FX",
+    "ja": "Charge FX",
+    "pt": "Charge FX",
+    "ru": "Charge FX",
+    "de": "Charge FX",
+    "hi": "Charge FX",
+    "vi": "Charge FX",
+    "fr": "Charge FX"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.chargefx.png",
+   "group": "casual"
   }
  ]
 }

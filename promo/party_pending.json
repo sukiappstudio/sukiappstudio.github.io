@@ -161,6 +161,21 @@
     "fr": "Pistolet Électrique Blague"
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.stungunprank.png"
+  },
+  {
+   "id": "com.sukiappstudio.wouldyourather",
+   "names": {
+    "en": "Would You Rather? Party",
+    "ko": "밸런스 게임 파티",
+    "ja": "究極の選択パーティー",
+    "de": "Würdest du eher? Party",
+    "fr": "Tu préfères ? Party",
+    "es": "¿Qué prefieres? Fiesta",
+    "pt": "O que você prefere? Festa",
+    "it": "Preferiresti? Party",
+    "nl": "Wat heb je liever? Party"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.wouldyourather.png"
   }
  ]
 }
