@@ -192,6 +192,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.oldme.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.toonlens",
+   "names": {
+    "en": "Toon Lens: Cartoon Camera",
+    "ko": "Toon Lens: 만화 카메라",
+    "ja": "Toon Lens: 漫画カメラ",
+    "pt": "Toon Lens: Câmera de Desenho",
+    "ru": "Toon Lens: Мультяшная камера",
+    "de": "Toon Lens: Cartoon-Kamera",
+    "hi": "Toon Lens: कार्टून कैमरा",
+    "vi": "Toon Lens: Camera hoạt hình",
+    "fr": "Toon Lens : Caméra Cartoon"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.toonlens.png",
+   "group": "party"
   }
  ]
 }
