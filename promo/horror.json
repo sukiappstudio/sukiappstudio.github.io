@@ -20,23 +20,6 @@
    "rank": 1
   },
   {
-   "id": "com.sukiappstudio.onewishwillow",
-   "names": {
-    "en": "One Wish Willow",
-    "ko": "원 위시 윌로우",
-    "ja": "ワン・ウィッシュ・ウィロー",
-    "pt": "One Wish Willow",
-    "ru": "Ива одного желания",
-    "de": "One Wish Willow",
-    "hi": "One Wish Willow",
-    "vi": "Liễu Ước Nguyện",
-    "fr": "One Wish Willow"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.onewishwillow.png",
-   "group": "horror",
-   "rank": 2
-  },
-  {
    "id": "com.sukiappstudio.ghostlens",
    "names": {
     "en": "Ghost Lens: SLS Camera",
@@ -51,143 +34,75 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghostlens.png",
    "group": "horror",
+   "rank": 2
+  },
+  {
+   "id": "com.sukiappstudio.onewishwillow",
+   "names": {
+    "en": "One Wish Willow",
+    "ko": "원 위시 윌로우",
+    "ja": "ワン・ウィッシュ・ウィロー",
+    "pt": "One Wish Willow",
+    "ru": "Ива одного желания",
+    "de": "One Wish Willow",
+    "hi": "One Wish Willow",
+    "vi": "Liễu Ước Nguyện",
+    "fr": "One Wish Willow"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.onewishwillow.png",
+   "group": "horror",
    "rank": 3
   },
   {
-   "id": "com.sukiappstudio.charliecharlie",
+   "id": "com.sukiappstudio.spiritbox",
    "names": {
-    "en": "Charlie Charlie Challenge",
-    "ko": "찰리 찰리 챌린지",
-    "ja": "チャーリー・チャーリー・チャレンジ",
-    "pt": "Charlie Charlie Challenge",
-    "ru": "Чарли Чарли Челлендж",
-    "de": "Charlie Charlie Challenge",
-    "hi": "चार्ली चार्ली चैलेंज",
-    "vi": "Charlie Charlie Challenge",
-    "fr": "Charlie Charlie Challenge"
+    "en": "Spirit Box: EVP Radio",
+    "ko": "스피릿 박스",
+    "ja": "スピリットボックス",
+    "pt": "Spirit Box: Rádio EVP",
+    "ru": "Spirit Box: EVP-радио",
+    "de": "Spirit Box: EVP-Radio",
+    "hi": "स्पिरिट बॉक्स",
+    "vi": "Spirit Box: Radio EVP",
+    "fr": "Spirit Box : Radio EVP"
    },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.charliecharlie.png",
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spiritbox.png",
    "group": "horror",
    "rank": 4
   },
   {
-   "id": "com.sukiappstudio.hanakosan",
+   "id": "com.sukiappstudio.uforadar",
    "names": {
-    "en": "Hanako-san",
-    "ko": "하나코상",
-    "ja": "トイレの花子さん",
-    "pt": "Hanako-san",
-    "ru": "Ханако-сан",
-    "de": "Hanako-san",
-    "hi": "हानाको-सान",
-    "vi": "Hanako-san",
-    "fr": "Hanako-san"
+    "en": "UFO Radar: Sky Scanner",
+    "ko": "UFO 레이더: 하늘 스캐너",
+    "ja": "UFOレーダー: スカイスキャナー",
+    "pt": "UFO Radar: Scanner do Céu",
+    "ru": "UFO Radar: сканер неба",
+    "de": "UFO Radar: Himmelsscanner",
+    "hi": "UFO रडार: आकाश स्कैनर",
+    "vi": "UFO Radar: Quét Bầu Trời",
+    "fr": "UFO Radar : scanner du ciel"
    },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hanakosan.png",
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.uforadar.png",
    "group": "horror",
    "rank": 5
   },
   {
-   "id": "com.sukiappstudio.kokkurisan",
+   "id": "com.sukiappstudio.spiritpendulum",
    "names": {
-    "en": "Kokkuri-san",
-    "ko": "분신사바",
-    "ja": "コックリさん",
-    "pt": "Kokkuri-san",
-    "ru": "Коккури-сан",
-    "de": "Kokkuri-san",
-    "hi": "कोक्कुरी-सान",
-    "vi": "Kokkuri-san",
-    "fr": "Kokkuri-san"
+    "en": "Spirit Pendulum: Ask Spirits",
+    "ko": "영혼의 추: 영혼에게 묻는 펜듈럼",
+    "ja": "霊の振り子：霊に問うペンデュラム",
+    "pt": "Pêndulo dos Espíritos: Oráculo",
+    "ru": "Маятник духов: спроси духов",
+    "de": "Geisterpendel – Ja oder Nein",
+    "hi": "आत्मा का पेंडुलम: हाँ या ना",
+    "vi": "Con Lắc Linh Hồn: Hỏi Hồn",
+    "fr": "Pendule des Esprits : Oracle"
    },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.kokkurisan.png",
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spiritpendulum.png",
    "group": "horror",
    "rank": 6
-  },
-  {
-   "id": "com.sukiappstudio.midnightgame",
-   "names": {
-    "en": "The Midnight Game",
-    "ko": "미드나잇 게임",
-    "ja": "ミッドナイトゲーム",
-    "pt": "The Midnight Game",
-    "ru": "The Midnight Game",
-    "de": "The Midnight Game",
-    "hi": "The Midnight Game",
-    "vi": "The Midnight Game",
-    "fr": "The Midnight Game"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.midnightgame.png",
-   "group": "horror",
-   "rank": 7
-  },
-  {
-   "id": "com.sukiappstudio.monkeyspaw",
-   "names": {
-    "en": "The Monkey's Paw",
-    "ko": "원숭이 손",
-    "ja": "猿の手",
-    "pt": "A Pata do Macaco",
-    "ru": "Обезьянья лапка",
-    "de": "Die Affenpfote",
-    "hi": "बंदर का पंजा",
-    "vi": "Bàn tay khỉ",
-    "fr": "La Patte de singe"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.monkeyspaw.png",
-   "group": "horror",
-   "rank": 8
-  },
-  {
-   "id": "com.sukiappstudio.satorukun",
-   "names": {
-    "en": "Satoru-kun",
-    "ko": "사토루군",
-    "ja": "さとるくん",
-    "pt": "Satoru-kun",
-    "ru": "Сатору-кун",
-    "de": "Satoru-kun",
-    "hi": "सतोरु-कुन",
-    "vi": "Satoru-kun",
-    "fr": "Satoru-kun"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.satorukun.png",
-   "group": "horror",
-   "rank": 9
-  },
-  {
-   "id": "com.sukiappstudio.kisaragistation",
-   "names": {
-    "en": "Kisaragi Station",
-    "ko": "키사라기역",
-    "ja": "きさらぎ駅",
-    "pt": "Estação Kisaragi",
-    "ru": "Станция Кисараги",
-    "de": "Bahnhof Kisaragi",
-    "hi": "किसारागी स्टेशन",
-    "vi": "Ga Kisaragi",
-    "fr": "Gare de Kisaragi"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.kisaragistation.png",
-   "group": "horror",
-   "rank": 10
-  },
-  {
-   "id": "com.sukiappstudio.ghostradar",
-   "names": {
-    "en": "Ghost Radar: EMF Detector",
-    "ko": "고스트 레이더: EMF 탐지기",
-    "ja": "ゴーストレーダー: EMF探知機",
-    "pt": "Ghost Radar: Detector EMF",
-    "ru": "Ghost Radar: детектор ЭМП",
-    "de": "Ghost Radar: EMF-Detektor",
-    "hi": "घोस्ट रडार: EMF डिटेक्टर",
-    "vi": "Ghost Radar: Máy dò EMF",
-    "fr": "Ghost Radar : détecteur EMF"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghostradar.png",
-   "group": "horror",
-   "rank": 11
   },
   {
    "id": "com.sukiappstudio.crystalball",
@@ -204,7 +119,177 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.crystalball.png",
    "group": "horror",
+   "rank": 7
+  },
+  {
+   "id": "com.sukiappstudio.ghostradar",
+   "names": {
+    "en": "Ghost Radar: EMF Detector",
+    "ko": "고스트 레이더: EMF 탐지기",
+    "ja": "ゴーストレーダー: EMF探知機",
+    "pt": "Ghost Radar: Detector EMF",
+    "ru": "Ghost Radar: детектор ЭМП",
+    "de": "Ghost Radar: EMF-Detektor",
+    "hi": "घोस्ट रडार: EMF डिटेक्टर",
+    "vi": "Ghost Radar: Máy dò EMF",
+    "fr": "Ghost Radar : détecteur EMF"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghostradar.png",
+   "group": "horror",
+   "rank": 8
+  },
+  {
+   "id": "com.sukiappstudio.elevatorgame",
+   "names": {
+    "en": "Elevator Game: Another World",
+    "ko": "엘리베이터 게임: 다른 세계로",
+    "ja": "エレベーターゲーム：異世界へ",
+    "pt": "Elevator Game: Outro Mundo",
+    "ru": "Elevator Game: Другой мир",
+    "de": "Elevator Game: Andere Welt",
+    "hi": "Elevator Game: दूसरी दुनिया",
+    "vi": "Elevator Game: Thế giới khác",
+    "fr": "Elevator Game : L’autre monde"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.elevatorgame.png",
+   "group": "horror",
+   "rank": 9
+  },
+  {
+   "id": "com.sukiappstudio.dowsingrods",
+   "names": {
+    "en": "Dowsing Rods: Spirit Finder",
+    "ko": "다우징 로드: 영혼 탐지기",
+    "ja": "ダウジングロッド: 霊探知機",
+    "pt": "Dowsing Rods: Busca Espíritos",
+    "ru": "Dowsing Rods: поиск духов",
+    "de": "Dowsing Rods: Geistersucher",
+    "hi": "डाउज़िंग रॉड: आत्मा खोजक",
+    "vi": "Dowsing Rods: Tìm linh hồn",
+    "fr": "Dowsing Rods : esprits cachés"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.dowsingrods.png",
+   "group": "horror",
+   "rank": 10
+  },
+  {
+   "id": "com.sukiappstudio.charliecharlie",
+   "names": {
+    "en": "Charlie Charlie Challenge",
+    "ko": "찰리 찰리 챌린지",
+    "ja": "チャーリー・チャーリー・チャレンジ",
+    "pt": "Charlie Charlie Challenge",
+    "ru": "Чарли Чарли Челлендж",
+    "de": "Charlie Charlie Challenge",
+    "hi": "चार्ली चार्ली चैलेंज",
+    "vi": "Charlie Charlie Challenge",
+    "fr": "Charlie Charlie Challenge"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.charliecharlie.png",
+   "group": "horror",
+   "rank": 11
+  },
+  {
+   "id": "com.sukiappstudio.hanakosan",
+   "names": {
+    "en": "Hanako-san",
+    "ko": "하나코상",
+    "ja": "トイレの花子さん",
+    "pt": "Hanako-san",
+    "ru": "Ханако-сан",
+    "de": "Hanako-san",
+    "hi": "हानाको-सान",
+    "vi": "Hanako-san",
+    "fr": "Hanako-san"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hanakosan.png",
+   "group": "horror",
    "rank": 12
+  },
+  {
+   "id": "com.sukiappstudio.kokkurisan",
+   "names": {
+    "en": "Kokkuri-san",
+    "ko": "분신사바",
+    "ja": "コックリさん",
+    "pt": "Kokkuri-san",
+    "ru": "Коккури-сан",
+    "de": "Kokkuri-san",
+    "hi": "कोक्कुरी-सान",
+    "vi": "Kokkuri-san",
+    "fr": "Kokkuri-san"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.kokkurisan.png",
+   "group": "horror",
+   "rank": 13
+  },
+  {
+   "id": "com.sukiappstudio.midnightgame",
+   "names": {
+    "en": "The Midnight Game",
+    "ko": "미드나잇 게임",
+    "ja": "ミッドナイトゲーム",
+    "pt": "The Midnight Game",
+    "ru": "The Midnight Game",
+    "de": "The Midnight Game",
+    "hi": "The Midnight Game",
+    "vi": "The Midnight Game",
+    "fr": "The Midnight Game"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.midnightgame.png",
+   "group": "horror",
+   "rank": 14
+  },
+  {
+   "id": "com.sukiappstudio.monkeyspaw",
+   "names": {
+    "en": "The Monkey's Paw",
+    "ko": "원숭이 손",
+    "ja": "猿の手",
+    "pt": "A Pata do Macaco",
+    "ru": "Обезьянья лапка",
+    "de": "Die Affenpfote",
+    "hi": "बंदर का पंजा",
+    "vi": "Bàn tay khỉ",
+    "fr": "La Patte de singe"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.monkeyspaw.png",
+   "group": "horror",
+   "rank": 15
+  },
+  {
+   "id": "com.sukiappstudio.satorukun",
+   "names": {
+    "en": "Satoru-kun",
+    "ko": "사토루군",
+    "ja": "さとるくん",
+    "pt": "Satoru-kun",
+    "ru": "Сатору-кун",
+    "de": "Satoru-kun",
+    "hi": "सतोरु-कुन",
+    "vi": "Satoru-kun",
+    "fr": "Satoru-kun"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.satorukun.png",
+   "group": "horror",
+   "rank": 16
+  },
+  {
+   "id": "com.sukiappstudio.kisaragistation",
+   "names": {
+    "en": "Kisaragi Station",
+    "ko": "키사라기역",
+    "ja": "きさらぎ駅",
+    "pt": "Estação Kisaragi",
+    "ru": "Станция Кисараги",
+    "de": "Bahnhof Kisaragi",
+    "hi": "किसारागी स्टेशन",
+    "vi": "Ga Kisaragi",
+    "fr": "Gare de Kisaragi"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.kisaragistation.png",
+   "group": "horror",
+   "rank": 17
   },
   {
    "id": "com.sukiappstudio.spiritglass",
@@ -224,7 +309,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spiritglass.png",
    "group": "horror",
-   "rank": 13
+   "rank": 18
   },
   {
    "id": "com.sukiappstudio.juegocopa",
@@ -242,7 +327,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.juegocopa.png",
    "group": "horror",
-   "rank": 14
+   "rank": 19
   },
   {
    "id": "com.sukiappstudio.ghostcaller",
@@ -259,7 +344,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghostcaller.png",
    "group": "horror",
-   "rank": 15
+   "rank": 20
   },
   {
    "id": "com.sukiappstudio.curseddoll",
@@ -276,7 +361,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.curseddoll.png",
    "group": "horror",
-   "rank": 16
+   "rank": 21
   },
   {
    "id": "com.sukiappstudio.midnighttales",
@@ -293,41 +378,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.midnighttales.png",
    "group": "horror",
-   "rank": 17
-  },
-  {
-   "id": "com.sukiappstudio.spiritpendulum",
-   "names": {
-    "en": "Spirit Pendulum: Ask Spirits",
-    "ko": "영혼의 추: 영혼에게 묻는 펜듈럼",
-    "ja": "霊の振り子：霊に問うペンデュラム",
-    "pt": "Pêndulo dos Espíritos: Oráculo",
-    "ru": "Маятник духов: спроси духов",
-    "de": "Geisterpendel – Ja oder Nein",
-    "hi": "आत्मा का पेंडुलम: हाँ या ना",
-    "vi": "Con Lắc Linh Hồn: Hỏi Hồn",
-    "fr": "Pendule des Esprits : Oracle"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spiritpendulum.png",
-   "group": "horror",
-   "rank": 18
-  },
-  {
-   "id": "com.sukiappstudio.dowsingrods",
-   "names": {
-    "en": "Dowsing Rods: Spirit Finder",
-    "ko": "다우징 로드: 영혼 탐지기",
-    "ja": "ダウジングロッド: 霊探知機",
-    "pt": "Dowsing Rods: Busca Espíritos",
-    "ru": "Dowsing Rods: поиск духов",
-    "de": "Dowsing Rods: Geistersucher",
-    "hi": "डाउज़िंग रॉड: आत्मा खोजक",
-    "vi": "Dowsing Rods: Tìm linh hồn",
-    "fr": "Dowsing Rods : esprits cachés"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.dowsingrods.png",
-   "group": "horror",
-   "rank": 19
+   "rank": 22
   },
   {
    "id": "com.sukiappstudio.waxoracle",
@@ -344,7 +395,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.waxoracle.png",
    "group": "horror",
-   "rank": 20
+   "rank": 23
   },
   {
    "id": "com.sukiappstudio.zenertrials",
@@ -361,7 +412,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.zenertrials.png",
    "group": "horror",
-   "rank": 21
+   "rank": 24
   },
   {
    "id": "com.sukiappstudio.cursedcountdown",
@@ -378,7 +429,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.cursedcountdown.png",
    "group": "horror",
-   "rank": 22
+   "rank": 25
   },
   {
    "id": "com.sukiappstudio.pastlifemirror",
@@ -395,7 +446,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.pastlifemirror.png",
    "group": "horror",
-   "rank": 23
+   "rank": 26
   },
   {
    "id": "com.sukiappstudio.wish1111",
@@ -412,24 +463,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.wish1111.png",
    "group": "horror",
-   "rank": 24
-  },
-  {
-   "id": "com.sukiappstudio.elevatorgame",
-   "names": {
-    "en": "Elevator Game: Another World",
-    "ko": "엘리베이터 게임: 다른 세계로",
-    "ja": "エレベーターゲーム：異世界へ",
-    "pt": "Elevator Game: Outro Mundo",
-    "ru": "Elevator Game: Другой мир",
-    "de": "Elevator Game: Andere Welt",
-    "hi": "Elevator Game: दूसरी दुनिया",
-    "vi": "Elevator Game: Thế giới khác",
-    "fr": "Elevator Game : L’autre monde"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.elevatorgame.png",
-   "group": "horror",
-   "rank": 25
+   "rank": 27
   },
   {
    "id": "com.sukiappstudio.bloodymary",
@@ -446,7 +480,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bloodymary.png",
    "group": "horror",
-   "rank": 26
+   "rank": 28
   },
   {
    "id": "com.sukiappstudio.threekings",
@@ -463,7 +497,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.threekings.png",
    "group": "horror",
-   "rank": 27
+   "rank": 29
   },
   {
    "id": "com.sukiappstudio.hitorikakurenbo",
@@ -480,7 +514,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hitorikakurenbo.png",
    "group": "horror",
-   "rank": 28
+   "rank": 30
   },
   {
    "id": "com.sukiappstudio.kuchisakeonna",
@@ -497,7 +531,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.kuchisakeonna.png",
    "group": "horror",
-   "rank": 29
+   "rank": 31
   },
   {
    "id": "com.sukiappstudio.krampusnacht",
@@ -514,24 +548,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.krampusnacht.png",
    "group": "horror",
-   "rank": 30
-  },
-  {
-   "id": "com.sukiappstudio.spiritbox",
-   "names": {
-    "en": "Spirit Box: EVP Radio",
-    "ko": "스피릿 박스",
-    "ja": "スピリットボックス",
-    "pt": "Spirit Box: Rádio EVP",
-    "ru": "Spirit Box: EVP-радио",
-    "de": "Spirit Box: EVP-Radio",
-    "hi": "स्पिरिट बॉक्स",
-    "vi": "Spirit Box: Radio EVP",
-    "fr": "Spirit Box : Radio EVP"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spiritbox.png",
-   "group": "horror",
-   "rank": 31
+   "rank": 32
   },
   {
    "id": "com.sukiappstudio.genielamp",
@@ -548,7 +565,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.genielamp.png",
    "group": "horror",
-   "rank": 32
+   "rank": 33
   },
   {
    "id": "com.sukiappstudio.elsilbon",
@@ -565,7 +582,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.elsilbon.png",
    "group": "horror",
-   "rank": 33
+   "rank": 34
   },
   {
    "id": "com.sukiappstudio.loirabanheiro",
@@ -582,7 +599,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.loirabanheiro.png",
    "group": "horror",
-   "rank": 34
+   "rank": 35
   },
   {
    "id": "com.sukiappstudio.nightwatch",
@@ -599,7 +616,7 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.nightwatch.png",
    "group": "horror",
-   "rank": 35
+   "rank": 36
   },
   {
    "id": "com.sukiappstudio.omikujishrine",
@@ -615,23 +632,6 @@
     "fr": "Omikuji : sort du sanctuaire"
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.omikujishrine.png",
-   "group": "horror",
-   "rank": 36
-  },
-  {
-   "id": "com.sukiappstudio.uforadar",
-   "names": {
-    "en": "UFO Radar: Sky Scanner",
-    "ko": "UFO 레이더: 하늘 스캐너",
-    "ja": "UFOレーダー: スカイスキャナー",
-    "pt": "UFO Radar: Scanner do Céu",
-    "ru": "UFO Radar: сканер неба",
-    "de": "UFO Radar: Himmelsscanner",
-    "hi": "UFO रडार: आकाश स्कैनर",
-    "vi": "UFO Radar: Quét Bầu Trời",
-    "fr": "UFO Radar : scanner du ciel"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.uforadar.png",
    "group": "horror",
    "rank": 37
   },
