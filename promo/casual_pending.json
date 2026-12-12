@@ -111,6 +111,38 @@
     "fr": "Fidget Toys 3D : Antistress"
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.fidgettoys.png"
+  },
+  {
+   "id": "com.sukiappstudio.iqtest",
+   "names": {
+    "en": "IQ Test: Free Full Results",
+    "ko": "IQ 테스트: 무료 전체 결과",
+    "ja": "IQテスト：無料で全結果",
+    "pt": "Teste de QI: Resultado Grátis",
+    "ru": "IQ тест: полный результат",
+    "de": "IQ Test: Ergebnis gratis",
+    "hi": "IQ टेस्ट: पूरा रिज़ल्ट मुफ़्त",
+    "vi": "Kiểm tra IQ: Kết quả miễn phí",
+    "fr": "Test de QI : Résultat Gratuit"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.iqtest.png",
+   "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.qiblacompass",
+   "names": {
+    "en": "Qibla Compass & Prayer Times",
+    "ko": "키블라 나침반 & 기도 시간",
+    "ja": "キブラコンパス＆礼拝時間",
+    "pt": "Bússola Qibla e Hora da Oração",
+    "ru": "Кибла компас и время намаза",
+    "de": "Qibla Kompass & Gebetszeiten",
+    "hi": "क़िबला कम्पास और नमाज़ का समय",
+    "vi": "La bàn Qibla & Giờ cầu nguyện",
+    "fr": "Boussole Qibla & Heure Prière"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.qiblacompass.png",
+   "group": "casual"
   }
  ]
 }
