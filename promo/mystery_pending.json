@@ -133,6 +133,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.luckydayalmanac.png",
    "group": "mystery"
+  },
+  {
+   "id": "com.sukiappstudio.starsign",
+   "names": {
+    "en": "Horoscope: Star Sign Daily",
+    "ko": "별자리 운세: 오늘의 운세·궁합",
+    "ja": "星座占い：今日の運勢と相性",
+    "pt": "Horóscopo Diário: Signos",
+    "ru": "Гороскоп на каждый день",
+    "de": "Horoskop täglich: Sternzeichen",
+    "hi": "राशिफल: आज का राशि भविष्य",
+    "vi": "Cung Hoàng Đạo: Tử Vi Hôm Nay",
+    "fr": "Horoscope du Jour : Signes"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.starsign.png",
+   "group": "mystery"
   }
  ]
 }

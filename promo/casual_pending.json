@@ -207,6 +207,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.chargefx.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.pupid",
+   "names": {
+    "en": "Dog Breed Scanner: Pup ID",
+    "ko": "강아지 견종 판별 스캐너: Pup ID",
+    "ja": "犬種判定・犬種診断: Pup ID",
+    "pt": "Scanner de Raça de Cachorro",
+    "ru": "Определитель пород собак",
+    "de": "Hunderasse erkennen: Pup ID",
+    "hi": "कुत्ते की नस्ल पहचानें: Pup ID",
+    "vi": "Nhận diện giống chó: Pup ID",
+    "fr": "Scanner race de chien : Pup ID"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.pupid.png",
+   "group": "casual"
   }
  ]
 }
