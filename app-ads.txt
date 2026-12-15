@@ -60,6 +60,7 @@ openx.com, 561446248, RESELLER, 6a698e2ec38604c6
 openx.com, 563905670, RESELLER, 6a698e2ec38604c6
 openx.com, 565175463, RESELLER, 6a698e2ec38604c6
 opera.com, pub6148735850944, RESELLER, 55a0c5fd61378de3
+pangleglobal.com, 5048402, DIRECT
 playdigo.com, 1965, RESELLER
 playwire.com, 1018531, RESELLER
 pokkt.com, 6246, RESELLER, c45702d9311e25fd
@@ -137,8 +138,8 @@ triplelift.com, 12908, RESELLER, 6c33edb13117fd86
 triplelift.com, 13883, RESELLER, 6c33edb13117fd86
 triplelift.com, 14127, RESELLER, 6c33edb13117fd86
 triplelift.com, 14594, RESELLER, 6c33edb13117fd86
-triplelift.com, 14705-EB, RESELLER
 triplelift.com, 14705, RESELLER, 6c33edb13117fd86
+triplelift.com, 14705-EB, RESELLER
 triplelift.com, 14709, RESELLER, 6c33edb13117fd86
 triplelift.com, 14716, RESELLER, 6c33edb13117fd86
 triplelift.com, 14798, RESELLER, 6c33edb13117fd86
@@ -157,6 +158,7 @@ video.unrulymedia.com, 947824792, RESELLER
 videoheroes.tv, 212499, RESELLER, 064bc410192443d8
 vidoomy.com, 8953515, RESELLER
 voisetech.com, 1066, RESELLER
+vungle.com, 6b20b811534cefa69b8ed94d, DIRECT, c107d686becd2d77
 xandr.com, 13799, RESELLER
 xandr.com, 17779, RESELLER
 xandr.com, 7353, RESELLER
