@@ -993,6 +993,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hauntedmap.png",
    "group": "horror",
    "rank": 58
+  },
+  {
+   "id": "com.sukiappstudio.thermalghost",
+   "names": {
+    "en": "Ghost Thermal Camera",
+    "ko": "고스트 열화상 카메라",
+    "ja": "ゴースト・サーマルカメラ",
+    "pt": "Câmera Térmica Fantasma",
+    "ru": "Термокамера призраков",
+    "de": "Geister-Wärmebildkamera",
+    "hi": "घोस्ट थर्मल कैमरा",
+    "vi": "Camera Nhiệt Ma",
+    "fr": "Caméra Thermique Fantôme"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.thermalghost.png",
+   "group": "horror",
+   "rank": 59
   }
  ]
 }
