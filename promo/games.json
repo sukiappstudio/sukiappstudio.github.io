@@ -385,6 +385,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.imposterparty.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.liedetector",
+   "names": {
+    "en": "Lie Detector",
+    "ko": "거짓말 탐지기",
+    "ja": "うそ発見器",
+    "pt": "Detector de Mentiras",
+    "ru": "Lie Detector",
+    "de": "Lügendetektor",
+    "hi": "Lie Detector",
+    "vi": "Lie Detector",
+    "fr": "Détecteur de Mensonge"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.liedetector.png",
+   "group": "casual"
   }
  ]
 }
