@@ -225,15 +225,6 @@
    "group": "casual"
   },
   {
-   "id": "com.sukiappstudio.ramadan",
-   "names": {
-    "en": "Ramadan 2027: Sehri & Iftar",
-    "fr": "Ramadan 2027 : Suhour & Iftar"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ramadan.png",
-   "group": "casual"
-  },
-  {
    "id": "com.sukiappstudio.sandlab",
    "names": {
     "en": "Falling Sand Game: Sand Lab",
