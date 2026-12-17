@@ -255,6 +255,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.squeak.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.spraywall",
+   "names": {
+    "en": "Graffiti Spray Paint Simulator",
+    "ko": "그래피티 스프레이 페인트 시뮬레이터",
+    "ja": "グラフィティ スプレー落書きシミュレーター",
+    "pt": "Simulador de Grafite e Spray",
+    "ru": "Граффити: симулятор баллончика",
+    "de": "Graffiti Sprühdose Simulator",
+    "hi": "ग्रैफ़िटी स्प्रे पेंट गेम",
+    "vi": "Vẽ Graffiti Sơn Xịt",
+    "fr": "Graffiti Bombe de Peinture"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spraywall.png",
+   "group": "casual"
   }
  ]
 }
