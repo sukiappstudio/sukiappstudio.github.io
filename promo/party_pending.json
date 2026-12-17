@@ -288,6 +288,21 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.facemorph.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.fisheye",
+   "names": {
+    "en": "Fisheye Camera: Retro VHS Lens",
+    "ko": "어안 카메라: 레트로 VHS 렌즈",
+    "ja": "魚眼カメラ：レトロVHSレンズ",
+    "pt": "Câmera Olho de Peixe: VHS",
+    "ru": "Камера рыбий глаз: ретро VHS",
+    "de": "Fischauge Kamera: Retro VHS",
+    "hi": "फ़िशआई कैमरा: रेट्रो VHS लेंस",
+    "vi": "Camera Mắt Cá: Ống Kính VHS",
+    "fr": "Caméra Fisheye : Rétro VHS"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.fisheye.png"
   }
  ]
 }
