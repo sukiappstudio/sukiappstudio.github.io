@@ -210,22 +210,6 @@
    "group": "party"
   },
   {
-   "id": "com.sukiappstudio.hueme",
-   "names": {
-    "en": "Hair Color Changer: Hue Me",
-    "ko": "머리 염색 어플: Hue Me",
-    "ja": "髪色シミュレーション: Hue Me",
-    "pt": "Mudar cor do cabelo: Hue Me",
-    "ru": "Изменить цвет волос: Hue Me",
-    "de": "Haarfarbe ändern: Hue Me",
-    "hi": "बालों का रंग बदलें: Hue Me",
-    "vi": "Đổi màu tóc: Hue Me",
-    "fr": "Couleur Cheveux: Hue Me"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hueme.png",
-   "group": "party"
-  },
-  {
    "id": "com.sukiappstudio.darksight",
    "names": {
     "en": "Dark Sight: Night Vision",
