@@ -272,6 +272,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.revit.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.facemorph",
+   "names": {
+    "en": "Morph Me: Face Morph",
+    "ko": "Morph Me: 얼굴 모핑",
+    "ja": "Morph Me: 顔モーフィング",
+    "pt": "Morph Me: Morphing Facial",
+    "ru": "Morph Me: Морфинг лица",
+    "de": "Morph Me: Gesichter morphen",
+    "hi": "Morph Me: फेस मॉर्फ",
+    "vi": "Morph Me: Biến đổi khuôn mặt",
+    "fr": "Morph Me: Morphing visage"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.facemorph.png",
+   "group": "party"
   }
  ]
 }
