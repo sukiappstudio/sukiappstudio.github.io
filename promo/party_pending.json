@@ -335,6 +335,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sirenbox.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.kidspolice",
+   "names": {
+    "en": "Kids Police Call",
+    "ko": "아이 경찰 전화",
+    "ja": "警察から電話 キッズ",
+    "pt": "Ligação da Polícia p/ Crianças",
+    "ru": "Звонок от полиции для детей",
+    "de": "Polizei Anruf für Kinder",
+    "hi": "बच्चों के लिए पुलिस कॉल",
+    "vi": "Cuộc gọi công an cho bé",
+    "fr": "Appel de la police enfants"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.kidspolice.png",
+   "group": "party"
   }
  ]
 }
