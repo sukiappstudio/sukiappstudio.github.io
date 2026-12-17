@@ -1010,6 +1010,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.thermalghost.png",
    "group": "horror",
    "rank": 59
+  },
+  {
+   "id": "com.sukiappstudio.ghosthunterkit",
+   "names": {
+    "en": "Ghost Hunting Tools: EMF EVP",
+    "ko": "유령 탐지기: EMF EVP 고스트 헌터",
+    "ja": "心霊探知機: EMF EVP ゴースト調査",
+    "pt": "Detector de fantasmas EMF EVP",
+    "ru": "Детектор призраков: EMF EVP",
+    "de": "Geisterdetektor: EMF EVP Radar",
+    "hi": "भूत डिटेक्टर: EMF EVP रडार",
+    "vi": "Máy dò ma: EMF EVP Săn Ma",
+    "fr": "Détecteur de fantômes: EMF EVP"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghosthunterkit.png",
+   "group": "horror",
+   "rank": 60
   }
  ]
 }
