@@ -490,6 +490,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.qiblacompass.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.bingocaller",
+   "names": {
+    "en": "Bingo Caller: 75 & 90 Ball",
+    "ko": "빙고 번호 추첨기: 75·90볼",
+    "ja": "ビンゴマシン: 75・90ボール",
+    "pt": "Sorteador de Bingo: 75 e 90",
+    "ru": "Бинго ведущий: 75 и 90 шаров",
+    "de": "Bingo Zahlenrufer: 75 & 90",
+    "hi": "Tambola: बिंगो नंबर कॉलर",
+    "vi": "Lô tô Bingo: Gọi số 75 & 90",
+    "fr": "Tirage Bingo : 75 et 90 boules"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bingocaller.png",
+   "group": "party"
   }
  ]
 }
