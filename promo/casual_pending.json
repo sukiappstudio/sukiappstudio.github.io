@@ -271,6 +271,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spraywall.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.emojiblender",
+   "names": {
+    "en": "Emoji Blender",
+    "ko": "이모지 블렌더",
+    "ja": "絵文字ブレンダー",
+    "pt": "Emoji Blender",
+    "ru": "Эмодзи-блендер",
+    "de": "Emoji Blender",
+    "hi": "इमोजी ब्लेंडर",
+    "vi": "Emoji Blender",
+    "fr": "Emoji Blender"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.emojiblender.png",
+   "group": "casual"
   }
  ]
 }
