@@ -367,6 +367,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.farsight.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.sirenbox",
+   "names": {
+    "en": "Siren Box",
+    "ko": "사이렌 박스",
+    "ja": "サイレンボックス",
+    "pt": "Siren Box",
+    "ru": "Siren Box",
+    "de": "Siren Box",
+    "hi": "Siren Box",
+    "vi": "Siren Box",
+    "fr": "Siren Box"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sirenbox.png",
+   "group": "party"
   }
  ]
 }
