@@ -442,6 +442,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sandlab.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.ringout",
+   "names": {
+    "en": "Ring Out: Fake Call",
+    "ko": "Ring Out: 가짜 전화",
+    "ja": "Ring Out: 偽着信",
+    "pt": "Ring Out: Ligação Falsa",
+    "ru": "Ring Out: Фейковый звонок",
+    "de": "Ring Out: Fake-Anruf",
+    "hi": "Ring Out: फ़ेक कॉल",
+    "vi": "Ring Out: Cuộc gọi giả",
+    "fr": "Ring Out: Faux appel"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ringout.png",
+   "group": "party"
   }
  ]
 }
