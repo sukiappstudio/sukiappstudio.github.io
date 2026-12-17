@@ -98,22 +98,6 @@
    "group": "casual"
   },
   {
-   "id": "com.sukiappstudio.qiblacompass",
-   "names": {
-    "en": "Qibla Compass & Prayer Times",
-    "ko": "키블라 나침반 & 기도 시간",
-    "ja": "キブラコンパス＆礼拝時間",
-    "pt": "Bússola Qibla e Hora da Oração",
-    "ru": "Кибла компас и время намаза",
-    "de": "Qibla Kompass & Gebetszeiten",
-    "hi": "क़िबला कम्पास और नमाज़ का समय",
-    "vi": "La bàn Qibla & Giờ cầu nguyện",
-    "fr": "Boussole Qibla & Heure Prière"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.qiblacompass.png",
-   "group": "casual"
-  },
-  {
    "id": "com.sukiappstudio.clapfinder",
    "names": {
     "en": "Clap Finder",
