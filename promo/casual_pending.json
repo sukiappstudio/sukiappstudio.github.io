@@ -239,6 +239,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sandlab.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.squeak",
+   "names": {
+    "en": "Squeak! Dog Toy Sounds",
+    "ko": "삑삑! 강아지 장난감 소리",
+    "ja": "ピコピコ！犬のおもちゃの音",
+    "pt": "Squeak! Sons de Brinquedo de Cachorro",
+    "ru": "Пищалка! Звуки игрушек для собак",
+    "de": "Squeak! Hundespielzeug-Geräusche",
+    "hi": "स्क्वीक! कुत्ते के खिलौनों की आवाज़",
+    "vi": "Squeak! Âm thanh đồ chơi cho chó",
+    "fr": "Squeak! Sons de jouets pour chien"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.squeak.png",
+   "group": "casual"
   }
  ]
 }
