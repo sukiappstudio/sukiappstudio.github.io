@@ -399,6 +399,38 @@
       },
       "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ledsign.png",
       "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.gunsounds",
+      "names": {
+        "en": "Gun Sounds",
+        "ko": "총소리",
+        "ja": "銃の音",
+        "pt": "Sons de Armas",
+        "ru": "Звуки оружия",
+        "de": "Waffen Sounds",
+        "hi": "गन साउंड",
+        "vi": "Âm Thanh Súng",
+        "fr": "Bruit d’Arme"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.gunsounds.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.inktry",
+      "names": {
+        "en": "Ink Try",
+        "ko": "Ink Try",
+        "ja": "Ink Try",
+        "pt": "Ink Try",
+        "ru": "Ink Try",
+        "de": "Ink Try",
+        "hi": "Ink Try",
+        "vi": "Ink Try",
+        "fr": "Ink Try"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.inktry.png",
+      "group": "party"
     }
   ]
 }
