@@ -575,6 +575,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.braceface.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.mostwanted",
+   "names": {
+    "en": "Most Wanted",
+    "ko": "현상수배 포스터",
+    "ja": "指名手配ポスター",
+    "pt": "Cartaz Procurado",
+    "ru": "Плакат розыска",
+    "de": "Steckbrief",
+    "hi": "वांछित पोस्टर",
+    "vi": "Poster truy nã",
+    "fr": "Avis de recherche"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.mostwanted.png",
+   "group": "party"
   }
  ]
 }
