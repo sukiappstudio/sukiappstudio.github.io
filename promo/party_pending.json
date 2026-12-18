@@ -527,6 +527,38 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.agelens.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.chatstory",
+   "names": {
+    "en": "Chat Story",
+    "ko": "Chat Story",
+    "ja": "Chat Story",
+    "pt": "Chat Story",
+    "ru": "Chat Story",
+    "de": "Chat Story",
+    "hi": "Chat Story",
+    "vi": "Chat Story",
+    "fr": "Chat Story"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.chatstory.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.hackerscreen",
+   "names": {
+    "en": "Hacker Screen",
+    "ko": "Hacker Screen",
+    "ja": "Hacker Screen",
+    "pt": "Hacker Screen",
+    "ru": "Hacker Screen",
+    "de": "Hacker Screen",
+    "hi": "Hacker Screen",
+    "vi": "Hacker Screen",
+    "fr": "Hacker Screen"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hackerscreen.png",
+   "group": "party"
   }
  ]
 }
