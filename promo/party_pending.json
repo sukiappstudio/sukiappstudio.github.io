@@ -463,6 +463,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.facescore.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.clonecam",
+   "names": {
+    "en": "Clone Camera: Copy Me",
+    "ko": "분신 카메라: Clone Camera",
+    "ja": "分身カメラ: Clone Camera",
+    "pt": "Câmera Clone: Clone Camera",
+    "ru": "Камера клонов: Clone Camera",
+    "de": "Klon-Kamera: Clone Camera",
+    "hi": "क्लोन कैमरा: Clone Camera",
+    "vi": "Máy ảnh nhân bản: Clone Camera",
+    "fr": "Caméra Clone : Clone Camera"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.clonecam.png",
+   "group": "party"
   }
  ]
 }
