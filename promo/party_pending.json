@@ -559,6 +559,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hackerscreen.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.braceface",
+   "names": {
+    "en": "Brace Face",
+    "ko": "Brace Face",
+    "ja": "Brace Face",
+    "pt": "Brace Face",
+    "ru": "Brace Face",
+    "de": "Brace Face",
+    "hi": "Brace Face",
+    "vi": "Brace Face",
+    "fr": "Brace Face"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.braceface.png",
+   "group": "party"
   }
  ]
 }
