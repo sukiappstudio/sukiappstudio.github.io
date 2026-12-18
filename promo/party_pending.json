@@ -383,6 +383,22 @@
       },
       "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.partylights.png",
       "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.ledsign",
+      "names": {
+        "en": "LED Sign",
+        "ko": "LED 전광판",
+        "ja": "LED電光掲示板",
+        "pt": "Letreiro LED",
+        "ru": "Бегущая строка LED",
+        "de": "LED Laufschrift",
+        "hi": "LED बैनर",
+        "vi": "Bảng LED chạy chữ",
+        "fr": "Panneau LED défilant"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ledsign.png",
+      "group": "party"
     }
   ]
 }
