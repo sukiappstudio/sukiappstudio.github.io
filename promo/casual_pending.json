@@ -224,6 +224,54 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.emojiblender.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.catid",
+   "names": {
+    "en": "Cat Breed Scanner: Cat ID",
+    "ko": "고양이 품종 판별: Cat ID",
+    "ja": "猫種判定スキャナー: Cat ID",
+    "pt": "Identificar raça gato: Cat ID",
+    "ru": "Порода кошки по фото: Cat ID",
+    "de": "Katzenrasse erkennen: Cat ID",
+    "hi": "बिल्ली की नस्ल पहचानें: Cat ID",
+    "vi": "Nhận diện giống mèo: Cat ID",
+    "fr": "Race de chat par photo: Cat ID"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.catid.png",
+   "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.colorlens",
+   "names": {
+    "en": "Color Identifier: Color Lens",
+    "ko": "색상 찾기: Color Lens",
+    "ja": "色判定カメラ: Color Lens",
+    "pt": "Identificar Cores: Color Lens",
+    "ru": "Определитель цвета: Color Lens",
+    "de": "Farberkennung: Color Lens",
+    "hi": "रंग पहचानें: Color Lens",
+    "vi": "Nhận diện màu: Color Lens",
+    "fr": "Identifier couleur: Color Lens"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.colorlens.png",
+   "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.sudokulens",
+   "names": {
+    "en": "Sudoku Solver Camera: Lens",
+    "ko": "스도쿠 풀이 카메라: Lens",
+    "ja": "数独 解答 カメラ: Sudoku Lens",
+    "pt": "Resolver Sudoku pela câmera",
+    "ru": "Решатель судоку по фото: Lens",
+    "de": "Sudoku Löser Kamera: Lens",
+    "hi": "सुडोकू सॉल्वर कैमरा: Lens",
+    "vi": "Giải Sudoku bằng camera: Lens",
+    "fr": "Résoudre sudoku photo : Lens"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sudokulens.png",
+   "group": "casual"
   }
  ]
 }
