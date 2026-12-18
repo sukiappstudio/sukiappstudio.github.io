@@ -511,6 +511,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bracketlab.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.agelens",
+   "names": {
+    "en": "Age Lens",
+    "ko": "에이지 렌즈",
+    "ja": "エイジレンズ",
+    "pt": "Age Lens",
+    "ru": "Age Lens",
+    "de": "Age Lens",
+    "hi": "Age Lens",
+    "vi": "Age Lens",
+    "fr": "Age Lens"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.agelens.png",
+   "group": "party"
   }
  ]
 }
