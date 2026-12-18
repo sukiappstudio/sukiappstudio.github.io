@@ -1,436 +1,452 @@
 {
-  "version": 1,
-  "group": "party",
-  "note": "release-ready party/brain apps; move into games.json (casual group) or a party.json when live on Play",
-  "games": [
-    {
-      "id": "com.sukiappstudio.couplequestions",
-      "names": {
-        "en": "Couple Questions",
-        "ko": "커플 문답",
-        "ja": "カップル質問ゲーム",
-        "pt": "Perguntas de Casal",
-        "ru": "Вопросы для пар",
-        "de": "Paarfragen",
-        "hi": "कपल सवाल",
-        "vi": "Hỏi Đáp Đôi Mình",
-        "fr": "Questions de Couple"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.couplequestions.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.spinbottle",
-      "names": {
-        "en": "Spin Bottle",
-        "ko": "병 돌리기",
-        "ja": "ボトル回し",
-        "pt": "Jogo da Garrafa",
-        "de": "Flaschendrehen",
-        "fr": "La Bouteille",
-        "es": "La Botella",
-        "it": "Gira la Bottiglia",
-        "nl": "Flessendraaien"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spinbottle.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.crackprank",
-      "names": {
-        "en": "Crack Prank",
-        "ko": "Crack Prank",
-        "ja": "Crack Prank",
-        "pt": "Crack Prank",
-        "ru": "Crack Prank",
-        "de": "Crack Prank",
-        "hi": "Crack Prank",
-        "vi": "Crack Prank",
-        "fr": "Crack Prank"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.crackprank.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.moodscanner",
-      "names": {
-        "en": "Mood Print: Mood Scanner Prank",
-        "ko": "기분 스캐너 장난: 무드 프린트",
-        "ja": "気分スキャナーいたずら：ムードプリント",
-        "pt": "Pegadinha: Scanner de Humor",
-        "ru": "Розыгрыш: Сканер настроения",
-        "de": "Stimmungsscanner-Streich",
-        "hi": "मूड स्कैनर प्रैंक: मूड प्रिंट",
-        "vi": "Máy Quét Tâm Trạng: Trò Đùa",
-        "fr": "Scanner d\\'Humeur : Farce"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.moodscanner.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.sneaky",
-      "names": {
-        "en": "Sneaky Sounds",
-        "ko": "Sneaky Sounds",
-        "ja": "Sneaky Sounds",
-        "pt": "Sneaky Sounds",
-        "de": "Sneaky Sounds",
-        "fr": "Sneaky Sounds",
-        "es": "Sneaky Sounds",
-        "it": "Sneaky Sounds",
-        "nl": "Sneaky Sounds"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sneaky.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.facewarp",
-      "names": {
-        "en": "Face Warp: Funny Face Camera",
-        "ko": "얼굴 왜곡 카메라: 웃긴 얼굴",
-        "ja": "顔変形カメラ: フェイスワープ",
-        "pt": "Face Warp: Câmera Engraçada",
-        "ru": "Face Warp: Смешное лицо",
-        "de": "Face Warp: Lustige Kamera",
-        "hi": "Face Warp: फनी फेस कैमरा",
-        "vi": "Biến Dạng Mặt: Camera Hài Hước",
-        "fr": "Face Warp : Visage Drôle"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.facewarp.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.buzzcut",
-      "names": {
-        "en": "Hair Clipper Prank: Buzz Cut",
-        "ko": "바리깡 장난: Buzz Cut",
-        "ja": "バリカン いたずら: Buzz Cut",
-        "pt": "Máquina de Cortar Cabelo Prank",
-        "ru": "Машинка для стрижки: Buzz Cut",
-        "de": "Haarschneider Prank: Buzz Cut",
-        "hi": "Hair Clipper Prank: Buzz Cut",
-        "vi": "Tông đơ troll: Buzz Cut",
-        "fr": "Tondeuse à cheveux : Buzz Cut"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.buzzcut.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.stungunprank",
-      "names": {
-        "en": "Stun Gun Prank: Electric Shock",
-        "ko": "전기충격기 장난: 지지직 프랭크",
-        "ja": "スタンガンいたずら：ビリビリ",
-        "pt": "Stun Gun Prank: Choque Falso",
-        "ru": "Шокер розыгрыш: Электрошок",
-        "de": "Elektroschocker Streich",
-        "hi": "स्टन गन प्रैंक: बिजली का झटका",
-        "vi": "Súng Điện Troll: Chích Điện",
-        "fr": "Pistolet Électrique Blague"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.stungunprank.png"
-    },
-    {
-      "id": "com.sukiappstudio.wouldyourather",
-      "names": {
-        "en": "Would You Rather? Party",
-        "ko": "밸런스 게임 파티",
-        "ja": "究極の選択パーティー",
-        "de": "Würdest du eher? Party",
-        "fr": "Tu préfères ? Party",
-        "es": "¿Qué prefieres? Fiesta",
-        "pt": "O que você prefere? Festa",
-        "it": "Preferiresti? Party",
-        "nl": "Wat heb je liever? Party"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.wouldyourather.png"
-    },
-    {
-      "id": "com.sukiappstudio.oldme",
-      "names": {
-        "en": "Old Me: Face Aging",
-        "ko": "올드미: 나이 필터",
-        "ja": "Old Me: 老け顔カメラ",
-        "pt": "Old Me: Filtro de Idade",
-        "ru": "Old Me: Фильтр возраста",
-        "de": "Old Me: Altersfilter",
-        "hi": "Old Me: एज फ़िल्टर",
-        "vi": "Old Me: Bộ lọc tuổi",
-        "fr": "Old Me : Filtre d'âge"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.oldme.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.baldme",
-      "names": {
-        "en": "Bald Me: Bald Head Camera",
-        "ko": "대머리 카메라: 대머리 필터",
-        "ja": "ハゲカメラ：坊主頭",
-        "pt": "Careca: Câmera Careca",
-        "ru": "Лысый фильтр",
-        "de": "Glatzen-Kamera",
-        "hi": "गंजा कैमरा",
-        "vi": "Camera đầu trọc",
-        "fr": "Caméra Chauve"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.baldme.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.toonlens",
-      "names": {
-        "en": "Toon Lens: Cartoon Camera",
-        "ko": "Toon Lens: 만화 카메라",
-        "ja": "Toon Lens: 漫画カメラ",
-        "pt": "Toon Lens: Câmera de Desenho",
-        "ru": "Toon Lens: Мультяшная камера",
-        "de": "Toon Lens: Cartoon-Kamera",
-        "hi": "Toon Lens: कार्टून कैमरा",
-        "vi": "Toon Lens: Camera hoạt hình",
-        "fr": "Toon Lens : Caméra Cartoon"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.toonlens.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.darksight",
-      "names": {
-        "en": "Dark Sight: Night Vision",
-        "ko": "Dark Sight: 야간투시 카메라",
-        "ja": "Dark Sight: 暗視カメラ",
-        "pt": "Dark Sight: Visão Noturna",
-        "ru": "Dark Sight: Ночное видение",
-        "de": "Dark Sight: Nachtsicht",
-        "hi": "Dark Sight: नाइट विज़न",
-        "vi": "Dark Sight: Nhìn đêm",
-        "fr": "Dark Sight : Vision nocturne"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.darksight.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.revit",
-      "names": {
-        "en": "Rev It: Engine Sounds",
-        "ko": "레브 잇: 엔진 소리",
-        "ja": "Rev It: エンジン音",
-        "pt": "Rev It: Som de Motor",
-        "ru": "Rev It: Звук мотора",
-        "de": "Rev It: Motorsound",
-        "hi": "रेव इट: इंजन साउंड",
-        "vi": "Rev It: Tiếng Động Cơ",
-        "fr": "Rev It : Son de Moteur"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.revit.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.facemorph",
-      "names": {
-        "en": "Morph Me: Face Morph",
-        "ko": "Morph Me: 얼굴 모핑",
-        "ja": "Morph Me: 顔モーフィング",
-        "pt": "Morph Me: Morphing Facial",
-        "ru": "Morph Me: Морфинг лица",
-        "de": "Morph Me: Gesichter morphen",
-        "hi": "Morph Me: फेस मॉर्फ",
-        "vi": "Morph Me: Biến đổi khuôn mặt",
-        "fr": "Morph Me: Morphing visage"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.facemorph.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.fisheye",
-      "names": {
-        "en": "Fisheye Camera: Retro VHS Lens",
-        "ko": "어안 카메라: 레트로 VHS 렌즈",
-        "ja": "魚眼カメラ：レトロVHSレンズ",
-        "pt": "Câmera Olho de Peixe: VHS",
-        "ru": "Камера рыбий глаз: ретро VHS",
-        "de": "Fischauge Kamera: Retro VHS",
-        "hi": "फ़िशआई कैमरा: रेट्रो VHS लेंस",
-        "vi": "Camera Mắt Cá: Ống Kính VHS",
-        "fr": "Caméra Fisheye : Rétro VHS"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.fisheye.png"
-    },
-    {
-      "id": "com.sukiappstudio.lapsecam",
-      "names": {
-        "en": "Lapse: Time Lapse Camera",
-        "ko": "Lapse: 타임랩스 카메라",
-        "ja": "Lapse: タイムラプスカメラ",
-        "pt": "Lapse: Câmera Time Lapse",
-        "ru": "Lapse: Таймлапс камера",
-        "de": "Lapse: Zeitraffer Kamera",
-        "hi": "Lapse: Time Lapse कैमरा",
-        "vi": "Lapse: Camera Tua Nhanh Thời Gian",
-        "fr": "Lapse : Caméra Timelapse"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.lapsecam.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.kalimba",
-      "names": {
-        "en": "Kalimba: Thumb Piano Songs",
-        "ko": "칼림바: 엄지 피아노 노래",
-        "ja": "カリンバ: 親指ピアノの曲",
-        "pt": "Kalimba: Músicas e Cifras",
-        "ru": "Калимба: песни и табы",
-        "de": "Kalimba: Daumenklavier Lieder",
-        "hi": "Kalimba: थंब पियानो गाने",
-        "vi": "Kalimba: Bài Hát & Tab Dễ Học",
-        "fr": "Kalimba : Chansons et Tabs"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.kalimba.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.skytrain",
-      "names": {
-        "en": "Satellite Tracker: Sky Train",
-        "ko": "위성 추적기: Sky Train",
-        "ja": "衛星トラッカー: Sky Train",
-        "pt": "Rastrear satélites: Sky Train",
-        "ru": "Трекер спутников: Sky Train",
-        "de": "Satelliten-Tracker: Sky Train",
-        "hi": "सैटेलाइट ट्रैकर: Sky Train",
-        "vi": "Theo dõi vệ tinh: Sky Train",
-        "fr": "Suivi de satellites: Sky Train"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.skytrain.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.farsight",
-      "names": {
-        "en": "Far Sight",
-        "ko": "Far Sight",
-        "ja": "Far Sight",
-        "pt": "Far Sight",
-        "ru": "Far Sight",
-        "de": "Far Sight",
-        "hi": "Far Sight",
-        "vi": "Far Sight",
-        "fr": "Far Sight"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.farsight.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.sirenbox",
-      "names": {
-        "en": "Siren Box",
-        "ko": "사이렌 박스",
-        "ja": "サイレンボックス",
-        "pt": "Siren Box",
-        "ru": "Siren Box",
-        "de": "Siren Box",
-        "hi": "Siren Box",
-        "vi": "Siren Box",
-        "fr": "Siren Box"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sirenbox.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.kidspolice",
-      "names": {
-        "en": "Kids Police Call",
-        "ko": "아이 경찰 전화",
-        "ja": "警察から電話 キッズ",
-        "pt": "Ligação da Polícia p/ Crianças",
-        "ru": "Звонок от полиции для детей",
-        "de": "Polizei Anruf für Kinder",
-        "hi": "बच्चों के लिए पुलिस कॉल",
-        "vi": "Cuộc gọi công an cho bé",
-        "fr": "Appel de la police enfants"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.kidspolice.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.scarfx",
-      "names": {
-        "en": "Scar FX",
-        "ko": "Scar FX",
-        "ja": "Scar FX",
-        "pt": "Scar FX",
-        "ru": "Scar FX",
-        "de": "Scar FX",
-        "hi": "Scar FX",
-        "vi": "Scar FX",
-        "fr": "Scar FX"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.scarfx.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.partylights",
-      "names": {
-        "en": "Party Lights",
-        "ko": "스트로브 조명: 파티 라이트",
-        "ja": "ストロボライト: パーティーライト",
-        "pt": "Luz Estroboscópica de Festa",
-        "ru": "Стробоскоп и светомузыка",
-        "de": "Stroboskop & Partylicht",
-        "hi": "स्ट्रोब लाइट: पार्टी लाइट्स",
-        "vi": "Đèn Nháy Strobe: Đèn Party",
-        "fr": "Stroboscope Lumière de Fête"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.partylights.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.ledsign",
-      "names": {
-        "en": "LED Sign",
-        "ko": "LED 전광판",
-        "ja": "LED電光掲示板",
-        "pt": "Letreiro LED",
-        "ru": "Бегущая строка LED",
-        "de": "LED Laufschrift",
-        "hi": "LED बैनर",
-        "vi": "Bảng LED chạy chữ",
-        "fr": "Panneau LED défilant"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ledsign.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.gunsounds",
-      "names": {
-        "en": "Gun Sounds",
-        "ko": "총소리",
-        "ja": "銃の音",
-        "pt": "Sons de Armas",
-        "ru": "Звуки оружия",
-        "de": "Waffen Sounds",
-        "hi": "गन साउंड",
-        "vi": "Âm Thanh Súng",
-        "fr": "Bruit d’Arme"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.gunsounds.png",
-      "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.inktry",
-      "names": {
-        "en": "Ink Try",
-        "ko": "Ink Try",
-        "ja": "Ink Try",
-        "pt": "Ink Try",
-        "ru": "Ink Try",
-        "de": "Ink Try",
-        "hi": "Ink Try",
-        "vi": "Ink Try",
-        "fr": "Ink Try"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.inktry.png",
-      "group": "party"
-    }
-  ]
+ "version": 1,
+ "group": "party",
+ "note": "release-ready party/brain apps; move into games.json (casual group) or a party.json when live on Play",
+ "games": [
+  {
+   "id": "com.sukiappstudio.couplequestions",
+   "names": {
+    "en": "Couple Questions",
+    "ko": "커플 문답",
+    "ja": "カップル質問ゲーム",
+    "pt": "Perguntas de Casal",
+    "ru": "Вопросы для пар",
+    "de": "Paarfragen",
+    "hi": "कपल सवाल",
+    "vi": "Hỏi Đáp Đôi Mình",
+    "fr": "Questions de Couple"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.couplequestions.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.spinbottle",
+   "names": {
+    "en": "Spin Bottle",
+    "ko": "병 돌리기",
+    "ja": "ボトル回し",
+    "pt": "Jogo da Garrafa",
+    "de": "Flaschendrehen",
+    "fr": "La Bouteille",
+    "es": "La Botella",
+    "it": "Gira la Bottiglia",
+    "nl": "Flessendraaien"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spinbottle.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.crackprank",
+   "names": {
+    "en": "Crack Prank",
+    "ko": "Crack Prank",
+    "ja": "Crack Prank",
+    "pt": "Crack Prank",
+    "ru": "Crack Prank",
+    "de": "Crack Prank",
+    "hi": "Crack Prank",
+    "vi": "Crack Prank",
+    "fr": "Crack Prank"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.crackprank.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.moodscanner",
+   "names": {
+    "en": "Mood Print: Mood Scanner Prank",
+    "ko": "기분 스캐너 장난: 무드 프린트",
+    "ja": "気分スキャナーいたずら：ムードプリント",
+    "pt": "Pegadinha: Scanner de Humor",
+    "ru": "Розыгрыш: Сканер настроения",
+    "de": "Stimmungsscanner-Streich",
+    "hi": "मूड स्कैनर प्रैंक: मूड प्रिंट",
+    "vi": "Máy Quét Tâm Trạng: Trò Đùa",
+    "fr": "Scanner d\\'Humeur : Farce"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.moodscanner.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.sneaky",
+   "names": {
+    "en": "Sneaky Sounds",
+    "ko": "Sneaky Sounds",
+    "ja": "Sneaky Sounds",
+    "pt": "Sneaky Sounds",
+    "de": "Sneaky Sounds",
+    "fr": "Sneaky Sounds",
+    "es": "Sneaky Sounds",
+    "it": "Sneaky Sounds",
+    "nl": "Sneaky Sounds"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sneaky.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.facewarp",
+   "names": {
+    "en": "Face Warp: Funny Face Camera",
+    "ko": "얼굴 왜곡 카메라: 웃긴 얼굴",
+    "ja": "顔変形カメラ: フェイスワープ",
+    "pt": "Face Warp: Câmera Engraçada",
+    "ru": "Face Warp: Смешное лицо",
+    "de": "Face Warp: Lustige Kamera",
+    "hi": "Face Warp: फनी फेस कैमरा",
+    "vi": "Biến Dạng Mặt: Camera Hài Hước",
+    "fr": "Face Warp : Visage Drôle"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.facewarp.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.buzzcut",
+   "names": {
+    "en": "Hair Clipper Prank: Buzz Cut",
+    "ko": "바리깡 장난: Buzz Cut",
+    "ja": "バリカン いたずら: Buzz Cut",
+    "pt": "Máquina de Cortar Cabelo Prank",
+    "ru": "Машинка для стрижки: Buzz Cut",
+    "de": "Haarschneider Prank: Buzz Cut",
+    "hi": "Hair Clipper Prank: Buzz Cut",
+    "vi": "Tông đơ troll: Buzz Cut",
+    "fr": "Tondeuse à cheveux : Buzz Cut"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.buzzcut.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.stungunprank",
+   "names": {
+    "en": "Stun Gun Prank: Electric Shock",
+    "ko": "전기충격기 장난: 지지직 프랭크",
+    "ja": "スタンガンいたずら：ビリビリ",
+    "pt": "Stun Gun Prank: Choque Falso",
+    "ru": "Шокер розыгрыш: Электрошок",
+    "de": "Elektroschocker Streich",
+    "hi": "स्टन गन प्रैंक: बिजली का झटका",
+    "vi": "Súng Điện Troll: Chích Điện",
+    "fr": "Pistolet Électrique Blague"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.stungunprank.png"
+  },
+  {
+   "id": "com.sukiappstudio.wouldyourather",
+   "names": {
+    "en": "Would You Rather? Party",
+    "ko": "밸런스 게임 파티",
+    "ja": "究極の選択パーティー",
+    "de": "Würdest du eher? Party",
+    "fr": "Tu préfères ? Party",
+    "es": "¿Qué prefieres? Fiesta",
+    "pt": "O que você prefere? Festa",
+    "it": "Preferiresti? Party",
+    "nl": "Wat heb je liever? Party"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.wouldyourather.png"
+  },
+  {
+   "id": "com.sukiappstudio.oldme",
+   "names": {
+    "en": "Old Me: Face Aging",
+    "ko": "올드미: 나이 필터",
+    "ja": "Old Me: 老け顔カメラ",
+    "pt": "Old Me: Filtro de Idade",
+    "ru": "Old Me: Фильтр возраста",
+    "de": "Old Me: Altersfilter",
+    "hi": "Old Me: एज फ़िल्टर",
+    "vi": "Old Me: Bộ lọc tuổi",
+    "fr": "Old Me : Filtre d'âge"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.oldme.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.baldme",
+   "names": {
+    "en": "Bald Me: Bald Head Camera",
+    "ko": "대머리 카메라: 대머리 필터",
+    "ja": "ハゲカメラ：坊主頭",
+    "pt": "Careca: Câmera Careca",
+    "ru": "Лысый фильтр",
+    "de": "Glatzen-Kamera",
+    "hi": "गंजा कैमरा",
+    "vi": "Camera đầu trọc",
+    "fr": "Caméra Chauve"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.baldme.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.toonlens",
+   "names": {
+    "en": "Toon Lens: Cartoon Camera",
+    "ko": "Toon Lens: 만화 카메라",
+    "ja": "Toon Lens: 漫画カメラ",
+    "pt": "Toon Lens: Câmera de Desenho",
+    "ru": "Toon Lens: Мультяшная камера",
+    "de": "Toon Lens: Cartoon-Kamera",
+    "hi": "Toon Lens: कार्टून कैमरा",
+    "vi": "Toon Lens: Camera hoạt hình",
+    "fr": "Toon Lens : Caméra Cartoon"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.toonlens.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.darksight",
+   "names": {
+    "en": "Dark Sight: Night Vision",
+    "ko": "Dark Sight: 야간투시 카메라",
+    "ja": "Dark Sight: 暗視カメラ",
+    "pt": "Dark Sight: Visão Noturna",
+    "ru": "Dark Sight: Ночное видение",
+    "de": "Dark Sight: Nachtsicht",
+    "hi": "Dark Sight: नाइट विज़न",
+    "vi": "Dark Sight: Nhìn đêm",
+    "fr": "Dark Sight : Vision nocturne"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.darksight.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.revit",
+   "names": {
+    "en": "Rev It: Engine Sounds",
+    "ko": "레브 잇: 엔진 소리",
+    "ja": "Rev It: エンジン音",
+    "pt": "Rev It: Som de Motor",
+    "ru": "Rev It: Звук мотора",
+    "de": "Rev It: Motorsound",
+    "hi": "रेव इट: इंजन साउंड",
+    "vi": "Rev It: Tiếng Động Cơ",
+    "fr": "Rev It : Son de Moteur"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.revit.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.facemorph",
+   "names": {
+    "en": "Morph Me: Face Morph",
+    "ko": "Morph Me: 얼굴 모핑",
+    "ja": "Morph Me: 顔モーフィング",
+    "pt": "Morph Me: Morphing Facial",
+    "ru": "Morph Me: Морфинг лица",
+    "de": "Morph Me: Gesichter morphen",
+    "hi": "Morph Me: फेस मॉर्फ",
+    "vi": "Morph Me: Biến đổi khuôn mặt",
+    "fr": "Morph Me: Morphing visage"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.facemorph.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.fisheye",
+   "names": {
+    "en": "Fisheye Camera: Retro VHS Lens",
+    "ko": "어안 카메라: 레트로 VHS 렌즈",
+    "ja": "魚眼カメラ：レトロVHSレンズ",
+    "pt": "Câmera Olho de Peixe: VHS",
+    "ru": "Камера рыбий глаз: ретро VHS",
+    "de": "Fischauge Kamera: Retro VHS",
+    "hi": "फ़िशआई कैमरा: रेट्रो VHS लेंस",
+    "vi": "Camera Mắt Cá: Ống Kính VHS",
+    "fr": "Caméra Fisheye : Rétro VHS"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.fisheye.png"
+  },
+  {
+   "id": "com.sukiappstudio.lapsecam",
+   "names": {
+    "en": "Lapse: Time Lapse Camera",
+    "ko": "Lapse: 타임랩스 카메라",
+    "ja": "Lapse: タイムラプスカメラ",
+    "pt": "Lapse: Câmera Time Lapse",
+    "ru": "Lapse: Таймлапс камера",
+    "de": "Lapse: Zeitraffer Kamera",
+    "hi": "Lapse: Time Lapse कैमरा",
+    "vi": "Lapse: Camera Tua Nhanh Thời Gian",
+    "fr": "Lapse : Caméra Timelapse"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.lapsecam.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.kalimba",
+   "names": {
+    "en": "Kalimba: Thumb Piano Songs",
+    "ko": "칼림바: 엄지 피아노 노래",
+    "ja": "カリンバ: 親指ピアノの曲",
+    "pt": "Kalimba: Músicas e Cifras",
+    "ru": "Калимба: песни и табы",
+    "de": "Kalimba: Daumenklavier Lieder",
+    "hi": "Kalimba: थंब पियानो गाने",
+    "vi": "Kalimba: Bài Hát & Tab Dễ Học",
+    "fr": "Kalimba : Chansons et Tabs"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.kalimba.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.skytrain",
+   "names": {
+    "en": "Satellite Tracker: Sky Train",
+    "ko": "위성 추적기: Sky Train",
+    "ja": "衛星トラッカー: Sky Train",
+    "pt": "Rastrear satélites: Sky Train",
+    "ru": "Трекер спутников: Sky Train",
+    "de": "Satelliten-Tracker: Sky Train",
+    "hi": "सैटेलाइट ट्रैकर: Sky Train",
+    "vi": "Theo dõi vệ tinh: Sky Train",
+    "fr": "Suivi de satellites: Sky Train"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.skytrain.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.farsight",
+   "names": {
+    "en": "Far Sight",
+    "ko": "Far Sight",
+    "ja": "Far Sight",
+    "pt": "Far Sight",
+    "ru": "Far Sight",
+    "de": "Far Sight",
+    "hi": "Far Sight",
+    "vi": "Far Sight",
+    "fr": "Far Sight"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.farsight.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.sirenbox",
+   "names": {
+    "en": "Siren Box",
+    "ko": "사이렌 박스",
+    "ja": "サイレンボックス",
+    "pt": "Siren Box",
+    "ru": "Siren Box",
+    "de": "Siren Box",
+    "hi": "Siren Box",
+    "vi": "Siren Box",
+    "fr": "Siren Box"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sirenbox.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.kidspolice",
+   "names": {
+    "en": "Kids Police Call",
+    "ko": "아이 경찰 전화",
+    "ja": "警察から電話 キッズ",
+    "pt": "Ligação da Polícia p/ Crianças",
+    "ru": "Звонок от полиции для детей",
+    "de": "Polizei Anruf für Kinder",
+    "hi": "बच्चों के लिए पुलिस कॉल",
+    "vi": "Cuộc gọi công an cho bé",
+    "fr": "Appel de la police enfants"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.kidspolice.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.scarfx",
+   "names": {
+    "en": "Scar FX",
+    "ko": "Scar FX",
+    "ja": "Scar FX",
+    "pt": "Scar FX",
+    "ru": "Scar FX",
+    "de": "Scar FX",
+    "hi": "Scar FX",
+    "vi": "Scar FX",
+    "fr": "Scar FX"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.scarfx.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.partylights",
+   "names": {
+    "en": "Party Lights",
+    "ko": "스트로브 조명: 파티 라이트",
+    "ja": "ストロボライト: パーティーライト",
+    "pt": "Luz Estroboscópica de Festa",
+    "ru": "Стробоскоп и светомузыка",
+    "de": "Stroboskop & Partylicht",
+    "hi": "स्ट्रोब लाइट: पार्टी लाइट्स",
+    "vi": "Đèn Nháy Strobe: Đèn Party",
+    "fr": "Stroboscope Lumière de Fête"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.partylights.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.ledsign",
+   "names": {
+    "en": "LED Sign",
+    "ko": "LED 전광판",
+    "ja": "LED電光掲示板",
+    "pt": "Letreiro LED",
+    "ru": "Бегущая строка LED",
+    "de": "LED Laufschrift",
+    "hi": "LED बैनर",
+    "vi": "Bảng LED chạy chữ",
+    "fr": "Panneau LED défilant"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ledsign.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.gunsounds",
+   "names": {
+    "en": "Gun Sounds",
+    "ko": "총소리",
+    "ja": "銃の音",
+    "pt": "Sons de Armas",
+    "ru": "Звуки оружия",
+    "de": "Waffen Sounds",
+    "hi": "गन साउंड",
+    "vi": "Âm Thanh Súng",
+    "fr": "Bruit d’Arme"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.gunsounds.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.inktry",
+   "names": {
+    "en": "Ink Try",
+    "ko": "Ink Try",
+    "ja": "Ink Try",
+    "pt": "Ink Try",
+    "ru": "Ink Try",
+    "de": "Ink Try",
+    "hi": "Ink Try",
+    "vi": "Ink Try",
+    "fr": "Ink Try"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.inktry.png",
+   "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.faceshape",
+   "names": {
+    "en": "Face Shape Detector: Hairstyle",
+    "ko": "얼굴형 테스트: 헤어스타일·안경 추천",
+    "ja": "顔型診断：似合う髪型・メガネ試着",
+    "pt": "Formato de rosto: Cortes",
+    "ru": "Форма лица: причёски и очки",
+    "de": "Gesichtsform Test: Frisuren",
+    "hi": "चेहरे का आकार: हेयरस्टाइल",
+    "vi": "Khuôn mặt: Kiểu tóc hợp mặt",
+    "fr": "Forme du visage : coiffure"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.faceshape.png",
+   "group": "party"
+  }
+ ]
 }
