@@ -1027,6 +1027,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghosthunterkit.png",
    "group": "horror",
    "rank": 60
+  },
+  {
+   "id": "com.sukiappstudio.midnightcaller",
+   "names": {
+    "en": "Midnight Caller: Scary Prank Call",
+    "ko": "미드나잇 콜러: 무서운 장난전화",
+    "ja": "ミッドナイト・コーラー 怖いいたずら電話",
+    "pt": "Midnight Caller: Trote",
+    "ru": "Midnight Caller: Пранк звонок",
+    "de": "Midnight Caller: Horror-Anruf",
+    "hi": "Midnight Caller: डरावनी कॉल",
+    "vi": "Midnight Caller: Cuộc Gọi Ma",
+    "fr": "Midnight Caller : Faux Appel"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.midnightcaller.png",
+   "group": "horror",
+   "rank": 61
   }
  ]
 }
