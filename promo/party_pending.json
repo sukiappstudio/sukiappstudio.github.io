@@ -591,6 +591,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.mostwanted.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.beardcam",
+   "names": {
+    "en": "Beard Booth",
+    "ko": "Beard Booth",
+    "ja": "Beard Booth",
+    "pt": "Beard Booth",
+    "ru": "Beard Booth",
+    "de": "Beard Booth",
+    "hi": "Beard Booth",
+    "vi": "Beard Booth",
+    "fr": "Beard Booth"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.beardcam.png",
+   "group": "party"
   }
  ]
 }
