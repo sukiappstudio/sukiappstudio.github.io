@@ -623,6 +623,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.stampcam.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.glowring",
+   "names": {
+    "en": "Glow Ring",
+    "ko": "Glow Ring",
+    "ja": "Glow Ring",
+    "pt": "Glow Ring",
+    "ru": "Glow Ring",
+    "de": "Glow Ring",
+    "hi": "Glow Ring",
+    "vi": "Glow Ring",
+    "fr": "Glow Ring"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.glowring.png",
+   "group": "party"
   }
  ]
 }
