@@ -137,6 +137,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.baldme.png",
    "group": "party",
    "rank": 8
+  },
+  {
+   "id": "com.sukiappstudio.blastfx",
+   "names": {
+    "en": "Movie FX: Blast FX Camera",
+    "ko": "영화 특수효과 카메라: Blast FX",
+    "ja": "映画エフェクト カメラ: Blast FX",
+    "pt": "Efeitos de Filme: Blast FX",
+    "ru": "Киноэффекты: Blast FX камера",
+    "de": "Filmeffekte Kamera: Blast FX",
+    "hi": "मूवी इफ़ेक्ट कैमरा: Blast FX",
+    "vi": "Hiệu ứng phim: Blast FX",
+    "fr": "Effets de film : Blast FX"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.blastfx.png",
+   "group": "party",
+   "rank": 9
   }
  ]
 }
