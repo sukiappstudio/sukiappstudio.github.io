@@ -528,22 +528,6 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.glowring.png",
    "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.cuecard",
-   "names": {
-    "en": "Cue Card",
-    "ko": "Cue Card",
-    "ja": "Cue Card",
-    "pt": "Cue Card",
-    "ru": "Cue Card",
-    "de": "Cue Card",
-    "hi": "Cue Card",
-    "vi": "Cue Card",
-    "fr": "Cue Card"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.cuecard.png",
-   "group": "party"
   }
  ]
 }
