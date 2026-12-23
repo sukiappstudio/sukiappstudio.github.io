@@ -418,22 +418,6 @@
    "group": "party"
   },
   {
-   "id": "com.sukiappstudio.chatstory",
-   "names": {
-    "en": "Chat Story",
-    "ko": "Chat Story",
-    "ja": "Chat Story",
-    "pt": "Chat Story",
-    "ru": "Chat Story",
-    "de": "Chat Story",
-    "hi": "Chat Story",
-    "vi": "Chat Story",
-    "fr": "Chat Story"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.chatstory.png",
-   "group": "party"
-  },
-  {
    "id": "com.sukiappstudio.hackerscreen",
    "names": {
     "en": "Hacker Screen",
