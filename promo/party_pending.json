@@ -210,22 +210,6 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.fisheye.png"
   },
   {
-   "id": "com.sukiappstudio.lapsecam",
-   "names": {
-    "en": "Lapse: Time Lapse Camera",
-    "ko": "Lapse: 타임랩스 카메라",
-    "ja": "Lapse: タイムラプスカメラ",
-    "pt": "Lapse: Câmera Time Lapse",
-    "ru": "Lapse: Таймлапс камера",
-    "de": "Lapse: Zeitraffer Kamera",
-    "hi": "Lapse: Time Lapse कैमरा",
-    "vi": "Lapse: Camera Tua Nhanh Thời Gian",
-    "fr": "Lapse : Caméra Timelapse"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.lapsecam.png",
-   "group": "party"
-  },
-  {
    "id": "com.sukiappstudio.kalimba",
    "names": {
     "en": "Kalimba: Thumb Piano Songs",
