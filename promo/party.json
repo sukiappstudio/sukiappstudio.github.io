@@ -120,6 +120,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.cuecard.png",
    "group": "party",
    "rank": 7
+  },
+  {
+   "id": "com.sukiappstudio.baldme",
+   "names": {
+    "en": "Bald Me: Bald Head Camera",
+    "ko": "대머리 카메라: 대머리 필터",
+    "ja": "ハゲカメラ：坊主頭",
+    "pt": "Careca: Câmera Careca",
+    "ru": "Лысый фильтр",
+    "de": "Glatzen-Kamera",
+    "hi": "गंजा कैमरा",
+    "vi": "Camera đầu trọc",
+    "fr": "Caméra Chauve"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.baldme.png",
+   "group": "party",
+   "rank": 8
   }
  ]
 }
