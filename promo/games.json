@@ -554,6 +554,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.crackprank.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.speakercleaner",
+   "names": {
+    "en": "Splash Out",
+    "ko": "Splash Out",
+    "ja": "Splash Out",
+    "pt": "Splash Out",
+    "ru": "Splash Out",
+    "de": "Splash Out",
+    "hi": "Splash Out",
+    "vi": "Splash Out",
+    "fr": "Splash Out"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.speakercleaner.png",
+   "group": "casual"
   }
  ]
 }
