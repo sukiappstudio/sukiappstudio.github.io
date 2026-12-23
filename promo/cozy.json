@@ -103,6 +103,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.santacall.png",
    "group": "cozy",
    "rank": 6
+  },
+  {
+   "id": "com.sukiappstudio.catchid",
+   "names": {
+    "en": "Fish Identifier: Catch ID",
+    "ko": "물고기 판별기: Catch ID",
+    "ja": "魚の判別: Catch ID",
+    "pt": "Identificador de Peixes: Catch ID",
+    "ru": "Определитель рыб: Catch ID",
+    "de": "Fische bestimmen: Catch ID",
+    "hi": "मछली पहचानें: Catch ID",
+    "vi": "Nhận diện cá: Catch ID",
+    "fr": "Identifier un poisson : Catch ID"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.catchid.png",
+   "group": "cozy",
+   "rank": 7
   }
  ]
 }
