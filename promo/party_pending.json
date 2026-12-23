@@ -68,22 +68,6 @@
    "group": "party"
   },
   {
-   "id": "com.sukiappstudio.facewarp",
-   "names": {
-    "en": "Face Warp: Funny Face Camera",
-    "ko": "얼굴 왜곡 카메라: 웃긴 얼굴",
-    "ja": "顔変形カメラ: フェイスワープ",
-    "pt": "Face Warp: Câmera Engraçada",
-    "ru": "Face Warp: Смешное лицо",
-    "de": "Face Warp: Lustige Kamera",
-    "hi": "Face Warp: फनी फेस कैमरा",
-    "vi": "Biến Dạng Mặt: Camera Hài Hước",
-    "fr": "Face Warp : Visage Drôle"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.facewarp.png",
-   "group": "party"
-  },
-  {
    "id": "com.sukiappstudio.buzzcut",
    "names": {
     "en": "Hair Clipper Prank: Buzz Cut",
