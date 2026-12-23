@@ -1044,6 +1044,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.midnightcaller.png",
    "group": "horror",
    "rank": 61
+  },
+  {
+   "id": "com.sukiappstudio.sleeptalk",
+   "names": {
+    "en": "Mumbles: Sleep Talk Recorder",
+    "ko": "잠꼬대 녹음기: 웅얼웅얼",
+    "ja": "むにゃむにゃ: 寝言レコーダー",
+    "pt": "Mumbles: Gravador de Sono",
+    "ru": "Бормотун: запись сна",
+    "de": "Mumbles: Schlafrede-Rekorder",
+    "hi": "Mumbles: नींद की बातें रिकॉर्डर",
+    "vi": "Mumbles: Ghi âm nói mớ",
+    "fr": "Mumbles : Parler en dormant"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sleeptalk.png",
+   "group": "horror",
+   "rank": 62
   }
  ]
 }
