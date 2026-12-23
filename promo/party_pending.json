@@ -386,22 +386,6 @@
    "group": "party"
   },
   {
-   "id": "com.sukiappstudio.facescore",
-   "names": {
-    "en": "Face Score: Symmetry Test",
-    "ko": "Face Score: 얼굴 대칭 테스트",
-    "ja": "Face Score: 顔の対称性テスト",
-    "pt": "Face Score: Teste de Simetria",
-    "ru": "Face Score: Тест симметрии",
-    "de": "Face Score: Symmetrietest",
-    "hi": "Face Score: समरूपता टेस्ट",
-    "vi": "Face Score: Kiểm tra đối xứng",
-    "fr": "Face Score: Test de symétrie"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.facescore.png",
-   "group": "party"
-  },
-  {
    "id": "com.sukiappstudio.clonecam",
    "names": {
     "en": "Clone Camera: Copy Me",
