@@ -20,22 +20,6 @@
    "group": "party"
   },
   {
-   "id": "com.sukiappstudio.crackprank",
-   "names": {
-    "en": "Crack Prank",
-    "ko": "Crack Prank",
-    "ja": "Crack Prank",
-    "pt": "Crack Prank",
-    "ru": "Crack Prank",
-    "de": "Crack Prank",
-    "hi": "Crack Prank",
-    "vi": "Crack Prank",
-    "fr": "Crack Prank"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.crackprank.png",
-   "group": "party"
-  },
-  {
    "id": "com.sukiappstudio.moodscanner",
    "names": {
     "en": "Mood Print: Mood Scanner Prank",
