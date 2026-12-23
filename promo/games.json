@@ -522,6 +522,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.stungunprank.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.spinbottle",
+   "names": {
+    "en": "Spin Bottle",
+    "ko": "병 돌리기",
+    "ja": "ボトル回し",
+    "pt": "Jogo da Garrafa",
+    "de": "Flaschendrehen",
+    "fr": "La Bouteille",
+    "es": "La Botella",
+    "it": "Gira la Bottiglia",
+    "nl": "Flessendraaien"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spinbottle.png",
+   "group": "party"
   }
  ]
 }
