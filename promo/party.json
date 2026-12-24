@@ -222,6 +222,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.skytrain.png",
    "group": "party",
    "rank": 13
+  },
+  {
+   "id": "com.sukiappstudio.inktry",
+   "names": {
+    "en": "Ink Try",
+    "ko": "Ink Try",
+    "ja": "Ink Try",
+    "pt": "Ink Try",
+    "ru": "Ink Try",
+    "de": "Ink Try",
+    "hi": "Ink Try",
+    "vi": "Ink Try",
+    "fr": "Ink Try"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.inktry.png",
+   "group": "party",
+   "rank": 14
   }
  ]
 }
