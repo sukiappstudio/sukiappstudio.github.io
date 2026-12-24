@@ -163,22 +163,6 @@
    "group": "party"
   },
   {
-   "id": "com.sukiappstudio.skytrain",
-   "names": {
-    "en": "Satellite Tracker: Sky Train",
-    "ko": "위성 추적기: Sky Train",
-    "ja": "衛星トラッカー: Sky Train",
-    "pt": "Rastrear satélites: Sky Train",
-    "ru": "Трекер спутников: Sky Train",
-    "de": "Satelliten-Tracker: Sky Train",
-    "hi": "सैटेलाइट ट्रैकर: Sky Train",
-    "vi": "Theo dõi vệ tinh: Sky Train",
-    "fr": "Suivi de satellites: Sky Train"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.skytrain.png",
-   "group": "party"
-  },
-  {
    "id": "com.sukiappstudio.sirenbox",
    "names": {
     "en": "Siren Box",
