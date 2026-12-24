@@ -602,6 +602,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.fidgettoys.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.kalimba",
+   "names": {
+    "en": "Kalimba: Thumb Piano Songs",
+    "ko": "칼림바: 엄지 피아노 노래",
+    "ja": "カリンバ: 親指ピアノの曲",
+    "pt": "Kalimba: Músicas e Cifras",
+    "ru": "Калимба: песни и табы",
+    "de": "Kalimba: Daumenklavier Lieder",
+    "hi": "Kalimba: थंब पियानो गाने",
+    "vi": "Kalimba: Bài Hát & Tab Dễ Học",
+    "fr": "Kalimba : Chansons et Tabs"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.kalimba.png",
+   "group": "party"
   }
  ]
 }
