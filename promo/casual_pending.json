@@ -225,6 +225,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.earboost.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.budsfinder",
+   "names": {
+    "en": "Buds Finder",
+    "ko": "이어폰 찾기",
+    "ja": "イヤホン探し",
+    "pt": "Achar Fone",
+    "ru": "Найти наушники",
+    "de": "Buds Finder",
+    "hi": "ईयरबड्स खोजें",
+    "vi": "Tìm Tai Nghe",
+    "fr": "Buds Finder"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.budsfinder.png",
+   "group": "casual"
   }
  ]
 }
