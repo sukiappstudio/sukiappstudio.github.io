@@ -1078,6 +1078,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghostvoice.png",
    "group": "horror",
    "rank": 63
+  },
+  {
+   "id": "com.sukiappstudio.evprecorder",
+   "names": {
+    "en": "EVP Recorder: Ghost Voices",
+    "ko": "EVP 녹음기: 유령 목소리",
+    "ja": "EVPレコーダー：霊の声",
+    "pt": "Gravador EVP: Vozes Fantasmas",
+    "ru": "EVP рекордер: голоса призраков",
+    "de": "EVP Recorder: Geisterstimmen",
+    "hi": "EVP रिकॉर्डर: भूतों की आवाज़",
+    "vi": "Máy ghi EVP: Giọng nói ma",
+    "fr": "Enregistreur EVP : Fantômes"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.evprecorder.png",
+   "group": "horror",
+   "rank": 64
   }
  ]
 }
