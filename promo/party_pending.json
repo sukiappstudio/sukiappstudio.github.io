@@ -179,22 +179,6 @@
    "group": "party"
   },
   {
-   "id": "com.sukiappstudio.farsight",
-   "names": {
-    "en": "Far Sight",
-    "ko": "Far Sight",
-    "ja": "Far Sight",
-    "pt": "Far Sight",
-    "ru": "Far Sight",
-    "de": "Far Sight",
-    "hi": "Far Sight",
-    "vi": "Far Sight",
-    "fr": "Far Sight"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.farsight.png",
-   "group": "party"
-  },
-  {
    "id": "com.sukiappstudio.sirenbox",
    "names": {
     "en": "Siren Box",

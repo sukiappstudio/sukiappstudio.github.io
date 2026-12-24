@@ -188,6 +188,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.fisheye.png",
    "group": "party",
    "rank": 11
+  },
+  {
+   "id": "com.sukiappstudio.farsight",
+   "names": {
+    "en": "Far Sight",
+    "ko": "Far Sight",
+    "ja": "Far Sight",
+    "pt": "Far Sight",
+    "ru": "Far Sight",
+    "de": "Far Sight",
+    "hi": "Far Sight",
+    "vi": "Far Sight",
+    "fr": "Far Sight"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.farsight.png",
+   "group": "party",
+   "rank": 12
   }
  ]
 }
