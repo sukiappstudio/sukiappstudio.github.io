@@ -164,22 +164,6 @@
    "group": "horror"
   },
   {
-   "id": "com.sukiappstudio.ghostvoice",
-   "names": {
-    "en": "Ghost Voice",
-    "ko": "고스트 보이스",
-    "ja": "ゴーストボイス",
-    "pt": "Ghost Voice",
-    "ru": "Ghost Voice",
-    "de": "Ghost Voice",
-    "hi": "घोस्ट वॉइस",
-    "vi": "Ghost Voice",
-    "fr": "Ghost Voice"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghostvoice.png",
-   "group": "horror"
-  },
-  {
    "id": "com.sukiappstudio.creepycrawly",
    "names": {
     "en": "Creepy Crawly",
