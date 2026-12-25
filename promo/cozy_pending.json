@@ -162,6 +162,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.littlemoments.png",
    "group": "cozy"
+  },
+  {
+   "id": "com.sukiappstudio.wallswatch",
+   "names": {
+    "en": "Paint Visualizer: Wall Swatch",
+    "ko": "페인트 색상 시뮬레이터: Wall Swatch",
+    "ja": "塗装カラーシミュレーター: Wall Swatch",
+    "pt": "Simular Pintura: Wall Swatch",
+    "ru": "Подбор цвета стен: Wall Swatch",
+    "de": "Wandfarbe testen: Wall Swatch",
+    "hi": "दीवार पेंट कलर: Wall Swatch",
+    "vi": "Thử màu sơn nhà: Wall Swatch",
+    "fr": "Simuler peinture: Wall Swatch"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.wallswatch.png",
+   "group": "cozy"
   }
  ]
 }
