@@ -337,6 +337,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bfftest.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.spiraltrip",
+   "names": {
+    "en": "Optical Illusion: Spiral Trip",
+    "ko": "착시 현상: 스파이럴 트립",
+    "ja": "目の錯覚：スパイラルトリップ",
+    "pt": "Ilusão de Ótica: Spiral Trip",
+    "ru": "Иллюзии и гипноз: Spiral Trip",
+    "de": "Optische Illusion: Spiral Trip",
+    "hi": "ऑप्टिकल इल्यूजन: Spiral Trip",
+    "vi": "Ảo Giác Thị Giác: Spiral Trip",
+    "fr": "Illusion optique : Spiral Trip"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spiraltrip.png",
+   "group": "party"
   }
  ]
 }
