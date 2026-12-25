@@ -162,6 +162,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.creepycrawly.png",
    "group": "horror"
+  },
+  {
+   "id": "com.sukiappstudio.voodoodoll",
+   "names": {
+    "en": "Voodoo Doll: Stress Relief",
+    "ko": "부두 인형: 스트레스 해소",
+    "ja": "ブードゥー人形：ストレス解消",
+    "pt": "Boneco Vodu: Alívio do Estresse",
+    "ru": "Кукла вуду: антистресс",
+    "de": "Voodoo-Puppe: Stressabbau",
+    "hi": "वूडू गुड़िया: तनाव मुक्ति",
+    "vi": "Búp bê Voodoo: Xả stress",
+    "fr": "Poupée Vaudou : Anti-stress"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.voodoodoll.png",
+   "group": "horror"
   }
  ]
 }
