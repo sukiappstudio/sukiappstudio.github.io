@@ -321,6 +321,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.glowring.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.bfftest",
+   "names": {
+    "en": "BFF Test: Best Friend Quiz",
+    "ko": "BFF 테스트: 베프 우정 퀴즈",
+    "ja": "親友診断：BFFテスト・友情クイズ",
+    "pt": "Teste BFF: Quiz de Amizade",
+    "ru": "BFF тест: Тест на дружбу",
+    "de": "BFF Test: Freundschaftsquiz",
+    "hi": "BFF टेस्ट: दोस्ती क्विज़",
+    "vi": "Bài test BFF: Quiz bạn thân",
+    "fr": "Test BFF : quiz d'amitié"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bfftest.png",
+   "group": "party"
   }
  ]
 }

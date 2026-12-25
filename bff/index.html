@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BFF Test: Best Friend Quiz</title>
+<meta name="description" content="How well do you know your best friend? Take their quiz, then make your own.">
+<meta property="og:title" content="How well do you know me? 💖">
+<meta property="og:description" content="Take my BFF quiz and see if you're a true bestie.">
+<meta property="og:image" content="https://sukiappstudio.github.io/bff/img/og.png">
+<meta name="theme-color" content="#2A1260">
+<link rel="icon" href="img/icon.png">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;color:#fff;background:#12062E;
+ background:radial-gradient(1200px 700px at 15% -10%,#7A3CFF66,transparent 60%),radial-gradient(900px 600px at 110% 30%,#FF4FA355,transparent 60%),linear-gradient(#2A1260,#12062E);background-attachment:fixed;min-height:100vh}
+.wrap{max-width:520px;margin:0 auto;padding:22px 18px 40px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.3px;font-size:18px}
+.brand img{width:40px;height:40px;border-radius:12px}
+.card{background:#ffffff1f;border:1px solid #ffffff33;border-radius:26px;padding:20px;margin-top:18px;backdrop-filter:blur(10px)}
+h1{font-size:30px;line-height:1.15;margin:8px 0 6px;font-weight:900}
+.sub{color:#ffffffc7;font-size:15.5px;line-height:1.45}
+.hero{display:block;width:150px;height:150px;margin:6px auto 0;animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-3deg)}}
+input{width:100%;font:inherit;font-size:18px;padding:15px 18px;border-radius:18px;border:1.5px solid #ffffff40;background:#ffffff14;color:#fff;outline:none;margin-top:14px}
+input:focus{border-color:#31D6FF}
+.btn{display:block;width:100%;border:0;border-radius:20px;padding:16px;font:inherit;font-size:18px;font-weight:800;color:#fff;margin-top:14px;cursor:pointer;text-align:center;text-decoration:none;
+ background:linear-gradient(90deg,#FF4FA3,#FF8A3D);box-shadow:0 8px 24px #ff4fa355;transition:transform .12s}
+.btn:active{transform:scale(.96)}
+.btn.cool{background:linear-gradient(90deg,#8B5CFF,#31D6FF);box-shadow:0 8px 24px #31d6ff44}
+.btn.soft{background:#ffffff1f;box-shadow:none;border:1px solid #ffffff40}
+.btn[disabled]{opacity:.45}
+.bar{display:flex;gap:5px;margin:6px 0 16px}.bar i{flex:1;height:7px;border-radius:4px;background:#ffffff2a}.bar i.on{background:linear-gradient(90deg,#FFD84D,#FF4FA3)}
+.q{font-size:22px;font-weight:800;line-height:1.3;min-height:58px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1.5px solid #ffffff30;background:#ffffff14;color:#fff;font:inherit;font-size:17px;font-weight:600;padding:15px 16px;border-radius:18px;margin-top:10px;cursor:pointer;transition:transform .12s,background .2s}
+.opt b{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:10px;background:#ffffff26;font-size:14px;flex:none}
+.opt:active{transform:scale(.97)}.opt.pick{background:linear-gradient(90deg,#8B5CFF,#FF4FA3);border-color:transparent}
+.big{font-size:64px;font-weight:900;text-align:center;margin:6px 0 0;background:linear-gradient(90deg,#FFE06B,#FF4FA3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tier{text-align:center;font-size:22px;font-weight:900;color:#FFD84D}
+.center{text-align:center}
+.foot{color:#ffffff8c;font-size:12.5px;text-align:center;margin-top:26px;line-height:1.6}.foot a{color:#ffffffc7}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#000c;padding:10px 18px;border-radius:14px;font-weight:700;opacity:0;transition:opacity .25s}
+.toast.on{opacity:1}
+.conf{position:fixed;inset:0;pointer-events:none;overflow:hidden}.conf i{position:absolute;top:-20px;width:9px;height:14px;border-radius:3px;animation:fall 2.6s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><img src="img/icon.png" alt=""><span id="appName">BFF Test</span></div>
+  <div id="app"></div>
+  <div class="foot"><span id="footApp"></span> · Suki App Studio<br><a id="privacy" href="../bff-test-privacy.html">Privacy</a> · <a id="terms" href="../bff-test-terms.html">Terms</a></div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+(function(){
+var LANGS=["en","ko","ja","pt","ru","de","hi","vi","fr"];
+var PKG="com.sukiappstudio.bfftest", PLAY="https://play.google.com/store/apps/details?id="+PKG+"&referrer=utm_source%3Dbff_web";
+var nav=(navigator.languages&&navigator.languages[0]||navigator.language||"en").toLowerCase().split("-")[0];
+var lang=LANGS.indexOf(nav)>=0?nav:"en";
+document.documentElement.lang=lang;
+var $=function(id){return document.getElementById(id)}, app=$("app"), T={}, B=null;
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function t(k){var s=T[k]||k,a=arguments;return s.replace(/%(\d)\$[sd]/g,function(_,i){return a[+i]!=null?a[+i]:""}).replace(/%%/g,"%")}
+function b64d(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";var bin=atob(s),u=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return new TextDecoder().decode(u)}
+function b64e(str){var u=new TextEncoder().encode(str),bin="";for(var i=0;i<u.length;i++)bin+=String.fromCharCode(u[i]);return btoa(bin).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}
+function toast(m){var e=$("toast");e.textContent=m;e.className="toast on";setTimeout(function(){e.className="toast"},1800)}
+function intent(kind,d){return "intent://"+kind+"?d="+d+"#Intent;scheme=bfftest;package="+PKG+";S.browser_fallback_url="+encodeURIComponent(PLAY)+";end"}
+function isAndroid(){return /android/i.test(navigator.userAgent)}
+function confetti(){var c=document.createElement("div");c.className="conf";var cols=["#FF4FA3","#FFD84D","#31D6FF","#3DF2B0","#8B5CFF"];for(var i=0;i<70;i++){var p=document.createElement("i");p.style.left=Math.random()*100+"vw";p.style.background=cols[i%5];p.style.animationDelay=Math.random()*0.8+"s";p.style.animationDuration=(2+Math.random()*1.5)+"s";c.appendChild(p)}document.body.appendChild(c);setTimeout(function(){c.remove()},4500)}
+function share(text,url){if(navigator.share){navigator.share({text:text,url:url}).catch(function(){})}else copy(text+" "+url)}
+function copy(s){(navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(function(){toast(t("copied"))},function(){prompt("",s)})}
+function parse(){var m=/[#&](q|r)=([A-Za-z0-9_\-]+)/.exec(location.hash);if(!m)return null;try{var o=JSON.parse(b64d(m[2]));if(!/^[A-Za-z0-9]{1,16}$/.test(o.i))return null;return{kind:m[1],raw:m[2],o:o}}catch(e){return null}}
+function getApp(){return '<a class="btn cool" href="'+(isAndroid()?intent("home",""):PLAY)+'">'+esc(t("web_make_own"))+'</a>'}
+function knowTier(p){return t(p>=90?"know_t1":p>=70?"know_t2":p>=50?"know_t3":p>=30?"know_t4":"know_t5")}
+function landing(){app.innerHTML='<div class="card center"><img class="hero" src="img/h_link.webp" alt=""><h1>'+esc(t("web_land_title"))+'</h1><div class="sub">'+esc(t("web_land_sub"))+'</div><a class="btn" href="'+PLAY+'">'+esc(t("web_get"))+'</a></div>'}
+function broken(){app.innerHTML='<div class="card center"><h1>😵</h1><div class="sub">'+esc(t("quiz_broken"))+'</div>'+getApp()+'</div>'}
+function reply(p){var o=p.o,f=String(o.f||"?").slice(0,24);
+ app.innerHTML='<div class="card center"><img class="hero" src="img/h_board.webp" alt=""><h1>'+esc(t("web_reply_title",f))+'</h1><div class="sub">'+esc(t("web_reply_sub"))+'</div><a class="btn" href="'+intent("r",p.raw)+'">'+esc(t("web_open_app"))+'</a></div>'}
+function quiz(p){var o=p.o,owner=String(o.n||"?").slice(0,24),items=[];
+ (o.q||[]).slice(0,30).forEach(function(it){var id=String(it[0]),a=Math.max(0,Math.min(3,it[1]|0)),pr=id.split("."),d=B.decks[pr[0]],q=d&&d[+pr[1]];if(q)items.push({q:q,a:a})});
+ if(!items.length)return broken();
+ var name="",guesses=[];
+ function intro(){app.innerHTML='<div class="card center"><img class="hero" src="img/h_duel.webp" alt=""><h1>'+esc(t("friend_intro",owner))+'</h1><div class="sub">'+esc(t("web_intro_sub",items.length))+'</div><input id="nm" maxlength="24" placeholder="'+esc(t("your_name"))+'" autocomplete="given-name"><button class="btn" id="go" disabled>'+esc(t("start_test"))+'</button>'+(isAndroid()?'<a class="btn soft" href="'+intent("q",p.raw)+'">'+esc(t("web_play_app"))+'</a>':'')+'</div>';
+  var nm=$("nm"),go=$("go");nm.oninput=function(){go.disabled=!nm.value.trim()};nm.onkeydown=function(e){if(e.key==="Enter"&&nm.value.trim())go.click()};
+  go.onclick=function(){name=nm.value.trim().slice(0,24);step(0)}}
+ function step(i){if(i>=items.length)return done();var it=items[i],bars="";for(var k=0;k<items.length;k++)bars+='<i class="'+(k<=i?"on":"")+'"></i>';
+  var h='<div class="card"><div class="bar">'+bars+'</div><div class="sub">'+(i+1)+' / '+items.length+'</div><div class="q">'+esc(it.q.f.replace(/\{n\}/g,owner))+'</div>';
+  it.q.o.forEach(function(op,j){h+='<button class="opt" data-j="'+j+'"><b>'+"ABCD"[j]+'</b><span>'+esc(op)+'</span></button>'});
+  app.innerHTML=h+'</div>';
+  Array.prototype.forEach.call(app.querySelectorAll(".opt"),function(b){b.onclick=function(){b.className="opt pick";guesses[i]=+b.getAttribute("data-j");setTimeout(function(){step(i+1)},260)}})}
+ function done(){var c=0;items.forEach(function(it,i){if(guesses[i]===it.a)c++});var pct=Math.round(c*100/items.length);
+  var rl=location.origin+location.pathname+"#r="+b64e(JSON.stringify({v:1,i:o.i,f:name,g:guesses}));
+  var ql=location.href;
+  app.innerHTML='<div class="card center"><div class="sub">'+esc(t("you_know",owner))+'</div><div class="big">'+c+' / '+items.length+'</div><div class="tier">'+esc(knowTier(pct))+'</div><button class="btn" id="send">'+esc(t("send_score",owner))+'</button><button class="btn soft" id="again">'+esc(t("web_challenge"))+'</button></div><div class="card center"><div class="sub">'+esc(t("web_own_sub"))+'</div>'+getApp()+'</div>';
+  if(pct>=70)confetti();
+  $("send").onclick=function(){share(t("share_reply_text",owner,c,items.length),rl)};
+  $("again").onclick=function(){share(t("share_quiz_text",owner),ql)}}
+ intro()}
+function start(){var p=parse();if(!p)return landing();if(p.kind==="r")return reply(p);if(!B)return broken();quiz(p)}
+fetch("q/"+lang+".json").then(function(r){return r.json()}).then(function(j){T=j.ui;B=j;document.title=T.app_name;$("appName").textContent=T.app_short;$("footApp").textContent=T.app_name;
+ if(lang!=="en"){$("privacy").href="../bff-test-privacy-"+lang+".html";$("terms").href="../bff-test-terms-"+lang+".html"}
+ $("privacy").textContent=T.privacy;$("terms").textContent=T.terms;start()}).catch(function(){start()});
+window.addEventListener("hashchange",start);
+})();
+</script>
+</body>
+</html>
