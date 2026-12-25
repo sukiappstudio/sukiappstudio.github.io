@@ -1,1 +1,167 @@
-{"version": 1, "group": "cozy", "note": "release-ready cozy/seasonal apps (docs/23 cozy group); move into a cozy.json when live on Play", "games": [{"id": "com.sukiappstudio.nightvisitor", "names": {"en": "Night Visitor Cam", "ko": "Night Visitor Cam", "ja": "Night Visitor Cam", "pt": "Night Visitor Cam", "ru": "Night Visitor Cam", "de": "Night Visitor Cam", "hi": "Night Visitor Cam", "vi": "Night Visitor Cam", "fr": "Night Visitor Cam"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.nightvisitor.png", "group": "cozy"}, {"id": "com.sukiappstudio.leafid", "names": {"en": "Leaf ID: Plant Identifier Free", "ko": "식물 판별기: Leaf ID 무료", "ja": "植物判定 Leaf ID：無料で名前がわかる", "pt": "Identificar Plantas: Leaf ID", "ru": "Определитель растений Leaf ID", "de": "Pflanzen erkennen: Leaf ID", "hi": "पौधे पहचानें: Leaf ID मुफ़्त", "vi": "Nhận diện cây: Leaf ID miễn phí", "fr": "Identifier Plantes : Leaf ID"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.leafid.png", "group": "cozy"}, {"id": "com.sukiappstudio.pulsecheck", "names": {"en": "Pulse Check: Heart Rate", "ko": "심박수 측정: Pulse Check", "ja": "心拍数測定：Pulse Check", "pt": "Monitor Cardíaco: Pulse Check", "ru": "Пульсометр: Pulse Check", "de": "Pulsmesser: Pulse Check", "hi": "हार्ट रेट मॉनिटर: Pulse Check", "vi": "Đo Nhịp Tim: Pulse Check", "fr": "Rythme Cardiaque: Pulse Check"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.pulsecheck.png", "group": "cozy"}, {"id": "com.sukiappstudio.stonescan", "names": {"en": "Stone Scan: Rock &amp; Crystal ID", "ko": "돌 판별기: Stone Scan", "ja": "石の判定：Stone Scan", "pt": "Identificar Pedras: Stone Scan", "ru": "Определитель камней Stone Scan", "de": "Steine bestimmen: Stone Scan", "hi": "पत्थर पहचानें: Stone Scan", "vi": "Nhận diện đá: Stone Scan", "fr": "Identifier Pierre : Stone Scan"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.stonescan.png", "group": "cozy"}, {"id": "com.sukiappstudio.ringsizer", "names": {"en": "Ring Sizer: Find Your Size", "ko": "반지 사이즈 재기: 반지 호수 측정", "ja": "リングサイズ測定：指輪のサイズ", "pt": "Medidor de Anel: Tamanho", "ru": "Размер кольца: измерить", "de": "Ringgröße messen: Ringmaß", "hi": "रिंग साइज़र: अंगूठी का साइज़", "vi": "Đo Size Nhẫn: Ni Nhẫn", "fr": "Taille de Bague : Baguier"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ringsizer.png", "group": "cozy"}, {"id": "com.sukiappstudio.bugid", "names": {"en": "Insect Identifier: Bug ID", "ko": "곤충 판별기: Bug ID", "ja": "昆虫判定: Bug ID", "pt": "Identificar Insetos: Bug ID", "ru": "Определитель насекомых: Bug ID", "de": "Insekten bestimmen: Bug ID", "hi": "कीट पहचान: Bug ID", "vi": "Nhận diện côn trùng: Bug ID", "fr": "Identifier insectes : Bug ID"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bugid.png", "group": "cozy"}, {"id": "com.sukiappstudio.wildid", "names": {"en": "Animal Identifier: Wild ID", "ko": "동물 판별기: Wild ID", "ja": "動物の判別: Wild ID", "pt": "Identificar Animais: Wild ID", "ru": "Определитель животных: Wild ID", "de": "Tiere bestimmen: Wild ID", "hi": "जानवर पहचान: Wild ID", "vi": "Nhận diện động vật: Wild ID", "fr": "Identifier animaux: Wild ID"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.wildid.png", "group": "cozy"}, {"id": "com.sukiappstudio.idsnap", "names": {"en": "Passport Photo Maker: ID Snap", "ko": "여권사진 증명사진: ID Snap", "ja": "証明写真・パスポート写真: ID Snap", "pt": "Foto para Passaporte: ID Snap", "ru": "Фото на документы: ID Snap", "de": "Passbild & Passfoto: ID Snap", "hi": "पासपोर्ट फोटो मेकर: ID Snap", "vi": "Ảnh thẻ, ảnh hộ chiếu: ID Snap", "fr": "Photo d'identité: ID Snap"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.idsnap.png", "group": "cozy"}, {"id": "com.sukiappstudio.jawcoach", "names": {"en": "Jaw Coach: Mewing & Jawline", "ko": "Jaw Coach: 턱선 운동 & 뮤잉", "ja": "Jaw Coach: ミューイング・フェイスライン", "pt": "Jaw Coach: Mewing e Mandíbula", "ru": "Jaw Coach: мьюинг и овал лица", "de": "Jaw Coach: Kieferlinie Mewing", "hi": "Jaw Coach: मेविंग और जॉलाइन", "vi": "Jaw Coach: Mewing & Gọn hàm", "fr": "Jaw Coach : mewing, mâchoire"}, "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.jawcoach.png", "group": "cozy"}]}
+{
+ "version": 1,
+ "group": "cozy",
+ "note": "release-ready cozy/seasonal apps (docs/23 cozy group); move into a cozy.json when live on Play",
+ "games": [
+  {
+   "id": "com.sukiappstudio.nightvisitor",
+   "names": {
+    "en": "Night Visitor Cam",
+    "ko": "Night Visitor Cam",
+    "ja": "Night Visitor Cam",
+    "pt": "Night Visitor Cam",
+    "ru": "Night Visitor Cam",
+    "de": "Night Visitor Cam",
+    "hi": "Night Visitor Cam",
+    "vi": "Night Visitor Cam",
+    "fr": "Night Visitor Cam"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.nightvisitor.png",
+   "group": "cozy"
+  },
+  {
+   "id": "com.sukiappstudio.leafid",
+   "names": {
+    "en": "Leaf ID: Plant Identifier Free",
+    "ko": "식물 판별기: Leaf ID 무료",
+    "ja": "植物判定 Leaf ID：無料で名前がわかる",
+    "pt": "Identificar Plantas: Leaf ID",
+    "ru": "Определитель растений Leaf ID",
+    "de": "Pflanzen erkennen: Leaf ID",
+    "hi": "पौधे पहचानें: Leaf ID मुफ़्त",
+    "vi": "Nhận diện cây: Leaf ID miễn phí",
+    "fr": "Identifier Plantes : Leaf ID"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.leafid.png",
+   "group": "cozy"
+  },
+  {
+   "id": "com.sukiappstudio.pulsecheck",
+   "names": {
+    "en": "Pulse Check: Heart Rate",
+    "ko": "심박수 측정: Pulse Check",
+    "ja": "心拍数測定：Pulse Check",
+    "pt": "Monitor Cardíaco: Pulse Check",
+    "ru": "Пульсометр: Pulse Check",
+    "de": "Pulsmesser: Pulse Check",
+    "hi": "हार्ट रेट मॉनिटर: Pulse Check",
+    "vi": "Đo Nhịp Tim: Pulse Check",
+    "fr": "Rythme Cardiaque: Pulse Check"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.pulsecheck.png",
+   "group": "cozy"
+  },
+  {
+   "id": "com.sukiappstudio.stonescan",
+   "names": {
+    "en": "Stone Scan: Rock &amp; Crystal ID",
+    "ko": "돌 판별기: Stone Scan",
+    "ja": "石の判定：Stone Scan",
+    "pt": "Identificar Pedras: Stone Scan",
+    "ru": "Определитель камней Stone Scan",
+    "de": "Steine bestimmen: Stone Scan",
+    "hi": "पत्थर पहचानें: Stone Scan",
+    "vi": "Nhận diện đá: Stone Scan",
+    "fr": "Identifier Pierre : Stone Scan"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.stonescan.png",
+   "group": "cozy"
+  },
+  {
+   "id": "com.sukiappstudio.ringsizer",
+   "names": {
+    "en": "Ring Sizer: Find Your Size",
+    "ko": "반지 사이즈 재기: 반지 호수 측정",
+    "ja": "リングサイズ測定：指輪のサイズ",
+    "pt": "Medidor de Anel: Tamanho",
+    "ru": "Размер кольца: измерить",
+    "de": "Ringgröße messen: Ringmaß",
+    "hi": "रिंग साइज़र: अंगूठी का साइज़",
+    "vi": "Đo Size Nhẫn: Ni Nhẫn",
+    "fr": "Taille de Bague : Baguier"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ringsizer.png",
+   "group": "cozy"
+  },
+  {
+   "id": "com.sukiappstudio.bugid",
+   "names": {
+    "en": "Insect Identifier: Bug ID",
+    "ko": "곤충 판별기: Bug ID",
+    "ja": "昆虫判定: Bug ID",
+    "pt": "Identificar Insetos: Bug ID",
+    "ru": "Определитель насекомых: Bug ID",
+    "de": "Insekten bestimmen: Bug ID",
+    "hi": "कीट पहचान: Bug ID",
+    "vi": "Nhận diện côn trùng: Bug ID",
+    "fr": "Identifier insectes : Bug ID"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bugid.png",
+   "group": "cozy"
+  },
+  {
+   "id": "com.sukiappstudio.wildid",
+   "names": {
+    "en": "Animal Identifier: Wild ID",
+    "ko": "동물 판별기: Wild ID",
+    "ja": "動物の判別: Wild ID",
+    "pt": "Identificar Animais: Wild ID",
+    "ru": "Определитель животных: Wild ID",
+    "de": "Tiere bestimmen: Wild ID",
+    "hi": "जानवर पहचान: Wild ID",
+    "vi": "Nhận diện động vật: Wild ID",
+    "fr": "Identifier animaux: Wild ID"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.wildid.png",
+   "group": "cozy"
+  },
+  {
+   "id": "com.sukiappstudio.idsnap",
+   "names": {
+    "en": "Passport Photo Maker: ID Snap",
+    "ko": "여권사진 증명사진: ID Snap",
+    "ja": "証明写真・パスポート写真: ID Snap",
+    "pt": "Foto para Passaporte: ID Snap",
+    "ru": "Фото на документы: ID Snap",
+    "de": "Passbild & Passfoto: ID Snap",
+    "hi": "पासपोर्ट फोटो मेकर: ID Snap",
+    "vi": "Ảnh thẻ, ảnh hộ chiếu: ID Snap",
+    "fr": "Photo d'identité: ID Snap"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.idsnap.png",
+   "group": "cozy"
+  },
+  {
+   "id": "com.sukiappstudio.jawcoach",
+   "names": {
+    "en": "Jaw Coach: Mewing & Jawline",
+    "ko": "Jaw Coach: 턱선 운동 & 뮤잉",
+    "ja": "Jaw Coach: ミューイング・フェイスライン",
+    "pt": "Jaw Coach: Mewing e Mandíbula",
+    "ru": "Jaw Coach: мьюинг и овал лица",
+    "de": "Jaw Coach: Kieferlinie Mewing",
+    "hi": "Jaw Coach: मेविंग और जॉलाइन",
+    "vi": "Jaw Coach: Mewing & Gọn hàm",
+    "fr": "Jaw Coach : mewing, mâchoire"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.jawcoach.png",
+   "group": "cozy"
+  },
+  {
+   "id": "com.sukiappstudio.littlemoments",
+   "names": {
+    "en": "Little Moments: Baby Pics",
+    "ko": "리틀 모먼트: 아기 사진",
+    "ja": "リトルモーメント：赤ちゃん写真",
+    "pt": "Little Moments: Fotos de Bebê",
+    "ru": "Little Moments: фото малыша",
+    "de": "Little Moments: Babyfotos",
+    "hi": "लिटिल मोमेंट्स: बेबी फ़ोटो",
+    "vi": "Little Moments: Ảnh em bé",
+    "fr": "Little Moments : photos bébé"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.littlemoments.png",
+   "group": "cozy"
+  }
+ ]
+}
