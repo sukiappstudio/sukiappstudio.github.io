@@ -634,6 +634,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.squeak.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.vocalrange",
+   "names": {
+    "en": "Vocal Range: Singing Test",
+    "ko": "음역대 테스트: 노래 실력 측정",
+    "ja": "音域テスト：歌声チェック",
+    "pt": "Extensão Vocal: Teste de Canto",
+    "ru": "Вокальный диапазон: тест голоса",
+    "de": "Stimmumfang: Gesangstest",
+    "hi": "वोकल रेंज: सिंगिंग टेस्ट",
+    "vi": "Âm vực: Kiểm tra giọng hát",
+    "fr": "Tessiture : Test de chant"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.vocalrange.png",
+   "group": "party"
   }
  ]
 }
