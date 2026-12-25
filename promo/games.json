@@ -650,6 +650,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.vocalrange.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.aurora",
+   "names": {
+    "en": "Lumen North",
+    "ko": "Lumen North",
+    "ja": "Lumen North",
+    "pt": "Lumen North",
+    "de": "Lumen North",
+    "fr": "Lumen North",
+    "es": "Lumen North",
+    "it": "Lumen North",
+    "nl": "Lumen North"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.aurora.png",
+   "group": "cozy"
   }
  ]
 }
