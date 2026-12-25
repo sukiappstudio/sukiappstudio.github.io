@@ -163,22 +163,6 @@
    "group": "casual"
   },
   {
-   "id": "com.sukiappstudio.catid",
-   "names": {
-    "en": "Cat Breed Scanner: Cat ID",
-    "ko": "고양이 품종 판별: Cat ID",
-    "ja": "猫種判定スキャナー: Cat ID",
-    "pt": "Identificar raça gato: Cat ID",
-    "ru": "Порода кошки по фото: Cat ID",
-    "de": "Katzenrasse erkennen: Cat ID",
-    "hi": "बिल्ली की नस्ल पहचानें: Cat ID",
-    "vi": "Nhận diện giống mèo: Cat ID",
-    "fr": "Race de chat par photo: Cat ID"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.catid.png",
-   "group": "casual"
-  },
-  {
    "id": "com.sukiappstudio.colorlens",
    "names": {
     "en": "Color Identifier: Color Lens",
