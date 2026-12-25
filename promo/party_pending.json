@@ -131,22 +131,6 @@
    "group": "party"
   },
   {
-   "id": "com.sukiappstudio.revit",
-   "names": {
-    "en": "Rev It: Engine Sounds",
-    "ko": "레브 잇: 엔진 소리",
-    "ja": "Rev It: エンジン音",
-    "pt": "Rev It: Som de Motor",
-    "ru": "Rev It: Звук мотора",
-    "de": "Rev It: Motorsound",
-    "hi": "रेव इट: इंजन साउंड",
-    "vi": "Rev It: Tiếng Động Cơ",
-    "fr": "Rev It : Son de Moteur"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.revit.png",
-   "group": "party"
-  },
-  {
    "id": "com.sukiappstudio.facemorph",
    "names": {
     "en": "Morph Me: Face Morph",
