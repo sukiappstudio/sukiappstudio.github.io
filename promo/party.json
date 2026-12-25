@@ -273,6 +273,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ledsign.png",
    "group": "party",
    "rank": 16
+  },
+  {
+   "id": "com.sukiappstudio.scarfx",
+   "names": {
+    "en": "Scar FX",
+    "ko": "Scar FX",
+    "ja": "Scar FX",
+    "pt": "Scar FX",
+    "ru": "Scar FX",
+    "de": "Scar FX",
+    "hi": "Scar FX",
+    "vi": "Scar FX",
+    "fr": "Scar FX"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.scarfx.png",
+   "group": "party",
+   "rank": 17
   }
  ]
 }
