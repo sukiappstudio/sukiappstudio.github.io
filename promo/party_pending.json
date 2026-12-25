@@ -179,22 +179,6 @@
    "group": "party"
   },
   {
-   "id": "com.sukiappstudio.partylights",
-   "names": {
-    "en": "Party Lights",
-    "ko": "스트로브 조명: 파티 라이트",
-    "ja": "ストロボライト: パーティーライト",
-    "pt": "Luz Estroboscópica de Festa",
-    "ru": "Стробоскоп и светомузыка",
-    "de": "Stroboskop & Partylicht",
-    "hi": "स्ट्रोब लाइट: पार्टी लाइट्स",
-    "vi": "Đèn Nháy Strobe: Đèn Party",
-    "fr": "Stroboscope Lumière de Fête"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.partylights.png",
-   "group": "party"
-  },
-  {
    "id": "com.sukiappstudio.gunsounds",
    "names": {
     "en": "Gun Sounds",
