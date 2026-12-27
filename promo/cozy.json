@@ -137,6 +137,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.babycry.png",
    "group": "cozy",
    "rank": 8
+  },
+  {
+   "id": "com.sukiappstudio.bugid",
+   "names": {
+    "en": "Insect Identifier: Bug ID",
+    "ko": "곤충 판별기: Bug ID",
+    "ja": "昆虫判定: Bug ID",
+    "pt": "Identificar Insetos: Bug ID",
+    "ru": "Определитель насекомых: Bug ID",
+    "de": "Insekten bestimmen: Bug ID",
+    "hi": "कीट पहचान: Bug ID",
+    "vi": "Nhận diện côn trùng: Bug ID",
+    "fr": "Identifier insectes : Bug ID"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bugid.png",
+   "group": "cozy",
+   "rank": 9
   }
  ]
 }
