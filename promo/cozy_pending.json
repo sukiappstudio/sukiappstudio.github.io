@@ -20,22 +20,6 @@
    "group": "cozy"
   },
   {
-   "id": "com.sukiappstudio.leafid",
-   "names": {
-    "en": "Leaf ID: Plant Identifier Free",
-    "ko": "식물 판별기: Leaf ID 무료",
-    "ja": "植物判定 Leaf ID：無料で名前がわかる",
-    "pt": "Identificar Plantas: Leaf ID",
-    "ru": "Определитель растений Leaf ID",
-    "de": "Pflanzen erkennen: Leaf ID",
-    "hi": "पौधे पहचानें: Leaf ID मुफ़्त",
-    "vi": "Nhận diện cây: Leaf ID miễn phí",
-    "fr": "Identifier Plantes : Leaf ID"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.leafid.png",
-   "group": "cozy"
-  },
-  {
    "id": "com.sukiappstudio.pulsecheck",
    "names": {
     "en": "Pulse Check: Heart Rate",
