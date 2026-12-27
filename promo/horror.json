@@ -1095,6 +1095,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.evprecorder.png",
    "group": "horror",
    "rank": 64
+  },
+  {
+   "id": "com.sukiappstudio.ringsizer",
+   "names": {
+    "en": "Ring Sizer: Find Your Size",
+    "ko": "반지 사이즈 재기: 반지 호수 측정",
+    "ja": "リングサイズ測定：指輪のサイズ",
+    "pt": "Medidor de Anel: Tamanho",
+    "ru": "Размер кольца: измерить",
+    "de": "Ringgröße messen: Ringmaß",
+    "hi": "रिंग साइज़र: अंगूठी का साइज़",
+    "vi": "Đo Size Nhẫn: Ni Nhẫn",
+    "fr": "Taille de Bague : Baguier"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ringsizer.png",
+   "group": "cozy",
+   "rank": 65
   }
  ]
 }
