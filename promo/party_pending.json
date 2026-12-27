@@ -1,342 +1,358 @@
 {
- "version": 1,
- "group": "party",
- "note": "release-ready party/brain apps; move into games.json (casual group) or a party.json when live on Play",
- "games": [
-  {
-   "id": "com.sukiappstudio.couplequestions",
-   "names": {
-    "en": "Couple Questions",
-    "ko": "커플 문답",
-    "ja": "カップル質問ゲーム",
-    "pt": "Perguntas de Casal",
-    "ru": "Вопросы для пар",
-    "de": "Paarfragen",
-    "hi": "कपल सवाल",
-    "vi": "Hỏi Đáp Đôi Mình",
-    "fr": "Questions de Couple"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.couplequestions.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.moodscanner",
-   "names": {
-    "en": "Mood Print: Mood Scanner Prank",
-    "ko": "기분 스캐너 장난: 무드 프린트",
-    "ja": "気分スキャナーいたずら：ムードプリント",
-    "pt": "Pegadinha: Scanner de Humor",
-    "ru": "Розыгрыш: Сканер настроения",
-    "de": "Stimmungsscanner-Streich",
-    "hi": "मूड स्कैनर प्रैंक: मूड प्रिंट",
-    "vi": "Máy Quét Tâm Trạng: Trò Đùa",
-    "fr": "Scanner d\\'Humeur : Farce"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.moodscanner.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.sneaky",
-   "names": {
-    "en": "Sneaky Sounds",
-    "ko": "Sneaky Sounds",
-    "ja": "Sneaky Sounds",
-    "pt": "Sneaky Sounds",
-    "de": "Sneaky Sounds",
-    "fr": "Sneaky Sounds",
-    "es": "Sneaky Sounds",
-    "it": "Sneaky Sounds",
-    "nl": "Sneaky Sounds"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sneaky.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.buzzcut",
-   "names": {
-    "en": "Hair Clipper Prank: Buzz Cut",
-    "ko": "바리깡 장난: Buzz Cut",
-    "ja": "バリカン いたずら: Buzz Cut",
-    "pt": "Máquina de Cortar Cabelo Prank",
-    "ru": "Машинка для стрижки: Buzz Cut",
-    "de": "Haarschneider Prank: Buzz Cut",
-    "hi": "Hair Clipper Prank: Buzz Cut",
-    "vi": "Tông đơ troll: Buzz Cut",
-    "fr": "Tondeuse à cheveux : Buzz Cut"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.buzzcut.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.wouldyourather",
-   "names": {
-    "en": "Would You Rather? Party",
-    "ko": "밸런스 게임 파티",
-    "ja": "究極の選択パーティー",
-    "de": "Würdest du eher? Party",
-    "fr": "Tu préfères ? Party",
-    "es": "¿Qué prefieres? Fiesta",
-    "pt": "O que você prefere? Festa",
-    "it": "Preferiresti? Party",
-    "nl": "Wat heb je liever? Party"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.wouldyourather.png"
-  },
-  {
-   "id": "com.sukiappstudio.oldme",
-   "names": {
-    "en": "Old Me: Face Aging",
-    "ko": "올드미: 나이 필터",
-    "ja": "Old Me: 老け顔カメラ",
-    "pt": "Old Me: Filtro de Idade",
-    "ru": "Old Me: Фильтр возраста",
-    "de": "Old Me: Altersfilter",
-    "hi": "Old Me: एज फ़िल्टर",
-    "vi": "Old Me: Bộ lọc tuổi",
-    "fr": "Old Me : Filtre d'âge"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.oldme.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.toonlens",
-   "names": {
-    "en": "Toon Lens: Cartoon Camera",
-    "ko": "Toon Lens: 만화 카메라",
-    "ja": "Toon Lens: 漫画カメラ",
-    "pt": "Toon Lens: Câmera de Desenho",
-    "ru": "Toon Lens: Мультяшная камера",
-    "de": "Toon Lens: Cartoon-Kamera",
-    "hi": "Toon Lens: कार्टून कैमरा",
-    "vi": "Toon Lens: Camera hoạt hình",
-    "fr": "Toon Lens : Caméra Cartoon"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.toonlens.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.darksight",
-   "names": {
-    "en": "Dark Sight: Night Vision",
-    "ko": "Dark Sight: 야간투시 카메라",
-    "ja": "Dark Sight: 暗視カメラ",
-    "pt": "Dark Sight: Visão Noturna",
-    "ru": "Dark Sight: Ночное видение",
-    "de": "Dark Sight: Nachtsicht",
-    "hi": "Dark Sight: नाइट विज़न",
-    "vi": "Dark Sight: Nhìn đêm",
-    "fr": "Dark Sight : Vision nocturne"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.darksight.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.sirenbox",
-   "names": {
-    "en": "Siren Box",
-    "ko": "사이렌 박스",
-    "ja": "サイレンボックス",
-    "pt": "Siren Box",
-    "ru": "Siren Box",
-    "de": "Siren Box",
-    "hi": "Siren Box",
-    "vi": "Siren Box",
-    "fr": "Siren Box"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sirenbox.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.gunsounds",
-   "names": {
-    "en": "Gun Sounds",
-    "ko": "총소리",
-    "ja": "銃の音",
-    "pt": "Sons de Armas",
-    "ru": "Звуки оружия",
-    "de": "Waffen Sounds",
-    "hi": "गन साउंड",
-    "vi": "Âm Thanh Súng",
-    "fr": "Bruit d’Arme"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.gunsounds.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.clonecam",
-   "names": {
-    "en": "Clone Camera: Copy Me",
-    "ko": "분신 카메라: Clone Camera",
-    "ja": "分身カメラ: Clone Camera",
-    "pt": "Câmera Clone: Clone Camera",
-    "ru": "Камера клонов: Clone Camera",
-    "de": "Klon-Kamera: Clone Camera",
-    "hi": "क्लोन कैमरा: Clone Camera",
-    "vi": "Máy ảnh nhân bản: Clone Camera",
-    "fr": "Caméra Clone : Clone Camera"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.clonecam.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.bracketlab",
-   "names": {
-    "en": "Bracket Lab: Tournament Maker",
-    "ko": "Bracket Lab: 토너먼트 메이커",
-    "ja": "Bracket Lab: トーナメントメーカー",
-    "pt": "Bracket Lab: Criador de Torneios",
-    "ru": "Bracket Lab: Конструктор турниров",
-    "de": "Bracket Lab: Turnierplaner",
-    "hi": "Bracket Lab: टूर्नामेंट मेकर",
-    "vi": "Bracket Lab: Tạo giải đấu",
-    "fr": "Bracket Lab: Créateur de tournoi"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bracketlab.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.agelens",
-   "names": {
-    "en": "Age Lens",
-    "ko": "에이지 렌즈",
-    "ja": "エイジレンズ",
-    "pt": "Age Lens",
-    "ru": "Age Lens",
-    "de": "Age Lens",
-    "hi": "Age Lens",
-    "vi": "Age Lens",
-    "fr": "Age Lens"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.agelens.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.hackerscreen",
-   "names": {
-    "en": "Hacker Screen",
-    "ko": "Hacker Screen",
-    "ja": "Hacker Screen",
-    "pt": "Hacker Screen",
-    "ru": "Hacker Screen",
-    "de": "Hacker Screen",
-    "hi": "Hacker Screen",
-    "vi": "Hacker Screen",
-    "fr": "Hacker Screen"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hackerscreen.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.mostwanted",
-   "names": {
-    "en": "Most Wanted",
-    "ko": "현상수배 포스터",
-    "ja": "指名手配ポスター",
-    "pt": "Cartaz Procurado",
-    "ru": "Плакат розыска",
-    "de": "Steckbrief",
-    "hi": "वांछित पोस्टर",
-    "vi": "Poster truy nã",
-    "fr": "Avis de recherche"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.mostwanted.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.beardcam",
-   "names": {
-    "en": "Beard Booth",
-    "ko": "Beard Booth",
-    "ja": "Beard Booth",
-    "pt": "Beard Booth",
-    "ru": "Beard Booth",
-    "de": "Beard Booth",
-    "hi": "Beard Booth",
-    "vi": "Beard Booth",
-    "fr": "Beard Booth"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.beardcam.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.stampcam",
-   "names": {
-    "en": "Stamp Cam",
-    "ko": "Stamp Cam",
-    "ja": "Stamp Cam",
-    "pt": "Stamp Cam",
-    "ru": "Stamp Cam",
-    "de": "Stamp Cam",
-    "hi": "Stamp Cam",
-    "vi": "Stamp Cam",
-    "fr": "Stamp Cam"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.stampcam.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.glowring",
-   "names": {
-    "en": "Glow Ring",
-    "ko": "Glow Ring",
-    "ja": "Glow Ring",
-    "pt": "Glow Ring",
-    "ru": "Glow Ring",
-    "de": "Glow Ring",
-    "hi": "Glow Ring",
-    "vi": "Glow Ring",
-    "fr": "Glow Ring"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.glowring.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.bfftest",
-   "names": {
-    "en": "BFF Test: Best Friend Quiz",
-    "ko": "BFF 테스트: 베프 우정 퀴즈",
-    "ja": "親友診断：BFFテスト・友情クイズ",
-    "pt": "Teste BFF: Quiz de Amizade",
-    "ru": "BFF тест: Тест на дружбу",
-    "de": "BFF Test: Freundschaftsquiz",
-    "hi": "BFF टेस्ट: दोस्ती क्विज़",
-    "vi": "Bài test BFF: Quiz bạn thân",
-    "fr": "Test BFF : quiz d'amitié"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bfftest.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.spiraltrip",
-   "names": {
-    "en": "Optical Illusion: Spiral Trip",
-    "ko": "착시 현상: 스파이럴 트립",
-    "ja": "目の錯覚：スパイラルトリップ",
-    "pt": "Ilusão de Ótica: Spiral Trip",
-    "ru": "Иллюзии и гипноз: Spiral Trip",
-    "de": "Optische Illusion: Spiral Trip",
-    "hi": "ऑप्टिकल इल्यूजन: Spiral Trip",
-    "vi": "Ảo Giác Thị Giác: Spiral Trip",
-    "fr": "Illusion optique : Spiral Trip"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spiraltrip.png",
-   "group": "party"
-  },
-  {
-   "id": "com.sukiappstudio.lumatrail",
-   "names": {
-    "en": "Lumatrail: Long Exposure Cam",
-    "ko": "루마트레일: 장노출 카메라",
-    "ja": "Lumatrail: 長時間露光カメラ",
-    "pt": "Lumatrail: Longa Exposição",
-    "ru": "Lumatrail: Длинная выдержка",
-    "de": "Lumatrail: Langzeitbelichtung",
-    "hi": "Lumatrail: लॉन्ग एक्सपोज़र",
-    "vi": "Lumatrail: Chụp Phơi Sáng",
-    "fr": "Lumatrail: Caméra Pose Longue"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.lumatrail.png",
-   "group": "party"
-  }
- ]
+  "version": 1,
+  "group": "party",
+  "note": "release-ready party/brain apps; move into games.json (casual group) or a party.json when live on Play",
+  "games": [
+    {
+      "id": "com.sukiappstudio.couplequestions",
+      "names": {
+        "en": "Couple Questions",
+        "ko": "커플 문답",
+        "ja": "カップル質問ゲーム",
+        "pt": "Perguntas de Casal",
+        "ru": "Вопросы для пар",
+        "de": "Paarfragen",
+        "hi": "कपल सवाल",
+        "vi": "Hỏi Đáp Đôi Mình",
+        "fr": "Questions de Couple"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.couplequestions.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.moodscanner",
+      "names": {
+        "en": "Mood Print: Mood Scanner Prank",
+        "ko": "기분 스캐너 장난: 무드 프린트",
+        "ja": "気分スキャナーいたずら：ムードプリント",
+        "pt": "Pegadinha: Scanner de Humor",
+        "ru": "Розыгрыш: Сканер настроения",
+        "de": "Stimmungsscanner-Streich",
+        "hi": "मूड स्कैनर प्रैंक: मूड प्रिंट",
+        "vi": "Máy Quét Tâm Trạng: Trò Đùa",
+        "fr": "Scanner d\\'Humeur : Farce"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.moodscanner.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.sneaky",
+      "names": {
+        "en": "Sneaky Sounds",
+        "ko": "Sneaky Sounds",
+        "ja": "Sneaky Sounds",
+        "pt": "Sneaky Sounds",
+        "de": "Sneaky Sounds",
+        "fr": "Sneaky Sounds",
+        "es": "Sneaky Sounds",
+        "it": "Sneaky Sounds",
+        "nl": "Sneaky Sounds"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sneaky.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.buzzcut",
+      "names": {
+        "en": "Hair Clipper Prank: Buzz Cut",
+        "ko": "바리깡 장난: Buzz Cut",
+        "ja": "バリカン いたずら: Buzz Cut",
+        "pt": "Máquina de Cortar Cabelo Prank",
+        "ru": "Машинка для стрижки: Buzz Cut",
+        "de": "Haarschneider Prank: Buzz Cut",
+        "hi": "Hair Clipper Prank: Buzz Cut",
+        "vi": "Tông đơ troll: Buzz Cut",
+        "fr": "Tondeuse à cheveux : Buzz Cut"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.buzzcut.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.wouldyourather",
+      "names": {
+        "en": "Would You Rather? Party",
+        "ko": "밸런스 게임 파티",
+        "ja": "究極の選択パーティー",
+        "de": "Würdest du eher? Party",
+        "fr": "Tu préfères ? Party",
+        "es": "¿Qué prefieres? Fiesta",
+        "pt": "O que você prefere? Festa",
+        "it": "Preferiresti? Party",
+        "nl": "Wat heb je liever? Party"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.wouldyourather.png"
+    },
+    {
+      "id": "com.sukiappstudio.oldme",
+      "names": {
+        "en": "Old Me: Face Aging",
+        "ko": "올드미: 나이 필터",
+        "ja": "Old Me: 老け顔カメラ",
+        "pt": "Old Me: Filtro de Idade",
+        "ru": "Old Me: Фильтр возраста",
+        "de": "Old Me: Altersfilter",
+        "hi": "Old Me: एज फ़िल्टर",
+        "vi": "Old Me: Bộ lọc tuổi",
+        "fr": "Old Me : Filtre d'âge"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.oldme.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.toonlens",
+      "names": {
+        "en": "Toon Lens: Cartoon Camera",
+        "ko": "Toon Lens: 만화 카메라",
+        "ja": "Toon Lens: 漫画カメラ",
+        "pt": "Toon Lens: Câmera de Desenho",
+        "ru": "Toon Lens: Мультяшная камера",
+        "de": "Toon Lens: Cartoon-Kamera",
+        "hi": "Toon Lens: कार्टून कैमरा",
+        "vi": "Toon Lens: Camera hoạt hình",
+        "fr": "Toon Lens : Caméra Cartoon"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.toonlens.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.darksight",
+      "names": {
+        "en": "Dark Sight: Night Vision",
+        "ko": "Dark Sight: 야간투시 카메라",
+        "ja": "Dark Sight: 暗視カメラ",
+        "pt": "Dark Sight: Visão Noturna",
+        "ru": "Dark Sight: Ночное видение",
+        "de": "Dark Sight: Nachtsicht",
+        "hi": "Dark Sight: नाइट विज़न",
+        "vi": "Dark Sight: Nhìn đêm",
+        "fr": "Dark Sight : Vision nocturne"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.darksight.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.sirenbox",
+      "names": {
+        "en": "Siren Box",
+        "ko": "사이렌 박스",
+        "ja": "サイレンボックス",
+        "pt": "Siren Box",
+        "ru": "Siren Box",
+        "de": "Siren Box",
+        "hi": "Siren Box",
+        "vi": "Siren Box",
+        "fr": "Siren Box"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sirenbox.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.gunsounds",
+      "names": {
+        "en": "Gun Sounds",
+        "ko": "총소리",
+        "ja": "銃の音",
+        "pt": "Sons de Armas",
+        "ru": "Звуки оружия",
+        "de": "Waffen Sounds",
+        "hi": "गन साउंड",
+        "vi": "Âm Thanh Súng",
+        "fr": "Bruit d’Arme"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.gunsounds.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.clonecam",
+      "names": {
+        "en": "Clone Camera: Copy Me",
+        "ko": "분신 카메라: Clone Camera",
+        "ja": "分身カメラ: Clone Camera",
+        "pt": "Câmera Clone: Clone Camera",
+        "ru": "Камера клонов: Clone Camera",
+        "de": "Klon-Kamera: Clone Camera",
+        "hi": "क्लोन कैमरा: Clone Camera",
+        "vi": "Máy ảnh nhân bản: Clone Camera",
+        "fr": "Caméra Clone : Clone Camera"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.clonecam.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.bracketlab",
+      "names": {
+        "en": "Bracket Lab: Tournament Maker",
+        "ko": "Bracket Lab: 토너먼트 메이커",
+        "ja": "Bracket Lab: トーナメントメーカー",
+        "pt": "Bracket Lab: Criador de Torneios",
+        "ru": "Bracket Lab: Конструктор турниров",
+        "de": "Bracket Lab: Turnierplaner",
+        "hi": "Bracket Lab: टूर्नामेंट मेकर",
+        "vi": "Bracket Lab: Tạo giải đấu",
+        "fr": "Bracket Lab: Créateur de tournoi"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bracketlab.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.agelens",
+      "names": {
+        "en": "Age Lens",
+        "ko": "에이지 렌즈",
+        "ja": "エイジレンズ",
+        "pt": "Age Lens",
+        "ru": "Age Lens",
+        "de": "Age Lens",
+        "hi": "Age Lens",
+        "vi": "Age Lens",
+        "fr": "Age Lens"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.agelens.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.hackerscreen",
+      "names": {
+        "en": "Hacker Screen",
+        "ko": "Hacker Screen",
+        "ja": "Hacker Screen",
+        "pt": "Hacker Screen",
+        "ru": "Hacker Screen",
+        "de": "Hacker Screen",
+        "hi": "Hacker Screen",
+        "vi": "Hacker Screen",
+        "fr": "Hacker Screen"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.hackerscreen.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.mostwanted",
+      "names": {
+        "en": "Most Wanted",
+        "ko": "현상수배 포스터",
+        "ja": "指名手配ポスター",
+        "pt": "Cartaz Procurado",
+        "ru": "Плакат розыска",
+        "de": "Steckbrief",
+        "hi": "वांछित पोस्टर",
+        "vi": "Poster truy nã",
+        "fr": "Avis de recherche"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.mostwanted.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.beardcam",
+      "names": {
+        "en": "Beard Booth",
+        "ko": "Beard Booth",
+        "ja": "Beard Booth",
+        "pt": "Beard Booth",
+        "ru": "Beard Booth",
+        "de": "Beard Booth",
+        "hi": "Beard Booth",
+        "vi": "Beard Booth",
+        "fr": "Beard Booth"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.beardcam.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.stampcam",
+      "names": {
+        "en": "Stamp Cam",
+        "ko": "Stamp Cam",
+        "ja": "Stamp Cam",
+        "pt": "Stamp Cam",
+        "ru": "Stamp Cam",
+        "de": "Stamp Cam",
+        "hi": "Stamp Cam",
+        "vi": "Stamp Cam",
+        "fr": "Stamp Cam"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.stampcam.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.glowring",
+      "names": {
+        "en": "Glow Ring",
+        "ko": "Glow Ring",
+        "ja": "Glow Ring",
+        "pt": "Glow Ring",
+        "ru": "Glow Ring",
+        "de": "Glow Ring",
+        "hi": "Glow Ring",
+        "vi": "Glow Ring",
+        "fr": "Glow Ring"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.glowring.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.bfftest",
+      "names": {
+        "en": "BFF Test: Best Friend Quiz",
+        "ko": "BFF 테스트: 베프 우정 퀴즈",
+        "ja": "親友診断：BFFテスト・友情クイズ",
+        "pt": "Teste BFF: Quiz de Amizade",
+        "ru": "BFF тест: Тест на дружбу",
+        "de": "BFF Test: Freundschaftsquiz",
+        "hi": "BFF टेस्ट: दोस्ती क्विज़",
+        "vi": "Bài test BFF: Quiz bạn thân",
+        "fr": "Test BFF : quiz d'amitié"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bfftest.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.spiraltrip",
+      "names": {
+        "en": "Optical Illusion: Spiral Trip",
+        "ko": "착시 현상: 스파이럴 트립",
+        "ja": "目の錯覚：スパイラルトリップ",
+        "pt": "Ilusão de Ótica: Spiral Trip",
+        "ru": "Иллюзии и гипноз: Spiral Trip",
+        "de": "Optische Illusion: Spiral Trip",
+        "hi": "ऑप्टिकल इल्यूजन: Spiral Trip",
+        "vi": "Ảo Giác Thị Giác: Spiral Trip",
+        "fr": "Illusion optique : Spiral Trip"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.spiraltrip.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.lumatrail",
+      "names": {
+        "en": "Lumatrail: Long Exposure Cam",
+        "ko": "루마트레일: 장노출 카메라",
+        "ja": "Lumatrail: 長時間露光カメラ",
+        "pt": "Lumatrail: Longa Exposição",
+        "ru": "Lumatrail: Длинная выдержка",
+        "de": "Lumatrail: Langzeitbelichtung",
+        "hi": "Lumatrail: लॉन्ग एक्सपोज़र",
+        "vi": "Lumatrail: Chụp Phơi Sáng",
+        "fr": "Lumatrail: Caméra Pose Longue"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.lumatrail.png",
+      "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.bunconight",
+      "names": {
+        "en": "Bunco Night: Score Keeper",
+        "ko": "Bunco Night: 번코 점수 기록",
+        "ja": "Bunco Night: バンコ点数記録",
+        "pt": "Bunco Night: Placar de Bunco",
+        "ru": "Bunco Night: счёт в Бунко",
+        "de": "Bunco Night: Punktezähler",
+        "hi": "Bunco Night: बंको स्कोर कीपर",
+        "vi": "Bunco Night: Ghi điểm Bunco",
+        "fr": "Bunco Night : Score de Bunco"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bunconight.png",
+      "group": "party"
+    }
+  ]
 }
