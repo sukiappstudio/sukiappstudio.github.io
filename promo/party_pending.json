@@ -163,22 +163,6 @@
    "group": "party"
   },
   {
-   "id": "com.sukiappstudio.faceshape",
-   "names": {
-    "en": "Face Shape Detector: Hairstyle",
-    "ko": "얼굴형 테스트: 헤어스타일·안경 추천",
-    "ja": "顔型診断：似合う髪型・メガネ試着",
-    "pt": "Formato de rosto: Cortes",
-    "ru": "Форма лица: причёски и очки",
-    "de": "Gesichtsform Test: Frisuren",
-    "hi": "चेहरे का आकार: हेयरस्टाइल",
-    "vi": "Khuôn mặt: Kiểu tóc hợp mặt",
-    "fr": "Forme du visage : coiffure"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.faceshape.png",
-   "group": "party"
-  },
-  {
    "id": "com.sukiappstudio.clonecam",
    "names": {
     "en": "Clone Camera: Copy Me",
