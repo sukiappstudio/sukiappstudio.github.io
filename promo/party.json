@@ -358,6 +358,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sirenbox.png",
    "group": "party",
    "rank": 21
+  },
+  {
+   "id": "com.sukiappstudio.oldme",
+   "names": {
+    "en": "Old Me: Face Aging",
+    "ko": "올드미: 나이 필터",
+    "ja": "Old Me: 老け顔カメラ",
+    "pt": "Old Me: Filtro de Idade",
+    "ru": "Old Me: Фильтр возраста",
+    "de": "Old Me: Altersfilter",
+    "hi": "Old Me: एज फ़िल्टर",
+    "vi": "Old Me: Bộ lọc tuổi",
+    "fr": "Old Me : Filtre d'âge"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.oldme.png",
+   "group": "party",
+   "rank": 22
   }
  ]
 }
