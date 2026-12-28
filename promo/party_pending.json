@@ -147,22 +147,6 @@
       "group": "party"
     },
     {
-      "id": "com.sukiappstudio.bracketlab",
-      "names": {
-        "en": "Bracket Lab: Tournament Maker",
-        "ko": "Bracket Lab: 토너먼트 메이커",
-        "ja": "Bracket Lab: トーナメントメーカー",
-        "pt": "Bracket Lab: Criador de Torneios",
-        "ru": "Bracket Lab: Конструктор турниров",
-        "de": "Bracket Lab: Turnierplaner",
-        "hi": "Bracket Lab: टूर्नामेंट मेकर",
-        "vi": "Bracket Lab: Tạo giải đấu",
-        "fr": "Bracket Lab: Créateur de tournoi"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bracketlab.png",
-      "group": "party"
-    },
-    {
       "id": "com.sukiappstudio.agelens",
       "names": {
         "en": "Age Lens",
