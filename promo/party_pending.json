@@ -353,6 +353,22 @@
       },
       "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bunconight.png",
       "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.shotclock",
+      "names": {
+        "en": "Scoreboard: Shot Clock & Timer",
+        "ko": "스코어보드: 샷 클락 & 타이머",
+        "ja": "スコアボード: ショットクロック & タイマー",
+        "pt": "Placar: Cronômetro de Posse",
+        "ru": "Табло счёта и таймер атаки",
+        "de": "Anzeigetafel: Wurfuhr & Timer",
+        "hi": "स्कोरबोर्ड: शॉट क्लॉक और टाइमर",
+        "vi": "Bảng tỉ số & Đồng hồ 24 giây",
+        "fr": "Tableau de score : chrono 24 s"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.shotclock.png",
+      "group": "party"
     }
   ]
 }
