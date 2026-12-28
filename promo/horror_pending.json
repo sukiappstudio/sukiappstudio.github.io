@@ -162,22 +162,6 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.voodoodoll.png",
    "group": "horror"
-  },
-  {
-   "id": "com.sukiappstudio.manifest369",
-   "names": {
-    "en": "369 Manifest: Wish Journal",
-    "ko": "369 Manifest: 확언 소원 일기",
-    "ja": "369 Manifest: 引き寄せ願いの日記",
-    "pt": "369 Manifest: Lei da Atração",
-    "ru": "369 Manifest: Дневник желаний",
-    "de": "369 Manifest: Wunschtagebuch",
-    "hi": "369 Manifest: इच्छा डायरी",
-    "vi": "369 Manifest: Nhật ký điều ước",
-    "fr": "369 Manifest: Journal des vœux"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.manifest369.png",
-   "group": "horror"
   }
  ]
 }
