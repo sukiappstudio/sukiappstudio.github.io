@@ -132,22 +132,6 @@
    "group": "horror"
   },
   {
-   "id": "com.sukiappstudio.frightface",
-   "names": {
-    "en": "Fright Face: Monster Camera",
-    "ko": "Fright Face: 몬스터 카메라",
-    "ja": "Fright Face: モンスターカメラ",
-    "pt": "Fright Face: Câmera de Monstro",
-    "ru": "Fright Face: Камера монстров",
-    "de": "Fright Face: Monster-Kamera",
-    "hi": "Fright Face: मॉन्स्टर कैमरा",
-    "vi": "Fright Face: Camera Quái Vật",
-    "fr": "Fright Face : Caméra Monstre"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.frightface.png",
-   "group": "horror"
-  },
-  {
    "id": "com.sukiappstudio.creepycrawly",
    "names": {
     "en": "Creepy Crawly",
