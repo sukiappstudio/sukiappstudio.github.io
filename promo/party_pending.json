@@ -259,22 +259,6 @@
       "group": "party"
     },
     {
-      "id": "com.sukiappstudio.lumatrail",
-      "names": {
-        "en": "Lumatrail: Long Exposure Cam",
-        "ko": "루마트레일: 장노출 카메라",
-        "ja": "Lumatrail: 長時間露光カメラ",
-        "pt": "Lumatrail: Longa Exposição",
-        "ru": "Lumatrail: Длинная выдержка",
-        "de": "Lumatrail: Langzeitbelichtung",
-        "hi": "Lumatrail: लॉन्ग एक्सपोज़र",
-        "vi": "Lumatrail: Chụp Phơi Sáng",
-        "fr": "Lumatrail: Caméra Pose Longue"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.lumatrail.png",
-      "group": "party"
-    },
-    {
       "id": "com.sukiappstudio.bunconight",
       "names": {
         "en": "Bunco Night: Score Keeper",
