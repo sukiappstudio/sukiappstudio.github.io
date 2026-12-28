@@ -369,6 +369,22 @@
       },
       "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.shotclock.png",
       "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.bitcam",
+      "names": {
+        "en": "Bitcam: 8-Bit Pixel Camera",
+        "ko": "Bitcam: 8비트 픽셀 카메라",
+        "ja": "Bitcam: 8ビット ピクセルカメラ",
+        "pt": "Bitcam: Câmera Pixel 8-Bit",
+        "ru": "Bitcam: 8-бит пиксель камера",
+        "de": "Bitcam: 8-Bit Pixel Kamera",
+        "hi": "Bitcam: 8-बिट पिक्सेल कैमरा",
+        "vi": "Bitcam: Máy ảnh Pixel 8-Bit",
+        "fr": "Bitcam : Caméra Pixel 8-Bit"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bitcam.png",
+      "group": "party"
     }
   ]
 }
