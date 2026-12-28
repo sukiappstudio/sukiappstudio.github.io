@@ -130,6 +130,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.wallswatch.png",
    "group": "cozy"
+  },
+  {
+   "id": "com.sukiappstudio.classgrid",
+   "names": {
+    "en": "Class Grid: School Timetable",
+    "ko": "시간표 만들기: Class Grid",
+    "ja": "時間割アプリ: Class Grid",
+    "pt": "Horário Escolar: Class Grid",
+    "ru": "Расписание уроков: Class Grid",
+    "de": "Stundenplan: Class Grid",
+    "hi": "टाइमटेबल मेकर: Class Grid",
+    "vi": "Thời khóa biểu: Class Grid",
+    "fr": "Emploi du temps : Class Grid"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.classgrid.png",
+   "group": "cozy"
   }
  ]
 }
