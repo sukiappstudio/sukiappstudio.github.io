@@ -188,6 +188,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.wallswatch.png",
    "group": "cozy",
    "rank": 11
+  },
+  {
+   "id": "com.sukiappstudio.idsnap",
+   "names": {
+    "en": "Passport Photo Maker: ID Snap",
+    "ko": "여권사진 증명사진: ID Snap",
+    "ja": "証明写真・パスポート写真: ID Snap",
+    "pt": "Foto para Passaporte: ID Snap",
+    "ru": "Фото на документы: ID Snap",
+    "de": "Passbild & Passfoto: ID Snap",
+    "hi": "पासपोर्ट फोटो मेकर: ID Snap",
+    "vi": "Ảnh thẻ, ảnh hộ chiếu: ID Snap",
+    "fr": "Photo d'identité: ID Snap"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.idsnap.png",
+   "group": "cozy",
+   "rank": 12
   }
  ]
 }
