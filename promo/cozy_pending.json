@@ -68,22 +68,6 @@
    "group": "cozy"
   },
   {
-   "id": "com.sukiappstudio.jawcoach",
-   "names": {
-    "en": "Jaw Coach: Mewing & Jawline",
-    "ko": "Jaw Coach: 턱선 운동 & 뮤잉",
-    "ja": "Jaw Coach: ミューイング・フェイスライン",
-    "pt": "Jaw Coach: Mewing e Mandíbula",
-    "ru": "Jaw Coach: мьюинг и овал лица",
-    "de": "Jaw Coach: Kieferlinie Mewing",
-    "hi": "Jaw Coach: मेविंग और जॉलाइन",
-    "vi": "Jaw Coach: Mewing & Gọn hàm",
-    "fr": "Jaw Coach : mewing, mâchoire"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.jawcoach.png",
-   "group": "cozy"
-  },
-  {
    "id": "com.sukiappstudio.littlemoments",
    "names": {
     "en": "Little Moments: Baby Pics",
