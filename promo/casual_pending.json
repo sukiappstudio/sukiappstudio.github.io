@@ -147,22 +147,6 @@
    "group": "casual"
   },
   {
-   "id": "com.sukiappstudio.earboost",
-   "names": {
-    "en": "Ear Boost",
-    "ko": "Ear Boost",
-    "ja": "Ear Boost",
-    "pt": "Ear Boost",
-    "ru": "Ear Boost",
-    "de": "Ear Boost",
-    "hi": "Ear Boost",
-    "vi": "Ear Boost",
-    "fr": "Ear Boost"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.earboost.png",
-   "group": "casual"
-  },
-  {
    "id": "com.sukiappstudio.budsfinder",
    "names": {
     "en": "Buds Finder",
