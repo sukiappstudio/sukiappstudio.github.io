@@ -337,6 +337,22 @@
       },
       "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bitcam.png",
       "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.graincam",
+      "names": {
+        "en": "Grain: Film & Digicam Camera",
+        "ko": "Grain: 필름카메라 & 디카 감성",
+        "ja": "Grain: フィルムカメラ & デジカメ",
+        "pt": "Grain: Câmera Analógica Retrô",
+        "ru": "Grain: Плёночная камера, CCD",
+        "de": "Grain: Analog & Digicam Kamera",
+        "hi": "Grain: Film & Digicam Camera",
+        "vi": "Grain: Máy Ảnh Film & Digicam",
+        "fr": "Grain : Appareil Argentique"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.graincam.png",
+      "group": "party"
     }
   ]
 }
