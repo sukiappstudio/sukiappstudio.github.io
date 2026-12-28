@@ -385,22 +385,6 @@
       },
       "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.bitcam.png",
       "group": "party"
-    },
-    {
-      "id": "com.sukiappstudio.traceit",
-      "names": {
-        "en": "AR Drawing: Trace It & Sketch",
-        "ko": "AR 드로잉: Trace It 따라 그리기",
-        "ja": "AR トレース お絵描き - Trace It",
-        "pt": "Desenho AR: Trace It e Esboço",
-        "ru": "AR рисование: Trace It скетч",
-        "de": "AR Zeichnen: Trace It Abpausen",
-        "hi": "AR ड्रॉइंग: Trace It स्केच",
-        "vi": "Vẽ AR: Trace It - Đồ Tranh",
-        "fr": "Dessin AR : Trace It & Croquis"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.traceit.png",
-      "group": "party"
     }
   ]
 }
