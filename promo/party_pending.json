@@ -337,6 +337,22 @@
       },
       "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.seasoncolors.png",
       "group": "party"
+    },
+    {
+      "id": "com.sukiappstudio.irislab",
+      "names": {
+        "en": "Eye Color Changer: Iris Lab",
+        "ko": "눈 색깔 바꾸기: Iris Lab",
+        "ja": "目の色を変える: Iris Lab",
+        "pt": "Mudar Cor dos Olhos: Iris Lab",
+        "ru": "Изменить цвет глаз: Iris Lab",
+        "de": "Augenfarbe ändern: Iris Lab",
+        "hi": "आँखों का रंग बदलें: Iris Lab",
+        "vi": "Đổi Màu Mắt: Iris Lab",
+        "fr": "Changer couleur yeux: Iris Lab"
+      },
+      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.irislab.png",
+      "group": "party"
     }
   ]
 }
