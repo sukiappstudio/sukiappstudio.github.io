@@ -239,6 +239,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.nightvisitor.png",
    "group": "cozy",
    "rank": 14
+  },
+  {
+   "id": "com.sukiappstudio.pulsecheck",
+   "names": {
+    "en": "Pulse Check: Heart Rate",
+    "ko": "심박수 측정: Pulse Check",
+    "ja": "心拍数測定：Pulse Check",
+    "pt": "Monitor Cardíaco: Pulse Check",
+    "ru": "Пульсометр: Pulse Check",
+    "de": "Pulsmesser: Pulse Check",
+    "hi": "हार्ट रेट मॉनिटर: Pulse Check",
+    "vi": "Đo Nhịp Tim: Pulse Check",
+    "fr": "Rythme Cardiaque: Pulse Check"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.pulsecheck.png",
+   "group": "cozy",
+   "rank": 15
   }
  ]
 }
