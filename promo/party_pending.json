@@ -163,22 +163,6 @@
       "group": "party"
     },
     {
-      "id": "com.sukiappstudio.stampcam",
-      "names": {
-        "en": "Stamp Cam",
-        "ko": "Stamp Cam",
-        "ja": "Stamp Cam",
-        "pt": "Stamp Cam",
-        "ru": "Stamp Cam",
-        "de": "Stamp Cam",
-        "hi": "Stamp Cam",
-        "vi": "Stamp Cam",
-        "fr": "Stamp Cam"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.stampcam.png",
-      "group": "party"
-    },
-    {
       "id": "com.sukiappstudio.glowring",
       "names": {
         "en": "Glow Ring",
