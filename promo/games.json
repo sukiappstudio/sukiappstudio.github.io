@@ -794,6 +794,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.earboost.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.clapfinder",
+   "names": {
+    "en": "Clap Finder",
+    "ko": "Clap Finder",
+    "ja": "Clap Finder",
+    "pt": "Clap Finder",
+    "ru": "Clap Finder",
+    "de": "Clap Finder",
+    "hi": "Clap Finder",
+    "vi": "Clap Finder",
+    "fr": "Clap Finder"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.clapfinder.png",
+   "group": "casual"
   }
  ]
 }
