@@ -222,6 +222,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.jawcoach.png",
    "group": "cozy",
    "rank": 13
+  },
+  {
+   "id": "com.sukiappstudio.nightvisitor",
+   "names": {
+    "en": "Night Visitor Cam",
+    "ko": "Night Visitor Cam",
+    "ja": "Night Visitor Cam",
+    "pt": "Night Visitor Cam",
+    "ru": "Night Visitor Cam",
+    "de": "Night Visitor Cam",
+    "hi": "Night Visitor Cam",
+    "vi": "Night Visitor Cam",
+    "fr": "Night Visitor Cam"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.nightvisitor.png",
+   "group": "cozy",
+   "rank": 14
   }
  ]
 }
