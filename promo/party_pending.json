@@ -36,22 +36,6 @@
       "group": "party"
     },
     {
-      "id": "com.sukiappstudio.buzzcut",
-      "names": {
-        "en": "Hair Clipper Prank: Buzz Cut",
-        "ko": "바리깡 장난: Buzz Cut",
-        "ja": "バリカン いたずら: Buzz Cut",
-        "pt": "Máquina de Cortar Cabelo Prank",
-        "ru": "Машинка для стрижки: Buzz Cut",
-        "de": "Haarschneider Prank: Buzz Cut",
-        "hi": "Hair Clipper Prank: Buzz Cut",
-        "vi": "Tông đơ troll: Buzz Cut",
-        "fr": "Tondeuse à cheveux : Buzz Cut"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.buzzcut.png",
-      "group": "party"
-    },
-    {
       "id": "com.sukiappstudio.wouldyourather",
       "names": {
         "en": "Would You Rather? Party",
