@@ -810,6 +810,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.clapfinder.png",
    "group": "casual"
+  },
+  {
+   "id": "com.sukiappstudio.antfarm",
+   "names": {
+    "en": "Ant Glass: Living Ant Farm",
+    "ko": "개미집 키우기: 앤트 글라스",
+    "ja": "アリの巣観察: アントグラス",
+    "pt": "Fazenda de Formigas: Ant Glass",
+    "ru": "Муравьиная ферма: Ant Glass",
+    "de": "Ant Glass: Lebende Ameisenfarm",
+    "hi": "चींटी फार्म: Ant Glass",
+    "vi": "Ant Glass: Nuôi trại kiến",
+    "fr": "Ant Glass : Fourmilière"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.antfarm.png",
+   "group": "casual"
   }
  ]
 }
