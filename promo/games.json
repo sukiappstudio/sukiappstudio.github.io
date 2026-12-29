@@ -842,6 +842,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sneaky.png",
    "group": "party"
+  },
+  {
+   "id": "com.sukiappstudio.flicklighter",
+   "names": {
+    "en": "Flick: Lighter Simulator",
+    "ko": "라이터 시뮬레이터: Flick",
+    "ja": "ライター シミュレーター: Flick",
+    "pt": "Simulador de Isqueiro: Flick",
+    "ru": "Симулятор зажигалки: Flick",
+    "de": "Feuerzeug Simulator: Flick",
+    "hi": "लाइटर सिम्युलेटर: Flick",
+    "vi": "Mô phỏng bật lửa: Flick",
+    "fr": "Simulateur de briquet : Flick"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.flicklighter.png",
+   "group": "casual"
   }
  ]
 }
