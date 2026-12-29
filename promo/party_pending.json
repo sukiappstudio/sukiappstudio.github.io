@@ -36,22 +36,6 @@
       "group": "party"
     },
     {
-      "id": "com.sukiappstudio.sneaky",
-      "names": {
-        "en": "Sneaky Sounds",
-        "ko": "Sneaky Sounds",
-        "ja": "Sneaky Sounds",
-        "pt": "Sneaky Sounds",
-        "de": "Sneaky Sounds",
-        "fr": "Sneaky Sounds",
-        "es": "Sneaky Sounds",
-        "it": "Sneaky Sounds",
-        "nl": "Sneaky Sounds"
-      },
-      "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.sneaky.png",
-      "group": "party"
-    },
-    {
       "id": "com.sukiappstudio.buzzcut",
       "names": {
         "en": "Hair Clipper Prank: Buzz Cut",
