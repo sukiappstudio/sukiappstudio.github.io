@@ -443,6 +443,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.beardcam.png",
    "group": "party",
    "rank": 26
+  },
+  {
+   "id": "com.sukiappstudio.seasoncolors",
+   "names": {
+    "en": "Color Analysis: Season Colors",
+    "ko": "퍼스널 컬러 진단: 시즌 컬러",
+    "ja": "パーソナルカラー診断：シーズン",
+    "pt": "Análise de Coloração Pessoal",
+    "ru": "Цветотип: анализ внешности",
+    "de": "Farbanalyse: Farbtyp-Test",
+    "hi": "कलर एनालिसिस: सीज़न कलर्स",
+    "vi": "Phân tích màu cá nhân",
+    "fr": "Colorimétrie : saison couleur"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.seasoncolors.png",
+   "group": "party",
+   "rank": 27
   }
  ]
 }
