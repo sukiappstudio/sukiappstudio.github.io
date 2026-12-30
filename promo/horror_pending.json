@@ -146,6 +146,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.voodoodoll.png",
    "group": "horror"
+  },
+  {
+   "id": "com.sukiappstudio.demondetector",
+   "names": {
+    "en": "Demon Detector: Radar Camera",
+    "ko": "악마 탐지기: 레이더 카메라",
+    "ja": "悪魔探知機：レーダーカメラ",
+    "pt": "Detector de Demônios: Radar",
+    "ru": "Детектор демонов: радар",
+    "de": "Dämonen-Detektor: Radar",
+    "hi": "डेमन डिटेक्टर: रडार कैमरा",
+    "vi": "Máy Dò Quỷ: Camera Radar",
+    "fr": "Détecteur de démons : radar"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.demondetector.png",
+   "group": "horror"
   }
  ]
 }
