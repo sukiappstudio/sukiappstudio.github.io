@@ -1146,6 +1146,23 @@
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.manifest369.png",
    "group": "horror",
    "rank": 67
+  },
+  {
+   "id": "com.sukiappstudio.xrayskeleton",
+   "names": {
+    "en": "Bone Lens",
+    "ko": "Bone Lens",
+    "ja": "Bone Lens",
+    "pt": "Bone Lens",
+    "ru": "Bone Lens",
+    "de": "Bone Lens",
+    "hi": "Bone Lens",
+    "vi": "Bone Lens",
+    "fr": "Bone Lens"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.xrayskeleton.png",
+   "group": "horror",
+   "rank": 68
   }
  ]
 }

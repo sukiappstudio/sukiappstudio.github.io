@@ -116,22 +116,6 @@
    "group": "horror"
   },
   {
-   "id": "com.sukiappstudio.xrayskeleton",
-   "names": {
-    "en": "Bone Lens",
-    "ko": "Bone Lens",
-    "ja": "Bone Lens",
-    "pt": "Bone Lens",
-    "ru": "Bone Lens",
-    "de": "Bone Lens",
-    "hi": "Bone Lens",
-    "vi": "Bone Lens",
-    "fr": "Bone Lens"
-   },
-   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.xrayskeleton.png",
-   "group": "horror"
-  },
-  {
    "id": "com.sukiappstudio.creepycrawly",
    "names": {
     "en": "Creepy Crawly",
