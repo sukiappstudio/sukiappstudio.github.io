@@ -162,6 +162,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.demondetector.png",
    "group": "horror"
+  },
+  {
+   "id": "com.sukiappstudio.uvblacklight",
+   "names": {
+    "en": "UV Black Light: Ghost Camera",
+    "ko": "UV 블랙라이트: 유령 카메라",
+    "ja": "ブラックライトUV：心霊カメラ",
+    "pt": "Luz Negra UV: Câmera Fantasma",
+    "ru": "УФ-фонарик: камера призраков",
+    "de": "Schwarzlicht UV: Geisterkamera",
+    "hi": "UV ब्लैक लाइट: भूत कैमरा",
+    "vi": "Đèn Cực Tím UV: Camera Ma",
+    "fr": "Lumière noire UV : fantômes"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.uvblacklight.png",
+   "group": "horror"
   }
  ]
 }
