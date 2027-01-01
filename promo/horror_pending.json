@@ -178,6 +178,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.uvblacklight.png",
    "group": "horror"
+  },
+  {
+   "id": "com.sukiappstudio.ghosttrapcam",
+   "names": {
+    "en": "Ghost Motion Detector Camera",
+    "ko": "유령 동작 감지 카메라: 고스트 트랩",
+    "ja": "心霊トラップカメラ：動体検知",
+    "pt": "Câmera de Movimento: Fantasmas",
+    "ru": "Датчик движения: призраки",
+    "de": "Geister-Bewegungsmelder Kamera",
+    "hi": "भूत मोशन डिटेक्टर कैमरा",
+    "vi": "Camera Bẫy Ma: Báo Chuyển Động",
+    "fr": "Détecteur mouvement fantôme"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghosttrapcam.png",
+   "group": "horror"
   }
  ]
 }
