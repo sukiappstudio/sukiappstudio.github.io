@@ -194,6 +194,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghosttrapcam.png",
    "group": "horror"
+  },
+  {
+   "id": "com.sukiappstudio.lasergrid",
+   "names": {
+    "en": "Ghost Camera: Laser Grid",
+    "ko": "고스트 카메라: 레이저 그리드",
+    "ja": "ゴーストカメラ：レーザーグリッド",
+    "pt": "Câmera Fantasma: Grade Laser",
+    "ru": "Камера призраков: лазер-сетка",
+    "de": "Geisterkamera: Laser-Gitter",
+    "hi": "भूत कैमरा: लेज़र ग्रिड",
+    "vi": "Camera Ma: Lưới Laser",
+    "fr": "Caméra Fantôme: Grille Laser"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.lasergrid.png",
+   "group": "horror"
   }
  ]
 }
