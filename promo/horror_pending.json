@@ -214,15 +214,15 @@
   {
    "id": "com.sukiappstudio.ghosttalker",
    "names": {
-    "en": "Ghost Talker",
-    "ko": "고스트 토커",
-    "ja": "ゴーストトーカー",
-    "pt": "Ghost Talker",
-    "ru": "Ghost Talker",
-    "de": "Ghost Talker",
-    "hi": "घोस्ट टॉकर",
-    "vi": "Ghost Talker",
-    "fr": "Ghost Talker"
+    "en": "Ghost Camera: Whisper Box",
+    "ko": "고스트 카메라: 속삭임 상자",
+    "ja": "ゴーストカメラ：ささやきの箱",
+    "pt": "Câmera Fantasma: Sussurros",
+    "ru": "Камера призраков: шёпот",
+    "de": "Geisterkamera: Flüsterbox",
+    "hi": "भूत कैमरा: फुसफुसाहट बॉक्स",
+    "vi": "Camera Ma: Hộp Thì Thầm",
+    "fr": "Caméra Fantôme : Murmures"
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghosttalker.png",
    "group": "horror"
