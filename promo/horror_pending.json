@@ -210,6 +210,22 @@
    },
    "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.lasergrid.png",
    "group": "horror"
+  },
+  {
+   "id": "com.sukiappstudio.ghosttalker",
+   "names": {
+    "en": "Ghost Talker",
+    "ko": "고스트 토커",
+    "ja": "ゴーストトーカー",
+    "pt": "Ghost Talker",
+    "ru": "Ghost Talker",
+    "de": "Ghost Talker",
+    "hi": "घोस्ट टॉकर",
+    "vi": "Ghost Talker",
+    "fr": "Ghost Talker"
+   },
+   "icon": "https://sukiappstudio.github.io/promo/icons/com.sukiappstudio.ghosttalker.png",
+   "group": "horror"
   }
  ]
 }
